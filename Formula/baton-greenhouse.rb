@@ -5,20 +5,20 @@
 class BatonGreenhouse < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.5.0/baton-greenhouse-v0.5.0-darwin-amd64.zip"
-      sha256 "05e27eec7c82a04fb55b5e0b8e2454db5dc2757f4cbcddd9852fd46d42c3b6a6"
+      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.6.0/baton-greenhouse-v0.6.0-darwin-amd64.zip"
+      sha256 "6a27b17a8be2ef8d80851101b1f278a2cac0c54cf1e2841bc54fd8869c80d0be"
 
       def install
         bin.install "baton-greenhouse"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.5.0/baton-greenhouse-v0.5.0-darwin-arm64.zip"
-      sha256 "8c796044ebc72149c518bedffae495d9e10a343cb706fb79722cbe0937cf8dfd"
+      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.6.0/baton-greenhouse-v0.6.0-darwin-arm64.zip"
+      sha256 "edd37ac9a0e7fe3d84fa27198d1e85b50fef4df3ea5e5c705ce7e10a9deb682f"
 
       def install
         bin.install "baton-greenhouse"
@@ -28,15 +28,15 @@ class BatonGreenhouse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.5.0/baton-greenhouse-v0.5.0-linux-amd64.tar.gz"
-      sha256 "7f2774541aea77530c0ba51bc8bd75a5216b8382ee35541e4f01276e4eee5b95"
+      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.6.0/baton-greenhouse-v0.6.0-linux-amd64.tar.gz"
+      sha256 "02a2f1481b0f3699400de3417129f0da1aeb3f61e4ac6a18ba683c4436098949"
       def install
         bin.install "baton-greenhouse"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.5.0/baton-greenhouse-v0.5.0-linux-arm64.tar.gz"
-      sha256 "927a80d329bef67ebebb6957cbe31879db12305e9ed6b5daaaf9940c28ba7eaa"
+      url "https://github.com/ConductorOne/baton-greenhouse/releases/download/v0.6.0/baton-greenhouse-v0.6.0-linux-arm64.tar.gz"
+      sha256 "06eb19d6c8e144f40300398da293f332c593322250d72ed9eef9a84f5141c88f"
       def install
         bin.install "baton-greenhouse"
       end
