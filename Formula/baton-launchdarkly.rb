@@ -5,20 +5,20 @@
 class BatonLaunchdarkly < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.1"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.4.1/baton-launchdarkly-v0.4.1-darwin-amd64.zip"
-      sha256 "eefbffc296654a6b8e25fd1c6cad516605d78473ebcaa9939ace6edbc689195f"
+      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.5.0/baton-launchdarkly-v0.5.0-darwin-amd64.zip"
+      sha256 "bed07dcfb89629a077ab76e0125c42a57a859448f95d7a235418b5bf5d31dca6"
 
       def install
         bin.install "baton-launchdarkly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.4.1/baton-launchdarkly-v0.4.1-darwin-arm64.zip"
-      sha256 "4c560b8834ab555df70d5aea38dacf4ceab97c7277a654e4493ee54cfc83f600"
+      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.5.0/baton-launchdarkly-v0.5.0-darwin-arm64.zip"
+      sha256 "18c19bf1f71013a358b35fb425399a3ce2531202633e5aabba1bec73f1413b88"
 
       def install
         bin.install "baton-launchdarkly"
@@ -28,15 +28,15 @@ class BatonLaunchdarkly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.4.1/baton-launchdarkly-v0.4.1-linux-amd64.tar.gz"
-      sha256 "60d40ed444e4e4f221f260507191c4c2379c634264515a3944b168d1a44fac34"
+      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.5.0/baton-launchdarkly-v0.5.0-linux-amd64.tar.gz"
+      sha256 "28fa8883af9c71784ad2cb48dcd3e77a56b50123f7bdc60f15d6ae98bfe33a55"
       def install
         bin.install "baton-launchdarkly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.4.1/baton-launchdarkly-v0.4.1-linux-arm64.tar.gz"
-      sha256 "4f8cee8ec8e47aa4fc7bf1165d3847dc42782e67e76b508f4dbaf3e0124767b6"
+      url "https://github.com/ConductorOne/baton-launchdarkly/releases/download/v0.5.0/baton-launchdarkly-v0.5.0-linux-arm64.tar.gz"
+      sha256 "c15b56109ac0d7bc0c6be004b87298055ffbc5182e2873dc10ed3195570953f9"
       def install
         bin.install "baton-launchdarkly"
       end
