@@ -5,20 +5,20 @@
 class BatonCloudamqp < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.5.0/baton-cloudamqp-v0.5.0-darwin-amd64.zip"
-      sha256 "4138099ee70e0bec2768f85a75dd2b12593c1e6b4e7d90609893296022937dda"
+      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.6.0/baton-cloudamqp-v0.6.0-darwin-amd64.zip"
+      sha256 "91a18f81c0600e278d3fe9f6e0141ae5b34b143a56dd39efe6ce59a2cc6f83af"
 
       def install
         bin.install "baton-cloudamqp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.5.0/baton-cloudamqp-v0.5.0-darwin-arm64.zip"
-      sha256 "a4bc12caa8a592ce4468ee87b0a6e5e671c97af5bfa458c7f20f406f72ce499e"
+      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.6.0/baton-cloudamqp-v0.6.0-darwin-arm64.zip"
+      sha256 "bd04349037ed50a4ab5599c7d9ccf20a5884e33caf3ebcefdbe9fd603b78d8c6"
 
       def install
         bin.install "baton-cloudamqp"
@@ -28,15 +28,15 @@ class BatonCloudamqp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.5.0/baton-cloudamqp-v0.5.0-linux-amd64.tar.gz"
-      sha256 "ff243fc2b9046ccc581f0e1c6195fe76ed8ee4b155c5ce3ca701c55fd91485c1"
+      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.6.0/baton-cloudamqp-v0.6.0-linux-amd64.tar.gz"
+      sha256 "024265bddff2aa8bd3698d458590972ae9e7493bd3b6aa14f963eeb969a15ada"
       def install
         bin.install "baton-cloudamqp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.5.0/baton-cloudamqp-v0.5.0-linux-arm64.tar.gz"
-      sha256 "7e88a647847f59f0687393360d72b1e372b05ca264f683ebed1f812e13e8d3ac"
+      url "https://github.com/ConductorOne/baton-cloudamqp/releases/download/v0.6.0/baton-cloudamqp-v0.6.0-linux-arm64.tar.gz"
+      sha256 "4412dff3ec6f14035e1920164deea4e2f8aef1505b0a0e4bd6d4fe3cf4032246"
       def install
         bin.install "baton-cloudamqp"
       end
