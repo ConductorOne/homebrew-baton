@@ -5,20 +5,20 @@
 class BatonDelinea < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.2"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.2.2/baton-delinea-v0.2.2-darwin-amd64.zip"
-      sha256 "a0fb81c8058932db506b48aa6f8a3b75cd17f84682248f6b346591a77df57750"
+      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.3.0/baton-delinea-v0.3.0-darwin-amd64.zip"
+      sha256 "63693e457f5bcb57eba52bcc094d2677e206c0db296cb8d5ae8908472d2fcf8b"
 
       def install
         bin.install "baton-delinea"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.2.2/baton-delinea-v0.2.2-darwin-arm64.zip"
-      sha256 "54b2235281329bae5ce9e14ae34f461d68c52185ee08ba68b75901d9aed7570e"
+      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.3.0/baton-delinea-v0.3.0-darwin-arm64.zip"
+      sha256 "2dda477b4e7b62629d832a49a70e3f03513a6a9b8332ee9b8112b390249c393e"
 
       def install
         bin.install "baton-delinea"
@@ -28,15 +28,15 @@ class BatonDelinea < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.2.2/baton-delinea-v0.2.2-linux-amd64.tar.gz"
-      sha256 "90b3267d5ea85d337af22dc2ca7fddeba50d90c48179c90990dcc844d6b88174"
+      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.3.0/baton-delinea-v0.3.0-linux-amd64.tar.gz"
+      sha256 "9edc5267349db0857e387c0eff4527a6c57a3311bc13a0d985ef1dbdbc65bf84"
       def install
         bin.install "baton-delinea"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.2.2/baton-delinea-v0.2.2-linux-arm64.tar.gz"
-      sha256 "d6acac02efe8594b5334d0eef13b385411c1b726850be7af82b250d779f598a3"
+      url "https://github.com/ConductorOne/baton-delinea/releases/download/v0.3.0/baton-delinea-v0.3.0-linux-arm64.tar.gz"
+      sha256 "4e9bf1a774c8c50a1377881681780d91cae527d647dda8176959f53ea3271c72"
       def install
         bin.install "baton-delinea"
       end
