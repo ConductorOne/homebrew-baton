@@ -5,20 +5,20 @@
 class BatonPerplexity < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.3.0/baton-perplexity-v0.3.0-darwin-amd64.zip"
-      sha256 "0f9deffef25e8d8902f339aee008ef3d9a323c8add98cfa9dfd1125b35ff2add"
+      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.4.0/baton-perplexity-v0.4.0-darwin-amd64.zip"
+      sha256 "aa3d42e0864eb8e3aa3af198ae39b858f01da584d5262209c0ecdfaf0a9e45d9"
 
       def install
         bin.install "baton-perplexity"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.3.0/baton-perplexity-v0.3.0-darwin-arm64.zip"
-      sha256 "fe16b0f4bd2913660538e8be80eca90063481afa756b400b5d532708b87d834b"
+      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.4.0/baton-perplexity-v0.4.0-darwin-arm64.zip"
+      sha256 "4427cce0bad31a8d274469622d28cf476e6ca80a0ef0fbe9aa77e91ba250d9d3"
 
       def install
         bin.install "baton-perplexity"
@@ -28,15 +28,15 @@ class BatonPerplexity < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.3.0/baton-perplexity-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f9c007c716b6eb1beb70fe26db1e2aa9ad9631f79264668f71abd75693b60c84"
+      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.4.0/baton-perplexity-v0.4.0-linux-amd64.tar.gz"
+      sha256 "28ad8c5fd4001e8cddf8711c9bbd1c2d2e64ef8610d879e3f0b8532691b5195d"
       def install
         bin.install "baton-perplexity"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.3.0/baton-perplexity-v0.3.0-linux-arm64.tar.gz"
-      sha256 "2aa57256b37186b178e87735407c6d65338cce8454556d169d806e6e5f2e5be2"
+      url "https://github.com/ConductorOne/baton-perplexity/releases/download/v0.4.0/baton-perplexity-v0.4.0-linux-arm64.tar.gz"
+      sha256 "d0357cdf61cceebc68c1c0b3456b16ff19e4bd302a946680def7fa1eeb56a5c4"
       def install
         bin.install "baton-perplexity"
       end
