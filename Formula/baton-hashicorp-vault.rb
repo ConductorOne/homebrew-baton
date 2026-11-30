@@ -5,20 +5,20 @@
 class BatonHashicorpVault < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.3.0/baton-hashicorp-vault-v0.3.0-darwin-amd64.zip"
-      sha256 "6aded6d44b7e87b46a76d236bda6270bfa596b38ddccc571313f376e853e75ac"
+      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.4.0/baton-hashicorp-vault-v0.4.0-darwin-amd64.zip"
+      sha256 "b6168774da16e3294b213774212635f32a55d06a22665beadb6ffcc31d714b10"
 
       def install
         bin.install "baton-hashicorp-vault"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.3.0/baton-hashicorp-vault-v0.3.0-darwin-arm64.zip"
-      sha256 "764145c0a524297da3a1f941039aa54d07946aad60fc94be33cf81afd20f1b69"
+      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.4.0/baton-hashicorp-vault-v0.4.0-darwin-arm64.zip"
+      sha256 "450f64f053c976a97a73391515926c2a875708dc4f9e4f20ab48536d2766b4c6"
 
       def install
         bin.install "baton-hashicorp-vault"
@@ -28,15 +28,15 @@ class BatonHashicorpVault < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.3.0/baton-hashicorp-vault-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f83d4d32a28df5a6c298b9da96f39e176e29f1fd0cca1a74f2800c730cf60bb2"
+      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.4.0/baton-hashicorp-vault-v0.4.0-linux-amd64.tar.gz"
+      sha256 "13971e9a6e5d6ee948f8591ce7d5a1058997c9096fd3e49a7918e12c70686d81"
       def install
         bin.install "baton-hashicorp-vault"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.3.0/baton-hashicorp-vault-v0.3.0-linux-arm64.tar.gz"
-      sha256 "05395f226bff719e0d0695a760c4cb98affc833d317e4d80389d86400f51ca30"
+      url "https://github.com/ConductorOne/baton-hashicorp-vault/releases/download/v0.4.0/baton-hashicorp-vault-v0.4.0-linux-arm64.tar.gz"
+      sha256 "08b50bc57679000b5e1e18ffd7d3c3a6ea6694918e074a04da980e4ae0f90d82"
       def install
         bin.install "baton-hashicorp-vault"
       end
