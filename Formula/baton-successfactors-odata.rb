@@ -5,20 +5,20 @@
 class BatonSuccessfactorsOdata < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.2.0/baton-successfactors-odata-v0.2.0-darwin-amd64.zip"
-      sha256 "bdcea9351ab47b3ee36a904b7e80d262e707bd12c12d4b73ecb6504066636174"
+      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.3.0/baton-successfactors-odata-v0.3.0-darwin-amd64.zip"
+      sha256 "5d72c2709ed7b63b0a4e3c1dbcca467cff122c4e07f30a9773d9b56179ebbc6b"
 
       def install
         bin.install "baton-successfactors-odata"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.2.0/baton-successfactors-odata-v0.2.0-darwin-arm64.zip"
-      sha256 "d93a14614051a5ce7d90cd77d99b629c5f04bfb002c494098fd0ba4872997980"
+      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.3.0/baton-successfactors-odata-v0.3.0-darwin-arm64.zip"
+      sha256 "d3fa2161c6fa8c32b5f36c945da68b177cf107c224c7c047c05ba2ec5efc03f9"
 
       def install
         bin.install "baton-successfactors-odata"
@@ -28,15 +28,15 @@ class BatonSuccessfactorsOdata < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.2.0/baton-successfactors-odata-v0.2.0-linux-amd64.tar.gz"
-      sha256 "f38618df43178232318c54401ff17ced098d325bedb37ce0590cd788c7c21abd"
+      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.3.0/baton-successfactors-odata-v0.3.0-linux-amd64.tar.gz"
+      sha256 "2e180687ce3def5761d4e69b536114899681220e79d8f5742af18dbb96065fcc"
       def install
         bin.install "baton-successfactors-odata"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.2.0/baton-successfactors-odata-v0.2.0-linux-arm64.tar.gz"
-      sha256 "31d94d4217eb736f8940c66dba8b2f74144a4a2306bf50b349c90e36630023f0"
+      url "https://github.com/ConductorOne/baton-successfactors-odata/releases/download/v0.3.0/baton-successfactors-odata-v0.3.0-linux-arm64.tar.gz"
+      sha256 "f04b926562ad7ddc6464bcb9e5d44e880df6ec8b776459c80167c7fe665571ba"
       def install
         bin.install "baton-successfactors-odata"
       end
