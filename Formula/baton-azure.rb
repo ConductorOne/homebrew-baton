@@ -5,20 +5,20 @@
 class BatonAzure < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "1.1.19-test-legacy-blobs"
+  version "1.1.19"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19-test-legacy-blobs/baton-azure-v1.1.19-test-legacy-blobs-darwin-amd64.zip"
-      sha256 "424533c96e63de92251b2566fe212bba5d32ffa7de2b8c60db74984be9705ea7"
+      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19/baton-azure-v1.1.19-darwin-amd64.zip"
+      sha256 "406e5da1f5cf21aa3fb06b332fdc549f0294c3be4a05453bdf0d03879a9dd733"
 
       def install
         bin.install "baton-azure"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19-test-legacy-blobs/baton-azure-v1.1.19-test-legacy-blobs-darwin-arm64.zip"
-      sha256 "86fbf0506334410a40a31f3dd85a3dd18fd3358f89e4f0b643677687522a8b19"
+      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19/baton-azure-v1.1.19-darwin-arm64.zip"
+      sha256 "3c8bee8d1f24756200fda61f7bf54d028e476a7b0149d8cf7891805a80f59f4d"
 
       def install
         bin.install "baton-azure"
@@ -28,15 +28,15 @@ class BatonAzure < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19-test-legacy-blobs/baton-azure-v1.1.19-test-legacy-blobs-linux-amd64.tar.gz"
-      sha256 "124b720206c19f8caaf3f386194b39ca46495832160050cb7caa1bb58fef7108"
+      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19/baton-azure-v1.1.19-linux-amd64.tar.gz"
+      sha256 "ab02f0d5cc662de2875fd5d78f7f8db15e27d2edcae9e9821ea80dbd8ceb06e6"
       def install
         bin.install "baton-azure"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19-test-legacy-blobs/baton-azure-v1.1.19-test-legacy-blobs-linux-arm64.tar.gz"
-      sha256 "0330892497001f2e8d63754af80d7946a1c7f166f80ca704bb16fc4bf1516bfc"
+      url "https://github.com/ConductorOne/baton-azure/releases/download/v1.1.19/baton-azure-v1.1.19-linux-arm64.tar.gz"
+      sha256 "7a827f5836ad8a26d138f2475cbf618fb0f442003fdc161bd0cd1a03580752e4"
       def install
         bin.install "baton-azure"
       end
