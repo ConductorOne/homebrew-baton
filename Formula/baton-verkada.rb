@@ -5,20 +5,20 @@
 class BatonVerkada < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.2.0/baton-verkada-v0.2.0-darwin-amd64.zip"
-      sha256 "c03da19d348d9dff67384f2476f85cb9b7521e21c46f9476d8bab1d6fc60d180"
+      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.3.0/baton-verkada-v0.3.0-darwin-amd64.zip"
+      sha256 "6aee8eee57927cf18dbf4b678bddacb81ab07802a592c9e624dc2c231a13dee7"
 
       def install
         bin.install "baton-verkada"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.2.0/baton-verkada-v0.2.0-darwin-arm64.zip"
-      sha256 "0657c2e8a6ac41545a4fc0e870dd33f4a584ff79245a4d0bd67dd144e4b6fe1b"
+      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.3.0/baton-verkada-v0.3.0-darwin-arm64.zip"
+      sha256 "368d556587203622a1b35f7a282b2149c5ad6375d34f1e5e59af009c22ec6ba3"
 
       def install
         bin.install "baton-verkada"
@@ -28,15 +28,15 @@ class BatonVerkada < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.2.0/baton-verkada-v0.2.0-linux-amd64.tar.gz"
-      sha256 "6d727c70404ce516a3e7dd80ef17d649938ceee569678a5eb0d85155c0e5b135"
+      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.3.0/baton-verkada-v0.3.0-linux-amd64.tar.gz"
+      sha256 "15a47470c5fa83bd7a8726f9a0cb5f8badd398bdc0a49eac89e16b4b681df349"
       def install
         bin.install "baton-verkada"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.2.0/baton-verkada-v0.2.0-linux-arm64.tar.gz"
-      sha256 "1c0d35606188ca98e55affb19f602bd91e580c14d00f1c1943b03069f8614dff"
+      url "https://github.com/ConductorOne/baton-verkada/releases/download/v0.3.0/baton-verkada-v0.3.0-linux-arm64.tar.gz"
+      sha256 "680747d1641d44fa5ad18c03c5613eb095ff8a4d18dc45c49d30c8378886887a"
       def install
         bin.install "baton-verkada"
       end
