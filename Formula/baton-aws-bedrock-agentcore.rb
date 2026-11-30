@@ -5,20 +5,20 @@
 class BatonAwsBedrockAgentcore < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.3.0/baton-aws-bedrock-agentcore-v0.3.0-darwin-amd64.zip"
-      sha256 "98ea939d615cbf6c087bec024619f8dd08c2d1a360c109013350c256086dcf1b"
+      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.4.0/baton-aws-bedrock-agentcore-v0.4.0-darwin-amd64.zip"
+      sha256 "85145034a9d17d948109327c88d548686e9a5303e2cea1a106149f24bf25f5b5"
 
       def install
         bin.install "baton-aws-bedrock-agentcore"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.3.0/baton-aws-bedrock-agentcore-v0.3.0-darwin-arm64.zip"
-      sha256 "262de617b72520354aed556e42965d68db9693c634730eea015a3988b39d1fa2"
+      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.4.0/baton-aws-bedrock-agentcore-v0.4.0-darwin-arm64.zip"
+      sha256 "868ba89d73336e057bed67f6f975a52b35fc03d33ba08505feb3a7759bda9e7c"
 
       def install
         bin.install "baton-aws-bedrock-agentcore"
@@ -28,15 +28,15 @@ class BatonAwsBedrockAgentcore < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.3.0/baton-aws-bedrock-agentcore-v0.3.0-linux-amd64.tar.gz"
-      sha256 "d092250ee00a17a0dc9ff973479d14238be91145ed92503618c306cc88572ef6"
+      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.4.0/baton-aws-bedrock-agentcore-v0.4.0-linux-amd64.tar.gz"
+      sha256 "8af1c0995b0b94975752cdb553fe68241f3eb64559613976a78081eeca826863"
       def install
         bin.install "baton-aws-bedrock-agentcore"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.3.0/baton-aws-bedrock-agentcore-v0.3.0-linux-arm64.tar.gz"
-      sha256 "8f10b8ed932e52ac5dd60f9056ff8a1b58bf36c587d0eb9e05d5096e53487818"
+      url "https://github.com/ConductorOne/baton-aws-bedrock-agentcore/releases/download/v0.4.0/baton-aws-bedrock-agentcore-v0.4.0-linux-arm64.tar.gz"
+      sha256 "ed6b14a4436096756715f1a067c20808a609350bc1f0cd71221726474501d5b4"
       def install
         bin.install "baton-aws-bedrock-agentcore"
       end
