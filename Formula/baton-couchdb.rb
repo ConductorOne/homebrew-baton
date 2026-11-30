@@ -5,20 +5,20 @@
 class BatonCouchdb < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.3.0/baton-couchdb-v0.3.0-darwin-amd64.zip"
-      sha256 "9185dfd5a067e3874e0ced687a7c0b25a58be9fee1118f02249fc825dc5608ce"
+      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.4.0/baton-couchdb-v0.4.0-darwin-amd64.zip"
+      sha256 "82de6f28bb3d86710b5e2810601b3f5130ff826a186c9c5638b1d86e6f20de50"
 
       def install
         bin.install "baton-couchdb"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.3.0/baton-couchdb-v0.3.0-darwin-arm64.zip"
-      sha256 "430b0ea875c0ed63db9a042bfe99c51188e63deb344a28ffd873fc0f46b6d9d0"
+      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.4.0/baton-couchdb-v0.4.0-darwin-arm64.zip"
+      sha256 "231c01e79b285625799f13e94aad172522e2ee5143df3cdda06b8eae3a976afb"
 
       def install
         bin.install "baton-couchdb"
@@ -28,15 +28,15 @@ class BatonCouchdb < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.3.0/baton-couchdb-v0.3.0-linux-amd64.tar.gz"
-      sha256 "a26592a1a6b37984546586e0d308cb481ceeb7e4dce321caf35363921e5f5c69"
+      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.4.0/baton-couchdb-v0.4.0-linux-amd64.tar.gz"
+      sha256 "49c291efb25d6522e26a36a3b5936d37ff931e71d8ab55ec79cfceb7677f1832"
       def install
         bin.install "baton-couchdb"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.3.0/baton-couchdb-v0.3.0-linux-arm64.tar.gz"
-      sha256 "0b9396c6d69ace0c0d42de7662d9135c1e9581dda0859e5bf538803c255ae477"
+      url "https://github.com/ConductorOne/baton-couchdb/releases/download/v0.4.0/baton-couchdb-v0.4.0-linux-arm64.tar.gz"
+      sha256 "d20358aecb3ab2481fc62222cef0acbae0b70f8554efc2584fb594c5737d9413"
       def install
         bin.install "baton-couchdb"
       end
