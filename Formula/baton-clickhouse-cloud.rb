@@ -5,20 +5,20 @@
 class BatonClickhouseCloud < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.5.0/baton-clickhouse-cloud-v0.5.0-darwin-amd64.zip"
-      sha256 "25914b4ed7ef6fe6858d707c10198bdfaf25b21984b5a6c6afdbeda9248502b0"
+      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.6.0/baton-clickhouse-cloud-v0.6.0-darwin-amd64.zip"
+      sha256 "df1410116c41a6a9ad5af968fa0f095e7044d14f6a4cdc4e3b6952553ba26f91"
 
       def install
         bin.install "baton-clickhouse-cloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.5.0/baton-clickhouse-cloud-v0.5.0-darwin-arm64.zip"
-      sha256 "a19e9989a04e1ddac31cf29dc4dd6d3598a1479511f3769cdace1acfe866c26f"
+      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.6.0/baton-clickhouse-cloud-v0.6.0-darwin-arm64.zip"
+      sha256 "c6b812c41bcae66e6c9f4d39d36f0441a3b9b0f2136a47108600e8e0f0581c1e"
 
       def install
         bin.install "baton-clickhouse-cloud"
@@ -28,15 +28,15 @@ class BatonClickhouseCloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.5.0/baton-clickhouse-cloud-v0.5.0-linux-amd64.tar.gz"
-      sha256 "e7fbbbf94d545a6aaa4430cc12803d948a100671a3e467fb3fe7b1a8f67aa261"
+      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.6.0/baton-clickhouse-cloud-v0.6.0-linux-amd64.tar.gz"
+      sha256 "ce881918f497f5feedf867c32243b5ec2cd5c096f76cf56c6225f63872dbacf5"
       def install
         bin.install "baton-clickhouse-cloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.5.0/baton-clickhouse-cloud-v0.5.0-linux-arm64.tar.gz"
-      sha256 "853458742cdfcb8856be8efcb326e29d22cf4a12b7d8e3bbec2144da66498200"
+      url "https://github.com/ConductorOne/baton-clickhouse-cloud/releases/download/v0.6.0/baton-clickhouse-cloud-v0.6.0-linux-arm64.tar.gz"
+      sha256 "7aa85cadefcce921c2ce42d13bb00db342db288ffd1e2845a914f3d0f64b79df"
       def install
         bin.install "baton-clickhouse-cloud"
       end
