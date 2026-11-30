@@ -5,20 +5,20 @@
 class BatonArcticWolf < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.3.0/baton-arctic-wolf-v0.3.0-darwin-amd64.zip"
-      sha256 "b426637edbaa6c5759416b21c76b0644b637e083d5cf1f4d38f3259e768ed449"
+      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.4.0/baton-arctic-wolf-v0.4.0-darwin-amd64.zip"
+      sha256 "48598bca1ee6ca67e1a89e554c81a656f6490df88cd5c21e60278e846d01f8e3"
 
       def install
         bin.install "baton-arctic-wolf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.3.0/baton-arctic-wolf-v0.3.0-darwin-arm64.zip"
-      sha256 "5f57ecb5c2aa64ad8b70eb794ee8b1ac50a037b64aadc712c6afa170be733f65"
+      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.4.0/baton-arctic-wolf-v0.4.0-darwin-arm64.zip"
+      sha256 "2c0fa0e0d7d6e274b137e758ba77778877f1abe910fc681bc2a43cc05aa7de27"
 
       def install
         bin.install "baton-arctic-wolf"
@@ -28,15 +28,15 @@ class BatonArcticWolf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.3.0/baton-arctic-wolf-v0.3.0-linux-amd64.tar.gz"
-      sha256 "2ddce439249b6014a658c5be836a07f85af4cb283dca3e8602b92ec1c1750a53"
+      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.4.0/baton-arctic-wolf-v0.4.0-linux-amd64.tar.gz"
+      sha256 "559cb0fb6175ead6f33f162457b18db71d8741917f33616851081dd75df09465"
       def install
         bin.install "baton-arctic-wolf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.3.0/baton-arctic-wolf-v0.3.0-linux-arm64.tar.gz"
-      sha256 "86b868b263e815992342b8b90bc6e2969325de00cbd8da5da80b0cd49d313dca"
+      url "https://github.com/ConductorOne/baton-arctic-wolf/releases/download/v0.4.0/baton-arctic-wolf-v0.4.0-linux-arm64.tar.gz"
+      sha256 "720be8859e685b17cc6f78f35b03cf863f62ff03898c674c348a578e64640698"
       def install
         bin.install "baton-arctic-wolf"
       end
