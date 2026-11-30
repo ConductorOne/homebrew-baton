@@ -5,20 +5,20 @@
 class BatonPipedrive < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.5.0/baton-pipedrive-v0.5.0-darwin-amd64.zip"
-      sha256 "473b5060d731e7696fa008339f0fc8cebb5bbabb4a2c69fb9e3190718c5cada0"
+      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.6.0/baton-pipedrive-v0.6.0-darwin-amd64.zip"
+      sha256 "433575670c540497a0de624aa7130d4c96e2692420b00f7726fa09838f9b6bc0"
 
       def install
         bin.install "baton-pipedrive"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.5.0/baton-pipedrive-v0.5.0-darwin-arm64.zip"
-      sha256 "e69f2655fd3baa7f0b7391f8080fb813f242cc81387aa40ac70fa81b34dd981f"
+      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.6.0/baton-pipedrive-v0.6.0-darwin-arm64.zip"
+      sha256 "2582cee2186184cdd898dbaf0806acf0231ef06496d33e70195975e80e996e40"
 
       def install
         bin.install "baton-pipedrive"
@@ -28,15 +28,15 @@ class BatonPipedrive < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.5.0/baton-pipedrive-v0.5.0-linux-amd64.tar.gz"
-      sha256 "9788b0de009efe17db5d9258cfa3a19f89ecb96fe3399c3203a9050c80b4441c"
+      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.6.0/baton-pipedrive-v0.6.0-linux-amd64.tar.gz"
+      sha256 "636d8b04720123dca97ba882b043eadcfe32712ed0033b6f77707dbdecffc1af"
       def install
         bin.install "baton-pipedrive"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.5.0/baton-pipedrive-v0.5.0-linux-arm64.tar.gz"
-      sha256 "d02152fcd04fb4ad10de6c0d08a7b057e0fabe033277a71cc0918d1c9f33bb35"
+      url "https://github.com/ConductorOne/baton-pipedrive/releases/download/v0.6.0/baton-pipedrive-v0.6.0-linux-arm64.tar.gz"
+      sha256 "abb5b4f427a1e1726553c09859bed7fd05ab375d12c84ebc634a5a4321017050"
       def install
         bin.install "baton-pipedrive"
       end
