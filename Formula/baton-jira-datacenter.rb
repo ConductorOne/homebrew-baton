@@ -5,20 +5,20 @@
 class BatonJiraDatacenter < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.5.0/baton-jira-datacenter-v0.5.0-darwin-amd64.zip"
-      sha256 "c6ceb030517188141de094df82641e3eaebb540e7653cbe9486fccb06cd77809"
+      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.6.0/baton-jira-datacenter-v0.6.0-darwin-amd64.zip"
+      sha256 "ca11624232069a1ad49d9ec41bbcf4bbc967663359c83fe9c8fa0db3abd8e707"
 
       def install
         bin.install "baton-jira-datacenter"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.5.0/baton-jira-datacenter-v0.5.0-darwin-arm64.zip"
-      sha256 "add7d1b921c56285857cc29675491e5b2068416e2f02275515dd30a91b366c47"
+      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.6.0/baton-jira-datacenter-v0.6.0-darwin-arm64.zip"
+      sha256 "1880b06ac89eb753fdffef5925de8c521869b10d5076c629af3b0c56a5124c17"
 
       def install
         bin.install "baton-jira-datacenter"
@@ -28,15 +28,15 @@ class BatonJiraDatacenter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.5.0/baton-jira-datacenter-v0.5.0-linux-amd64.tar.gz"
-      sha256 "0645b274ec3ba23eaee20266635db57cde8857175ea67be6bde14242e5b54d9a"
+      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.6.0/baton-jira-datacenter-v0.6.0-linux-amd64.tar.gz"
+      sha256 "f4a9d24d3b89c3641210eff1d8892280a6beabb166371d3f5b063a35bcd54d6f"
       def install
         bin.install "baton-jira-datacenter"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.5.0/baton-jira-datacenter-v0.5.0-linux-arm64.tar.gz"
-      sha256 "0ff015275356b7722f936f39848fb943f3d6b9cbe598bcca23815a985a1f2705"
+      url "https://github.com/ConductorOne/baton-jira-datacenter/releases/download/v0.6.0/baton-jira-datacenter-v0.6.0-linux-arm64.tar.gz"
+      sha256 "104d5a78ee6aa369e97b76d4b57c6ba2301174f11153f75ae9d09ff8fe70e023"
       def install
         bin.install "baton-jira-datacenter"
       end
