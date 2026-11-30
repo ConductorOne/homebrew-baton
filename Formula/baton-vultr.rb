@@ -5,20 +5,20 @@
 class BatonVultr < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.4.0/baton-vultr-v0.4.0-darwin-amd64.zip"
-      sha256 "8661a664f75403dc178a86dfbb8035095dc548c299b18ed802d06d44427900b6"
+      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.5.0/baton-vultr-v0.5.0-darwin-amd64.zip"
+      sha256 "113d691d9657381fabe150d4a727422104c20ab66fe7063da3f68139767e8ce4"
 
       def install
         bin.install "baton-vultr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.4.0/baton-vultr-v0.4.0-darwin-arm64.zip"
-      sha256 "17e4eac9f53515eb651f25c891f86762c13cbff4a9e9b40826741bea9cf44e9f"
+      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.5.0/baton-vultr-v0.5.0-darwin-arm64.zip"
+      sha256 "7b3220dd3e5bf0398bb657956a7ed2a0ba2c6f5e049d43dbdef137a2c03fbfb8"
 
       def install
         bin.install "baton-vultr"
@@ -28,15 +28,15 @@ class BatonVultr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.4.0/baton-vultr-v0.4.0-linux-amd64.tar.gz"
-      sha256 "d84d7edb89d549e71f6f349de77a84b0337de76b7b41fdc7e489c2a3585f5fde"
+      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.5.0/baton-vultr-v0.5.0-linux-amd64.tar.gz"
+      sha256 "3d90e7485957af46e4dc05c6bd60cb24e88670818504206f62cd669714475091"
       def install
         bin.install "baton-vultr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.4.0/baton-vultr-v0.4.0-linux-arm64.tar.gz"
-      sha256 "2811238521a12793247b26ed73b1804888215f3d4290a93d52b23e4ed5c66747"
+      url "https://github.com/ConductorOne/baton-vultr/releases/download/v0.5.0/baton-vultr-v0.5.0-linux-arm64.tar.gz"
+      sha256 "37904d41cd81f2d9e0e43cb79b4cc6e80dfe6964a27c5752f3a34d7ce366bdbd"
       def install
         bin.install "baton-vultr"
       end
