@@ -5,20 +5,20 @@
 class BatonSevenshifts < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.5.0/baton-sevenshifts-v0.5.0-darwin-amd64.zip"
-      sha256 "3c9647b427370d4383a64cef72e1eb6e8d05a870b10613dad2dc8da75adda76f"
+      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.6.0/baton-sevenshifts-v0.6.0-darwin-amd64.zip"
+      sha256 "98bbea6c8e424c5da0d62c1460a3c4efe5e048efe70dd49d26c2e9d003f57538"
 
       def install
         bin.install "baton-sevenshifts"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.5.0/baton-sevenshifts-v0.5.0-darwin-arm64.zip"
-      sha256 "15912f270d0d0b2ac81fdfdfec73213064e13ffefcb80b76bb7a1cf42229a3d1"
+      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.6.0/baton-sevenshifts-v0.6.0-darwin-arm64.zip"
+      sha256 "69b8376b31ce0cb03a1b024c617e99a6440f965bf9eb91afe42785206ecf6a3d"
 
       def install
         bin.install "baton-sevenshifts"
@@ -28,15 +28,15 @@ class BatonSevenshifts < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.5.0/baton-sevenshifts-v0.5.0-linux-amd64.tar.gz"
-      sha256 "cdf0e37fd3cad9118608e9cdfd867278049493d1bdc8a52bc2ddf65fc0cf18d9"
+      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.6.0/baton-sevenshifts-v0.6.0-linux-amd64.tar.gz"
+      sha256 "37ed2639cf306f7badf884957afc835a4e32474354b8a04510aa42eda8cd392a"
       def install
         bin.install "baton-sevenshifts"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.5.0/baton-sevenshifts-v0.5.0-linux-arm64.tar.gz"
-      sha256 "1ca73622bd2f783d6fa60ae0b4f9bc4dc6faa99f42f28d43bfbe78bdf54790e9"
+      url "https://github.com/ConductorOne/baton-sevenshifts/releases/download/v0.6.0/baton-sevenshifts-v0.6.0-linux-arm64.tar.gz"
+      sha256 "1682abef8442941828857aa697a23d528b879cf57d8085023304236823250bca"
       def install
         bin.install "baton-sevenshifts"
       end
