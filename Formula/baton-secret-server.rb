@@ -5,20 +5,20 @@
 class BatonSecretServer < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.3.0/baton-secret-server-v0.3.0-darwin-amd64.zip"
-      sha256 "ea6a7c445442eb4a0fde5ee699b64d630aa920299d29586c1765b85c28ecb652"
+      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.4.0/baton-secret-server-v0.4.0-darwin-amd64.zip"
+      sha256 "1b721a06c19c6bbe44804495f1da3f3296b911ebad59c156b2f463e40ef5ad08"
 
       def install
         bin.install "baton-secret-server"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.3.0/baton-secret-server-v0.3.0-darwin-arm64.zip"
-      sha256 "9aa933fd4f500282c663b9670dcf9a691de914910cff88c9d2ded6922301f8d5"
+      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.4.0/baton-secret-server-v0.4.0-darwin-arm64.zip"
+      sha256 "040875c311e4d31518da2e5fce4a3203a9038b6830ad13106d615a7fb5ffce8c"
 
       def install
         bin.install "baton-secret-server"
@@ -28,15 +28,15 @@ class BatonSecretServer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.3.0/baton-secret-server-v0.3.0-linux-amd64.tar.gz"
-      sha256 "11ca27b239599f2b1bf4bc809deb4a7249ace4d67f979dd834f964ca88f2951b"
+      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.4.0/baton-secret-server-v0.4.0-linux-amd64.tar.gz"
+      sha256 "1c79bd9a9bea46b875ee3ac76968106827f330e083cdada4ede6b0a116ef9101"
       def install
         bin.install "baton-secret-server"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.3.0/baton-secret-server-v0.3.0-linux-arm64.tar.gz"
-      sha256 "931ce48bbdc304f5181d26912b45fdbd68102be991d297bb0183e26c0e30194a"
+      url "https://github.com/ConductorOne/baton-secret-server/releases/download/v0.4.0/baton-secret-server-v0.4.0-linux-arm64.tar.gz"
+      sha256 "8b84510c9e41065dc77cc7195844035da21204772f677a9b8c4407e124e9fc41"
       def install
         bin.install "baton-secret-server"
       end
