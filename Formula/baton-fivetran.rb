@@ -5,20 +5,20 @@
 class BatonFivetran < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.3"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.1.3/baton-fivetran-v0.1.3-darwin-amd64.zip"
-      sha256 "d91674a011ac0618ece24e2584e9ac67d93663725776db11caf865eea4ffe254"
+      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.2.0/baton-fivetran-v0.2.0-darwin-amd64.zip"
+      sha256 "58c92a49340ac62208c6c3e885bb3c7f131469ccaf62c0da91ed5c1ebb429d31"
 
       def install
         bin.install "baton-fivetran"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.1.3/baton-fivetran-v0.1.3-darwin-arm64.zip"
-      sha256 "0603563f22b1facf0edfb52e49dcfb91bc442653f815b13fae58d369b464c069"
+      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.2.0/baton-fivetran-v0.2.0-darwin-arm64.zip"
+      sha256 "8167b52b04314c862a50211a1c35d076e21e66efd187c303a71ff85f3fab2cc1"
 
       def install
         bin.install "baton-fivetran"
@@ -28,15 +28,15 @@ class BatonFivetran < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.1.3/baton-fivetran-v0.1.3-linux-amd64.tar.gz"
-      sha256 "53b4f1f880744d2b8434a902e62d2bb7efe8d8b6e553f4a3fd24d95b0fdfbd6a"
+      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.2.0/baton-fivetran-v0.2.0-linux-amd64.tar.gz"
+      sha256 "be02343bd96092a709da5efe4bf0363c05913f3dacd140ddcdde16410864c063"
       def install
         bin.install "baton-fivetran"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.1.3/baton-fivetran-v0.1.3-linux-arm64.tar.gz"
-      sha256 "32ea29b7628e63a5f5c18c4dd2641c64112823420e04ab01dfe5a67e434415f2"
+      url "https://github.com/ConductorOne/baton-fivetran/releases/download/v0.2.0/baton-fivetran-v0.2.0-linux-arm64.tar.gz"
+      sha256 "1542bdbc5e9ef46dd8d35ea0a61861f3ccb7c5759f6961a394e571040d224147"
       def install
         bin.install "baton-fivetran"
       end
