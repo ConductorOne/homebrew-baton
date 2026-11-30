@@ -5,20 +5,20 @@
 class BatonMysql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.1-test-fix-role-membership"
+  version "0.4.1-test-fix-privilege"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-role-membership/baton-mysql-v0.4.1-test-fix-role-membership-darwin-amd64.zip"
-      sha256 "ef3882120771a316cc69788d915b767f58267d495a72d0b6b898b476a09436d4"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-darwin-amd64.zip"
+      sha256 "97ad7a1fc71ab2b542a298b7bcc308a29a11ead61146ec238acb8ad831a29644"
 
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-role-membership/baton-mysql-v0.4.1-test-fix-role-membership-darwin-arm64.zip"
-      sha256 "54832e2c3b55f97a1b2c5c89c50283ec9c7dbf578770ce14d71f495c80f59fb5"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-darwin-arm64.zip"
+      sha256 "c4f91a74494090816567433dd07b9d9ec3471f0f787dba7181591e0f88fd34d7"
 
       def install
         bin.install "baton-mysql"
@@ -28,15 +28,15 @@ class BatonMysql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-role-membership/baton-mysql-v0.4.1-test-fix-role-membership-linux-amd64.tar.gz"
-      sha256 "eb2f17b55d6e42009018eaac00ba89784e834d3d7e16a2e06569d3e6e213cc3f"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-linux-amd64.tar.gz"
+      sha256 "ba422bd2e74a191aa41194a20e445dea286ae76b60408a3a8c1fa48e3dba9e62"
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-role-membership/baton-mysql-v0.4.1-test-fix-role-membership-linux-arm64.tar.gz"
-      sha256 "574cec0efbd1d0cedc9f0533f26a23f9fbe1e85b947ff1bba23f51f10d40593f"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-linux-arm64.tar.gz"
+      sha256 "49de70521b563af1b041c7fb7e94cd81e16f060785a1f851e778fbf8540d528b"
       def install
         bin.install "baton-mysql"
       end
