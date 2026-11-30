@@ -5,20 +5,20 @@
 class BatonPrismhr < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.2.0/baton-prismhr-v0.2.0-darwin-amd64.zip"
-      sha256 "f279669eabf38d9ff02f5bf63cf407b1d91c0afe64e0b10762c1b83faf0ec46b"
+      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.3.0/baton-prismhr-v0.3.0-darwin-amd64.zip"
+      sha256 "4737a9a39caf21414fb2b2b01e5708356cacebfdef0585e93c38aedce4bd67f9"
 
       def install
         bin.install "baton-prismhr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.2.0/baton-prismhr-v0.2.0-darwin-arm64.zip"
-      sha256 "2118a30bc73d5ed755711142d27f3c3307bffebea3e18e62309485c747f07701"
+      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.3.0/baton-prismhr-v0.3.0-darwin-arm64.zip"
+      sha256 "e44c07c08b7b9f4ac68509d55cf282fea1e6df43bb564d9e750ebea7e651946b"
 
       def install
         bin.install "baton-prismhr"
@@ -28,15 +28,15 @@ class BatonPrismhr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.2.0/baton-prismhr-v0.2.0-linux-amd64.tar.gz"
-      sha256 "19e86de833cc5e3e66783aa6e400ad19adc0e534b277bdd93dd96267c55de3f2"
+      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.3.0/baton-prismhr-v0.3.0-linux-amd64.tar.gz"
+      sha256 "40a725724a01cf47e571e605893ad74f1850b2faea15431c7b09fb359af10b70"
       def install
         bin.install "baton-prismhr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.2.0/baton-prismhr-v0.2.0-linux-arm64.tar.gz"
-      sha256 "c60c1b704ccd6363895414e4c8324febf89daf14f0fd0eea3616cfe9a13b6c58"
+      url "https://github.com/ConductorOne/baton-prismhr/releases/download/v0.3.0/baton-prismhr-v0.3.0-linux-arm64.tar.gz"
+      sha256 "a5d8082d5a0d3f70da5d6ea4bee41619a5c80479dea2685c6821303cf5841764"
       def install
         bin.install "baton-prismhr"
       end
