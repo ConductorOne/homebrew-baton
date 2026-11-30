@@ -5,20 +5,20 @@
 class BatonZscalerZidentity < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.5.0/baton-zscaler-zidentity-v0.5.0-darwin-amd64.zip"
-      sha256 "a2d73656ccb8157f34e622ae1776efbf29e663ae7cc36291c9e3c3b404349ec2"
+      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.6.0/baton-zscaler-zidentity-v0.6.0-darwin-amd64.zip"
+      sha256 "09bbb122d318a74def6e3a335489ed1fff5e49a3065bdf09f206a0db05bc1255"
 
       def install
         bin.install "baton-zscaler-zidentity"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.5.0/baton-zscaler-zidentity-v0.5.0-darwin-arm64.zip"
-      sha256 "3646f0c4957ee3e645d6140ce5e3efe2c9eab69cfb114f24202e37dda5702cc9"
+      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.6.0/baton-zscaler-zidentity-v0.6.0-darwin-arm64.zip"
+      sha256 "e6bd543323c0c7a18a656e806a932540461156afd2fb78c61388e0a45b893fa1"
 
       def install
         bin.install "baton-zscaler-zidentity"
@@ -28,15 +28,15 @@ class BatonZscalerZidentity < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.5.0/baton-zscaler-zidentity-v0.5.0-linux-amd64.tar.gz"
-      sha256 "787417fc66f223cebaf4a4e4237501afac45708a0174e03ba4bc613b3ed89036"
+      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.6.0/baton-zscaler-zidentity-v0.6.0-linux-amd64.tar.gz"
+      sha256 "080f66fa7e008ae93d9b56efa92174145d45dd66042a898efe9a72d9ec19ecce"
       def install
         bin.install "baton-zscaler-zidentity"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.5.0/baton-zscaler-zidentity-v0.5.0-linux-arm64.tar.gz"
-      sha256 "c13a8f4cf4dce068e9a186668dcff953c495ea32bc43dc4718a86dea2ae90c94"
+      url "https://github.com/ConductorOne/baton-zscaler-zidentity/releases/download/v0.6.0/baton-zscaler-zidentity-v0.6.0-linux-arm64.tar.gz"
+      sha256 "dfcca034db0d7595e0ec45e4b1aa0abd76015242fd95d6e4e0facc3c43791421"
       def install
         bin.install "baton-zscaler-zidentity"
       end
