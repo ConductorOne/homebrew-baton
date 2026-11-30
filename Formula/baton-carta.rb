@@ -5,20 +5,20 @@
 class BatonCarta < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.3.0/baton-carta-v0.3.0-darwin-amd64.zip"
-      sha256 "d24f62bf73eb53ecbe29acfd10008d99a4fbe1779c3e2e60684d2437860081f9"
+      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.4.0/baton-carta-v0.4.0-darwin-amd64.zip"
+      sha256 "b4d52ba378764c8aebbec59a89c5f50e06ec2738ea22dbb2084d85fc880b05fb"
 
       def install
         bin.install "baton-carta"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.3.0/baton-carta-v0.3.0-darwin-arm64.zip"
-      sha256 "36445e74a16ffe6bb05b3ad81f86238e8f037dec662c34926580babca48091af"
+      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.4.0/baton-carta-v0.4.0-darwin-arm64.zip"
+      sha256 "63e341dce431be6764b30ceb9c8faa57cde70fd08e380564ca8271e7758b2a41"
 
       def install
         bin.install "baton-carta"
@@ -28,15 +28,15 @@ class BatonCarta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.3.0/baton-carta-v0.3.0-linux-amd64.tar.gz"
-      sha256 "3e6d1932cb9fead547dc6d64511ad4b3250290d917c5a0f514675ff3d3c62e61"
+      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.4.0/baton-carta-v0.4.0-linux-amd64.tar.gz"
+      sha256 "97100f1129a1ddf3bed5c481f4d0dc64d92f3c9cd2df76a96cfc2ff471f8b27f"
       def install
         bin.install "baton-carta"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.3.0/baton-carta-v0.3.0-linux-arm64.tar.gz"
-      sha256 "beda74877dc93762b921d06a3995f66453821e830aec50434d1fa80deb962617"
+      url "https://github.com/ConductorOne/baton-carta/releases/download/v0.4.0/baton-carta-v0.4.0-linux-arm64.tar.gz"
+      sha256 "200672c2ad30b8db416b9826cfdd21c5f1d5b1393444b8408e558e52d3b0c463"
       def install
         bin.install "baton-carta"
       end
