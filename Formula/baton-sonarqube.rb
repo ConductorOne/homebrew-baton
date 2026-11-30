@@ -5,20 +5,20 @@
 class BatonSonarqube < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.2.0/baton-sonarqube-v0.2.0-darwin-amd64.zip"
-      sha256 "b0db615817b6abad3e9628cfdb83c051efe9059146f872322ea604b2457ed658"
+      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.3.0/baton-sonarqube-v0.3.0-darwin-amd64.zip"
+      sha256 "b02de65b81413f0120896f52b6e6ac88cb14b29b5f35c0b7f871c6bb2331dc30"
 
       def install
         bin.install "baton-sonarqube"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.2.0/baton-sonarqube-v0.2.0-darwin-arm64.zip"
-      sha256 "c4e76983d164d8ced4c605b9ed067c39586eecc5e8a10e51a964e99441b9967c"
+      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.3.0/baton-sonarqube-v0.3.0-darwin-arm64.zip"
+      sha256 "5e130488b71958508baa89c8454719a59e748eee31ccd39dcb9dc0ffa20f1fa8"
 
       def install
         bin.install "baton-sonarqube"
@@ -28,15 +28,15 @@ class BatonSonarqube < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.2.0/baton-sonarqube-v0.2.0-linux-amd64.tar.gz"
-      sha256 "7c0d5f2c1f3793fe40ec1cf8cab937cc46df6badea811958655d8dd7d9b15f62"
+      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.3.0/baton-sonarqube-v0.3.0-linux-amd64.tar.gz"
+      sha256 "b0ec6d03e187cf10d3ba67cf63fdf7b8f30e4b97f628e9db9db015b281a68cd6"
       def install
         bin.install "baton-sonarqube"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.2.0/baton-sonarqube-v0.2.0-linux-arm64.tar.gz"
-      sha256 "1d32e32da8fa21d3be0ee92ff8669d9500d10e3d0e8a1bfd94a6fa70d1a81f56"
+      url "https://github.com/ConductorOne/baton-sonarqube/releases/download/v0.3.0/baton-sonarqube-v0.3.0-linux-arm64.tar.gz"
+      sha256 "1487b3bd7335834264e61ba7466344ba09e2fd4b9861af499d9d53ad91b58021"
       def install
         bin.install "baton-sonarqube"
       end
