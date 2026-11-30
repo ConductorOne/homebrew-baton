@@ -5,20 +5,20 @@
 class BatonPostgresql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.6.0/baton-postgresql-v0.6.0-darwin-amd64.zip"
-      sha256 "2ae20ddadbbb2f31fdf18556535a02f0858bb1146075383679cf745bf8fc2b19"
+      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.7.0/baton-postgresql-v0.7.0-darwin-amd64.zip"
+      sha256 "80914025b6acd66373ce510bb296951c117202ef9094d1b90664485e9f036f29"
 
       def install
         bin.install "baton-postgresql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.6.0/baton-postgresql-v0.6.0-darwin-arm64.zip"
-      sha256 "5baf1ccc540bb986db7695d9ab8bda65b83b09638498d614214d9a2bb4c4acc1"
+      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.7.0/baton-postgresql-v0.7.0-darwin-arm64.zip"
+      sha256 "fb9b12a27d842ea8e3c6d7918c53edb72b68571ceb50e0cb6a6c9794d8a1caf4"
 
       def install
         bin.install "baton-postgresql"
@@ -28,15 +28,15 @@ class BatonPostgresql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.6.0/baton-postgresql-v0.6.0-linux-amd64.tar.gz"
-      sha256 "fa16aeff2ca7460ac1431ccef8653173892a49538c57814026e7e04505fd52f5"
+      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.7.0/baton-postgresql-v0.7.0-linux-amd64.tar.gz"
+      sha256 "711087aba1b52c85f58b57ffd1a9df9e2a5e0d18703a77ef71a17f78f3560d59"
       def install
         bin.install "baton-postgresql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.6.0/baton-postgresql-v0.6.0-linux-arm64.tar.gz"
-      sha256 "d5fd33fa1fe4f7bf29b3aa0da669433dc2bbbfff303b72fd43188bfe2027d217"
+      url "https://github.com/ConductorOne/baton-postgresql/releases/download/v0.7.0/baton-postgresql-v0.7.0-linux-arm64.tar.gz"
+      sha256 "92174d7eaa2105387cf215ba166662c5d814e61e30a4996cd60b3912f014501d"
       def install
         bin.install "baton-postgresql"
       end
