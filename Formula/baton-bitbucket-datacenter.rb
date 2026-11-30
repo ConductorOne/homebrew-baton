@@ -10,7 +10,7 @@ class BatonBitbucketDatacenter < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/ConductorOne/baton-bitbucket-datacenter/releases/download/v0.4.0/baton-bitbucket-datacenter-v0.4.0-darwin-amd64.zip"
-      sha256 "83f05ba0866cb49dbf300435cc933405a01aea0de62fdcd6f5174338af83fc30"
+      sha256 "e3fb4c20382cdb9a96cd06631108b09e87abb4839b056e7adc0aa4e99e6c3d8b"
 
       def install
         bin.install "baton-bitbucket-datacenter"
@@ -18,7 +18,7 @@ class BatonBitbucketDatacenter < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/ConductorOne/baton-bitbucket-datacenter/releases/download/v0.4.0/baton-bitbucket-datacenter-v0.4.0-darwin-arm64.zip"
-      sha256 "1b9d871f0e991654f318cf8360e44ff67644f68b7d7898474f2563f2b3f6a129"
+      sha256 "75d6c71d4cf3300d9b435213c0ddabfc6f8f50fe0d3d41a9391ec62f3e61e975"
 
       def install
         bin.install "baton-bitbucket-datacenter"
@@ -29,14 +29,14 @@ class BatonBitbucketDatacenter < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/ConductorOne/baton-bitbucket-datacenter/releases/download/v0.4.0/baton-bitbucket-datacenter-v0.4.0-linux-amd64.tar.gz"
-      sha256 "0da4ec26ba41f48ec3a3e7576626f777d8fcd30d0d3ce250d19520e014b65749"
+      sha256 "acab99b546af9933b57f18322f048b5ff2ad3e9ae509bd6f937f64203c0af9c8"
       def install
         bin.install "baton-bitbucket-datacenter"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/ConductorOne/baton-bitbucket-datacenter/releases/download/v0.4.0/baton-bitbucket-datacenter-v0.4.0-linux-arm64.tar.gz"
-      sha256 "857da28e383f4908e37c1c30aa1e4b2df2bd296e0ccbde6dcdc81d40e6a6da98"
+      sha256 "a2a2dc1ffcd78201a62dab74a7dfcb150c3c64370aaa3e439e9a34327ec73b89"
       def install
         bin.install "baton-bitbucket-datacenter"
       end
