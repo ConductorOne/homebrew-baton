@@ -5,20 +5,20 @@
 class BatonHttp < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.27.0"
+  version "0.28.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-http/releases/download/v0.27.0/baton-http-v0.27.0-darwin-amd64.zip"
-      sha256 "5d5881dc0bd9d4a97a041ad711a786d45ae155a519673936e2dc03ed7b5f853b"
+      url "https://github.com/ConductorOne/baton-http/releases/download/v0.28.0/baton-http-v0.28.0-darwin-amd64.zip"
+      sha256 "fd1e9e584822e38b88185e690583e4e89649dd75073d7cb3283df7f87c47c53c"
 
       def install
         bin.install "baton-http"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-http/releases/download/v0.27.0/baton-http-v0.27.0-darwin-arm64.zip"
-      sha256 "cf585bca82d232e00596d7c80b6b3032c2769c20d85be506f6eab89f7db3cbd8"
+      url "https://github.com/ConductorOne/baton-http/releases/download/v0.28.0/baton-http-v0.28.0-darwin-arm64.zip"
+      sha256 "fda2a50d8bc1ae7ade0d1c4ed3002b614be6fc8b83e3109e57c9080864b4f727"
 
       def install
         bin.install "baton-http"
@@ -28,15 +28,15 @@ class BatonHttp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-http/releases/download/v0.27.0/baton-http-v0.27.0-linux-amd64.tar.gz"
-      sha256 "91964b95852607b056c8dda56dfa5af32bd8d22c0d146080d45882959facf700"
+      url "https://github.com/ConductorOne/baton-http/releases/download/v0.28.0/baton-http-v0.28.0-linux-amd64.tar.gz"
+      sha256 "9209ae2c63598a00fe00b12210076f061e759aa29a82e65f6eb1e2b628d8fe64"
       def install
         bin.install "baton-http"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-http/releases/download/v0.27.0/baton-http-v0.27.0-linux-arm64.tar.gz"
-      sha256 "932c8954273d5d2df206cac2513adb91043d3ff36bdc2c4b2be22c508c901c21"
+      url "https://github.com/ConductorOne/baton-http/releases/download/v0.28.0/baton-http-v0.28.0-linux-arm64.tar.gz"
+      sha256 "7487e1be4cd2788a0ff0814b331efbc5bfc33ceb5deb1781b942407948972e00"
       def install
         bin.install "baton-http"
       end
