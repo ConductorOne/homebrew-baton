@@ -5,20 +5,20 @@
 class BatonOpsgenie < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.3.0/baton-opsgenie-v0.3.0-darwin-amd64.zip"
-      sha256 "21e7ff7c96603188a200d682d2277f3395586c1c88cafb4976faea270335dd8c"
+      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.4.0/baton-opsgenie-v0.4.0-darwin-amd64.zip"
+      sha256 "2ffba299c0cf4c122eba6deb94c789091f642aa1c8e699a73f2f091c71eb392e"
 
       def install
         bin.install "baton-opsgenie"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.3.0/baton-opsgenie-v0.3.0-darwin-arm64.zip"
-      sha256 "d9299b2e8129bffbc35e37fe3401f7c6760018bb90deeb7d0903e7b05110ca03"
+      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.4.0/baton-opsgenie-v0.4.0-darwin-arm64.zip"
+      sha256 "a49ab274bcefad38243a8893a575eaa9fcff3aec0fd5120173772e04e3f9962d"
 
       def install
         bin.install "baton-opsgenie"
@@ -28,15 +28,15 @@ class BatonOpsgenie < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.3.0/baton-opsgenie-v0.3.0-linux-amd64.tar.gz"
-      sha256 "0287f78ee3a7351d883775487a8a28e716129b73be9ac5c2027bb112efeed51f"
+      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.4.0/baton-opsgenie-v0.4.0-linux-amd64.tar.gz"
+      sha256 "e339837c0c69ef41485b7e367f8885a1356dd3a2047f2c64bbc7619c30f7ed9f"
       def install
         bin.install "baton-opsgenie"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.3.0/baton-opsgenie-v0.3.0-linux-arm64.tar.gz"
-      sha256 "e77cec22b8df65c4cced3219713ac7dfefc59a37aa9bfd9e421f784fa1d1b313"
+      url "https://github.com/ConductorOne/baton-opsgenie/releases/download/v0.4.0/baton-opsgenie-v0.4.0-linux-arm64.tar.gz"
+      sha256 "8aec5e07fd6bb656ccdf5be452b5c69a4d7fc485532c76c15c86137193e7d1e6"
       def install
         bin.install "baton-opsgenie"
       end
