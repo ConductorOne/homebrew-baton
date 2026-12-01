@@ -5,20 +5,20 @@
 class BatonZscalerCloudManager < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.1.1/baton-zscaler-cloud-manager-v0.1.1-darwin-amd64.zip"
-      sha256 "87734b131ca31da4c49f6d63ca260bcb8264c8e9ebba60ff1a9afd770f26d7ea"
+      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.2.0/baton-zscaler-cloud-manager-v0.2.0-darwin-amd64.zip"
+      sha256 "27beb2c86ce5fa791a03ae6d6d0ca3ebf24d9726ff6eab7352ad7c0cbce40ebd"
 
       def install
         bin.install "baton-zscaler-cloud-manager"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.1.1/baton-zscaler-cloud-manager-v0.1.1-darwin-arm64.zip"
-      sha256 "0203fb049628061d37bdfb8ce8df27a47a0371415c6ba721f675fa4ef19026e1"
+      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.2.0/baton-zscaler-cloud-manager-v0.2.0-darwin-arm64.zip"
+      sha256 "381488a9917db88189af3f547f8c1ae959f4611b8664e22ddbeaa9f973d53032"
 
       def install
         bin.install "baton-zscaler-cloud-manager"
@@ -28,15 +28,15 @@ class BatonZscalerCloudManager < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.1.1/baton-zscaler-cloud-manager-v0.1.1-linux-amd64.tar.gz"
-      sha256 "bd34b90a713f33d7656a279860ca7c4611ffc5b3b2d3a0103b637cc4562a89d8"
+      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.2.0/baton-zscaler-cloud-manager-v0.2.0-linux-amd64.tar.gz"
+      sha256 "835ec9cbb3817e98bc53476f2c091ef4696704bc41ad930206bf8568262e0ceb"
       def install
         bin.install "baton-zscaler-cloud-manager"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.1.1/baton-zscaler-cloud-manager-v0.1.1-linux-arm64.tar.gz"
-      sha256 "21dafc8725c1260e2533e09e0d581e51140195062c274f022d0b21806418299d"
+      url "https://github.com/ConductorOne/baton-zscaler-cloud-manager/releases/download/v0.2.0/baton-zscaler-cloud-manager-v0.2.0-linux-arm64.tar.gz"
+      sha256 "f277190c386ac5f3adf488e70399806d682dfa0ba62f105b5ef622739d977f69"
       def install
         bin.install "baton-zscaler-cloud-manager"
       end
