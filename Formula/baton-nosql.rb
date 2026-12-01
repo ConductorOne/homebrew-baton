@@ -5,20 +5,20 @@
 class BatonNosql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.1.0/baton-nosql-v0.1.0-darwin-amd64.zip"
-      sha256 "39c3895e48270013ee437eb258eedd4fec4b3bf78c7c5786a708ba46d379920c"
+      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.2.0/baton-nosql-v0.2.0-darwin-amd64.zip"
+      sha256 "d48986214867892f5cb34e457342f641593ac2dd78e6a1119e83d0b894ae80af"
 
       def install
         bin.install "baton-nosql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.1.0/baton-nosql-v0.1.0-darwin-arm64.zip"
-      sha256 "6fad707111b3f8848752b3549c677ece5263e112fb81f3e0d7e18ba18071d04a"
+      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.2.0/baton-nosql-v0.2.0-darwin-arm64.zip"
+      sha256 "8c11ad02dc42207ced8604215a96db399f5004d7342016b003f130977fdc1a44"
 
       def install
         bin.install "baton-nosql"
@@ -28,15 +28,15 @@ class BatonNosql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.1.0/baton-nosql-v0.1.0-linux-amd64.tar.gz"
-      sha256 "132b43b8602400ae09218a66982252e1b5aaf6bfe6fd75573dac9b08bc064730"
+      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.2.0/baton-nosql-v0.2.0-linux-amd64.tar.gz"
+      sha256 "54935e6b8be27a24c47abd8ef2110177331ebe90448a99cd1e9f83e1cffc3127"
       def install
         bin.install "baton-nosql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.1.0/baton-nosql-v0.1.0-linux-arm64.tar.gz"
-      sha256 "cb0668a46525ef505f46d9c81154427f49f3cec24984253630261e348444e097"
+      url "https://github.com/ConductorOne/baton-nosql/releases/download/v0.2.0/baton-nosql-v0.2.0-linux-arm64.tar.gz"
+      sha256 "9ee066aff71574a71ccdcc6ac01de5b279b6715ceaacd005b330ac62fb5a9e6c"
       def install
         bin.install "baton-nosql"
       end
