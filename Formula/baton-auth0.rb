@@ -5,20 +5,20 @@
 class BatonAuth0 < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.0/baton-auth0-v0.2.0-darwin-amd64.zip"
-      sha256 "fcf94f498a09c95be262b3eeb5aea1a9c62ba0d53c8af6f80f3fb11815038c21"
+      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.1/baton-auth0-v0.2.1-darwin-amd64.zip"
+      sha256 "c685b3a5004ca59c87d6e9cd7bb70804322d8b82fca40ef0da8faaab87440750"
 
       def install
         bin.install "baton-auth0"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.0/baton-auth0-v0.2.0-darwin-arm64.zip"
-      sha256 "0b5ebb8539b1b19b8e87fef46e9f52099ae894387b9009b1e5b5fd1981d6a7ac"
+      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.1/baton-auth0-v0.2.1-darwin-arm64.zip"
+      sha256 "4c983a9ae541e04fdfad4cb557d35c473fef41d3c5fcdc1f8f2925e15cc88a48"
 
       def install
         bin.install "baton-auth0"
@@ -28,15 +28,15 @@ class BatonAuth0 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.0/baton-auth0-v0.2.0-linux-amd64.tar.gz"
-      sha256 "132c57d35ce5735ded61ec88fabdd476b584546424fd2b82417d69d6581a4c86"
+      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.1/baton-auth0-v0.2.1-linux-amd64.tar.gz"
+      sha256 "344cf685de1467771774997f2f24ff2bad684a8ac5a988de0f3da1b7928db244"
       def install
         bin.install "baton-auth0"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.0/baton-auth0-v0.2.0-linux-arm64.tar.gz"
-      sha256 "38518f8c76ee786c6977ba2f68ed056804e0e6da61278c12bcb77d4c53b59f23"
+      url "https://github.com/ConductorOne/baton-auth0/releases/download/v0.2.1/baton-auth0-v0.2.1-linux-arm64.tar.gz"
+      sha256 "41cb679a8ab21bf537835fcf7f3499ed991007779783ab0e76afa2ea693e5317"
       def install
         bin.install "baton-auth0"
       end
