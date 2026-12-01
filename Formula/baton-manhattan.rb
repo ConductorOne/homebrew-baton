@@ -5,20 +5,20 @@
 class BatonManhattan < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.0/baton-manhattan-v0.1.0-darwin-amd64.zip"
-      sha256 "43f1e3c2d135ec7d22402de37c5a1b4dbb73a19f592b86e90b43d6da72798803"
+      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.1/baton-manhattan-v0.1.1-darwin-amd64.zip"
+      sha256 "6f13bc9f6e875e1d6e51a800179f2f77a235701a1259bdfc0376d3d2ea6d4e4a"
 
       def install
         bin.install "baton-manhattan"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.0/baton-manhattan-v0.1.0-darwin-arm64.zip"
-      sha256 "eb68dfc0f33b53bbb60db9794eb8a0bb783c271057a61800b6c3b84517a3dba9"
+      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.1/baton-manhattan-v0.1.1-darwin-arm64.zip"
+      sha256 "1261ef7db247ffbea8e925187e3a916d9f54ec1a32a8f9798e02b74b37ab9863"
 
       def install
         bin.install "baton-manhattan"
@@ -28,15 +28,15 @@ class BatonManhattan < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.0/baton-manhattan-v0.1.0-linux-amd64.tar.gz"
-      sha256 "252d03230329a01668227eee3730e27df17b2e3db141062d08458a16b1df3b80"
+      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.1/baton-manhattan-v0.1.1-linux-amd64.tar.gz"
+      sha256 "229897578401d06ed74442b7654336c06704218a7c837de6b38e581e6b05e6a6"
       def install
         bin.install "baton-manhattan"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.0/baton-manhattan-v0.1.0-linux-arm64.tar.gz"
-      sha256 "06a002127d81565c509c6ed3e0a7a317beed41050ff6276119561ae0adc576ea"
+      url "https://github.com/ConductorOne/baton-manhattan/releases/download/v0.1.1/baton-manhattan-v0.1.1-linux-arm64.tar.gz"
+      sha256 "27332d14d03d5c4afff57e4fbabd994c2092ac4a6142e155a06b7c5ab65baa2a"
       def install
         bin.install "baton-manhattan"
       end
