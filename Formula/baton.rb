@@ -5,20 +5,20 @@
 class Baton < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.47.1"
+  version "0.48.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.47.1/baton-v0.47.1-darwin-amd64.zip"
-      sha256 "3757fa3794a59d153dfa1093e2c52c1ab40c23820faa89f12d04ef75dca53208"
+      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.48.0/baton-v0.48.0-darwin-amd64.zip"
+      sha256 "591c142c7c1f43f22442b8f9ba674e37c6fa3a7bc67f7484c0b5eae0bcdf9fb0"
 
       def install
         bin.install "baton"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.47.1/baton-v0.47.1-darwin-arm64.zip"
-      sha256 "07cd9a6c212ed63a5708e9208ba95ad71c256ec6831f393608b5d5a7e902fdf8"
+      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.48.0/baton-v0.48.0-darwin-arm64.zip"
+      sha256 "03a8a7669a7612a4786bd7a7593331c0c0b10a56599b0434ff7596b47a774b4a"
 
       def install
         bin.install "baton"
@@ -28,15 +28,15 @@ class Baton < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.47.1/baton-v0.47.1-linux-amd64.tar.gz"
-      sha256 "77c4da2812ec898221dd34b067ab43497617b9d3a458861fcb6fc4752da26045"
+      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.48.0/baton-v0.48.0-linux-amd64.tar.gz"
+      sha256 "f054981acd67e76805ffb4220faa129459c108ae2a8edbc3045ff6e2684b8b04"
       def install
         bin.install "baton"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.47.1/baton-v0.47.1-linux-arm64.tar.gz"
-      sha256 "f1bcde3d1a56a22562f4b5574050fcc83c9e82bba62ff2cc51f3d23611b79f1c"
+      url "https://github.com/ConductorOne/baton-sdk/releases/download/v0.48.0/baton-v0.48.0-linux-arm64.tar.gz"
+      sha256 "c3c97c21f20b974d096447ff99ee16b1ca8e120da050284c694685eb3a25cde0"
       def install
         bin.install "baton"
       end
