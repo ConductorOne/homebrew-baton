@@ -5,20 +5,20 @@
 class BatonSlackEnterprise < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.4"
+  version "0.2.5-test-revoke-fix"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.4/baton-slack-enterprise-v0.2.4-darwin-amd64.zip"
-      sha256 "6d6c0c99f096537aab561e6bdc9f581b6665edbb5b64553c454a0cdfebe11a4a"
+      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.5-test-revoke-fix/baton-slack-enterprise-v0.2.5-test-revoke-fix-darwin-amd64.zip"
+      sha256 "884eab7f5150f8d4462c45404ce00c52707eb99a8c7f8a62e38ddda5e320cb9e"
 
       def install
         bin.install "baton-slack-enterprise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.4/baton-slack-enterprise-v0.2.4-darwin-arm64.zip"
-      sha256 "0dea262fb9c76db315522f7c2807885e604d06ed63edb006f383f964d565d58a"
+      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.5-test-revoke-fix/baton-slack-enterprise-v0.2.5-test-revoke-fix-darwin-arm64.zip"
+      sha256 "ac7e2d252f6cf0e1bf84d4dab4156e39dc7b2b7d8f456990ff50b9ed5c5d811c"
 
       def install
         bin.install "baton-slack-enterprise"
@@ -28,15 +28,15 @@ class BatonSlackEnterprise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.4/baton-slack-enterprise-v0.2.4-linux-amd64.tar.gz"
-      sha256 "7018f04f9f1deb78bd3247a4f5e73de740fff11b76a383c0c192bf0920d31b0f"
+      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.5-test-revoke-fix/baton-slack-enterprise-v0.2.5-test-revoke-fix-linux-amd64.tar.gz"
+      sha256 "5b6eff87be164e18191d4b6484592a8f118b305a18d80458cec6912ee0ffd157"
       def install
         bin.install "baton-slack-enterprise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.4/baton-slack-enterprise-v0.2.4-linux-arm64.tar.gz"
-      sha256 "1248c155f78bc7e841299a5743dac039c328572638a97524db27ad698313d500"
+      url "https://github.com/ConductorOne/baton-slack-enterprise/releases/download/v0.2.5-test-revoke-fix/baton-slack-enterprise-v0.2.5-test-revoke-fix-linux-arm64.tar.gz"
+      sha256 "f41b7e0fe206d661d2b45cf80681aa93bcf5665eb38fbeefe99aea5371bb1c32"
       def install
         bin.install "baton-slack-enterprise"
       end
