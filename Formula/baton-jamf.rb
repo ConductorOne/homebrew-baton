@@ -5,20 +5,20 @@
 class BatonJamf < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.8"
+  version "0.2.9"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.8/baton-jamf-v0.2.8-darwin-amd64.zip"
-      sha256 "de80c84508571d329e330fa2986b13d880a95cc2de8aed06ac7f52fe50c1113d"
+      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.9/baton-jamf-v0.2.9-darwin-amd64.zip"
+      sha256 "108c8e245e7996ee4e1171819312342246da7261047a067ea08f3d4495746958"
 
       def install
         bin.install "baton-jamf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.8/baton-jamf-v0.2.8-darwin-arm64.zip"
-      sha256 "2b2e867a77a0f1b2d5b9461fc62e953c6e207cbef586454b8c7ffdd3e24e39be"
+      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.9/baton-jamf-v0.2.9-darwin-arm64.zip"
+      sha256 "71c6b5e509fece5e1d322ee1712cf39673985bd0fd719678e59c4e954ceda797"
 
       def install
         bin.install "baton-jamf"
@@ -28,15 +28,15 @@ class BatonJamf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.8/baton-jamf-v0.2.8-linux-amd64.tar.gz"
-      sha256 "a41ed9815c55157e2a965b547523fb2be24f4f19cbfb378b9baa8cab8f396d0e"
+      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.9/baton-jamf-v0.2.9-linux-amd64.tar.gz"
+      sha256 "ebcdd14363650ac6ea47c49fa61947abb3713100ebe341b8c989879b139f4214"
       def install
         bin.install "baton-jamf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.8/baton-jamf-v0.2.8-linux-arm64.tar.gz"
-      sha256 "5efa22112d55b478a81a107e86f3df1f7a349b21551b10efb1ef88b266d2f05c"
+      url "https://github.com/ConductorOne/baton-jamf/releases/download/v0.2.9/baton-jamf-v0.2.9-linux-arm64.tar.gz"
+      sha256 "c775eb9e6a32f00636d7f850ff2fe4a7cbe9cfe040e120fc8144703f486962f4"
       def install
         bin.install "baton-jamf"
       end
