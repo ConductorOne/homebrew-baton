@@ -5,20 +5,20 @@
 class BatonBox < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.1-test"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1-test/baton-box-v0.1.1-test-darwin-amd64.zip"
-      sha256 "961f52a593ff21ec6b88c71f0966564645cea7e266d610279020fc85ada07f02"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-darwin-amd64.zip"
+      sha256 "eca7069646caddc68592016f03c354886a53aaac45682d7b187033cc55a074af"
 
       def install
         bin.install "baton-box"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1-test/baton-box-v0.1.1-test-darwin-arm64.zip"
-      sha256 "422a43854a1ed75bf706687978fe7cc0dab868b42d767ce0f40265b4ebcd4ee0"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-darwin-arm64.zip"
+      sha256 "010991173c32ad6fd7b5a20a396e5d7691bdcc206ecf53dd4763701b00c380f1"
 
       def install
         bin.install "baton-box"
@@ -28,15 +28,15 @@ class BatonBox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1-test/baton-box-v0.1.1-test-linux-amd64.tar.gz"
-      sha256 "5ee2546de26f03a69e769b23e9243add8262e66c6595a20bd5f93d2fa69c4862"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-linux-amd64.tar.gz"
+      sha256 "ed0096136209bca310d7425b8a3f535c9bcd1188fc972322fc83f61725fa59c2"
       def install
         bin.install "baton-box"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1-test/baton-box-v0.1.1-test-linux-arm64.tar.gz"
-      sha256 "33daa249ef7bfc8ea5db13f32e0e208b1f63409695e78a502e0d2c8cf14fca89"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-linux-arm64.tar.gz"
+      sha256 "8b505c4860b18d2f8ab8c2eecb451c1a7d7ce77dfcd71695bfaff71c990096bc"
       def install
         bin.install "baton-box"
       end
