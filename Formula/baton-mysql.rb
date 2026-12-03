@@ -5,20 +5,20 @@
 class BatonMysql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.1-test-fix-privilege"
+  version "0.4.1-test-sync-routine-level-grants"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-darwin-amd64.zip"
-      sha256 "97ad7a1fc71ab2b542a298b7bcc308a29a11ead61146ec238acb8ad831a29644"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-sync-routine-level-grants/baton-mysql-v0.4.1-test-sync-routine-level-grants-darwin-amd64.zip"
+      sha256 "3bc6e8d3336a37d5d1b3c552bdc7eb3524c10975e6db9d98cbeaa46f039aecb6"
 
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-darwin-arm64.zip"
-      sha256 "c4f91a74494090816567433dd07b9d9ec3471f0f787dba7181591e0f88fd34d7"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-sync-routine-level-grants/baton-mysql-v0.4.1-test-sync-routine-level-grants-darwin-arm64.zip"
+      sha256 "8bd31ba866533eb0fb193b10e4c788153fdfde21ed992aab8ea9070d39452599"
 
       def install
         bin.install "baton-mysql"
@@ -28,15 +28,15 @@ class BatonMysql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-linux-amd64.tar.gz"
-      sha256 "ba422bd2e74a191aa41194a20e445dea286ae76b60408a3a8c1fa48e3dba9e62"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-sync-routine-level-grants/baton-mysql-v0.4.1-test-sync-routine-level-grants-linux-amd64.tar.gz"
+      sha256 "30ec9d946a3fbafc4c65a7f0d290b8d5e7a3005a3a5694f7f2f4c61d13debc2b"
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-fix-privilege/baton-mysql-v0.4.1-test-fix-privilege-linux-arm64.tar.gz"
-      sha256 "49de70521b563af1b041c7fb7e94cd81e16f060785a1f851e778fbf8540d528b"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.1-test-sync-routine-level-grants/baton-mysql-v0.4.1-test-sync-routine-level-grants-linux-arm64.tar.gz"
+      sha256 "8d66efced200f7c2110e0cf836dab54813a4522d416f8426a50e3abb66501ac4"
       def install
         bin.install "baton-mysql"
       end
