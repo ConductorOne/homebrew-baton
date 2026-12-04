@@ -5,20 +5,20 @@
 class BatonRacf < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.0/baton-racf-v0.1.0-darwin-amd64.zip"
-      sha256 "ba96955fd63fbc143a7301e3c22e27a77ea3d877c72cd0f1ccccf20cc972a28e"
+      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.1/baton-racf-v0.1.1-darwin-amd64.zip"
+      sha256 "9f51730e989fb66c1db29deb0c8b8d67b4a6cb6b32cd5ecf49dedc030d90530f"
 
       def install
         bin.install "baton-racf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.0/baton-racf-v0.1.0-darwin-arm64.zip"
-      sha256 "c4acf5b51b2cb30ed59b8b1794715ec7567f2c4a5e9942d08542ba568eab8bd8"
+      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.1/baton-racf-v0.1.1-darwin-arm64.zip"
+      sha256 "1b660834bb436e384a103bdea9a2734d1414ea16ef2c234c9d6ccbabcdfdefc1"
 
       def install
         bin.install "baton-racf"
@@ -28,15 +28,15 @@ class BatonRacf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.0/baton-racf-v0.1.0-linux-amd64.tar.gz"
-      sha256 "27fc5a32a719cbeb80d900ee59227021e9207cc091f40f0e296ee5df323ffa11"
+      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.1/baton-racf-v0.1.1-linux-amd64.tar.gz"
+      sha256 "7c2fc52b0fd4438d879dae6d07e19469712b50257b46bf7841634137f8aeb876"
       def install
         bin.install "baton-racf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.0/baton-racf-v0.1.0-linux-arm64.tar.gz"
-      sha256 "b92d02d8f37e799ddd3cd6b5a1cd24ff68f451e33a8be4d241229d3231f28eb3"
+      url "https://github.com/ConductorOne/baton-racf/releases/download/v0.1.1/baton-racf-v0.1.1-linux-arm64.tar.gz"
+      sha256 "ada942e8615246b341335dde990e4878936bf5676a34f8db79c76f3817f1fd4d"
       def install
         bin.install "baton-racf"
       end
