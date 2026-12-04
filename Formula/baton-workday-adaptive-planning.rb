@@ -5,20 +5,20 @@
 class BatonWorkdayAdaptivePlanning < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.0.2"
+  version "0.0.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.2/baton-workday-adaptive-planning-v0.0.2-darwin-amd64.zip"
-      sha256 "9729f4b6a49d757a0e70d25ae235a510db3edba36c02809aa1f9b4701f9bb828"
+      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.3/baton-workday-adaptive-planning-v0.0.3-darwin-amd64.zip"
+      sha256 "ecd3ec1dbe84ea3485b60416d0c9da390947abcbf4a205b372d5c8d420f920b1"
 
       def install
         bin.install "baton-workday-adaptive-planning"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.2/baton-workday-adaptive-planning-v0.0.2-darwin-arm64.zip"
-      sha256 "95464b54b6b227cd3edd7348239b51184f3953eaeeaf21f0c0dc871488a46200"
+      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.3/baton-workday-adaptive-planning-v0.0.3-darwin-arm64.zip"
+      sha256 "32cca82c39207ddf21a82098cb6bdaaa736749a202c03c9adf0cba30dc9f9f2e"
 
       def install
         bin.install "baton-workday-adaptive-planning"
@@ -28,15 +28,15 @@ class BatonWorkdayAdaptivePlanning < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.2/baton-workday-adaptive-planning-v0.0.2-linux-amd64.tar.gz"
-      sha256 "2626a2eedec359274e9e2d8c2cd39ca96e260a11e6ffd54ef81ea823017e3656"
+      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.3/baton-workday-adaptive-planning-v0.0.3-linux-amd64.tar.gz"
+      sha256 "37aff0cd673518d3d5935478d5ba1008c047bc51d6c7b247db41033aa2acde27"
       def install
         bin.install "baton-workday-adaptive-planning"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.2/baton-workday-adaptive-planning-v0.0.2-linux-arm64.tar.gz"
-      sha256 "1e7527d3a642521032b99b8c1a4e31d1285dfcbdeabce22361a1ecd093338485"
+      url "https://github.com/ConductorOne/baton-workday-adaptive-planning/releases/download/v0.0.3/baton-workday-adaptive-planning-v0.0.3-linux-arm64.tar.gz"
+      sha256 "3e0a7bae02b8570caa1db5b49ceff9e46044828e51e87210d09757c1a3570dec"
       def install
         bin.install "baton-workday-adaptive-planning"
       end
