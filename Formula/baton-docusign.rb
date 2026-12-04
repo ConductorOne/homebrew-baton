@@ -5,20 +5,20 @@
 class BatonDocusign < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.3.2-test"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.1/baton-docusign-v0.3.1-darwin-amd64.zip"
-      sha256 "dd76725991865792f18733a03ff9cc736a362f836db7921eb95d3f7353974d5d"
+      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.2-test/baton-docusign-v0.3.2-test-darwin-amd64.zip"
+      sha256 "f56a91c57cbb3e431f876f4cf85afc4fcf7329f92cf6394e32d790f5ebade71b"
 
       def install
         bin.install "baton-docusign"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.1/baton-docusign-v0.3.1-darwin-arm64.zip"
-      sha256 "ab8734d142a0863985f83928b5ac6b888dd930fa6d22b28cb292ca39ce602aa0"
+      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.2-test/baton-docusign-v0.3.2-test-darwin-arm64.zip"
+      sha256 "088ad685e033c3c69f11f39d054a890325231c170e35afef324e5b513184c485"
 
       def install
         bin.install "baton-docusign"
@@ -28,15 +28,15 @@ class BatonDocusign < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.1/baton-docusign-v0.3.1-linux-amd64.tar.gz"
-      sha256 "1779f55e6bf6ad3996464a2ef80438542639b80cd3cf5b3d91f5616cd6778529"
+      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.2-test/baton-docusign-v0.3.2-test-linux-amd64.tar.gz"
+      sha256 "33d277a553797c551ecfc884dbeffdbc65710d0d8b2708876260f68b0322019e"
       def install
         bin.install "baton-docusign"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.1/baton-docusign-v0.3.1-linux-arm64.tar.gz"
-      sha256 "bdbf3d19d4e8ae3fec0df9ad26e807bf27f10a6ac90afee7d10e2377493e484f"
+      url "https://github.com/ConductorOne/baton-docusign/releases/download/v0.3.2-test/baton-docusign-v0.3.2-test-linux-arm64.tar.gz"
+      sha256 "b731e0bc7a54d5e0bc0260aea0f2dc08eb0a4ae2eff301edad7888d94f804822"
       def install
         bin.install "baton-docusign"
       end
