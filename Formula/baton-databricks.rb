@@ -5,20 +5,20 @@
 class BatonDatabricks < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.10-test-schema-sync"
+  version "0.2.10-test-report-the-grants-a-macro-revoke"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-schema-sync/baton-databricks-v0.2.10-test-schema-sync-darwin-amd64.zip"
-      sha256 "24d94a7b0ce6cbd4e483db144f7ebd2577524d935d9a179522d87d225a9c4b49"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-darwin-amd64.zip"
+      sha256 "afc93b655420dddf595a54851887c80b5dc0ccd043b0188ac5cacbbd768b5455"
 
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-schema-sync/baton-databricks-v0.2.10-test-schema-sync-darwin-arm64.zip"
-      sha256 "92f008cf6753bb28ed4b5b89e6c97ade07db669f112278bd96945d7f6ed55c4a"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-darwin-arm64.zip"
+      sha256 "20578ea71e8fc75aa5423ba9e63f5a64609861547237962a9dd932bdcda77165"
 
       def install
         bin.install "baton-databricks"
@@ -28,15 +28,15 @@ class BatonDatabricks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-schema-sync/baton-databricks-v0.2.10-test-schema-sync-linux-amd64.tar.gz"
-      sha256 "279bf6793eb886c11ca1c9b18a938c5929becdc1e2e00f90469e6d1bdd228bd3"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-linux-amd64.tar.gz"
+      sha256 "be82c7d9c0e58b4a1a21b0cf61704930f005280fe2c3e7b7eea3b631cd265e6a"
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-schema-sync/baton-databricks-v0.2.10-test-schema-sync-linux-arm64.tar.gz"
-      sha256 "42c517fe030d629eaf5c0be8886ec5504e66f91189990c05d6d28d5f583bd64a"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-linux-arm64.tar.gz"
+      sha256 "32d585ffb1ab9ca34bac3c67779fcb4e93fee19490b5b4526fec88ad876892f9"
       def install
         bin.install "baton-databricks"
       end
