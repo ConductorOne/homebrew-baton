@@ -5,20 +5,20 @@
 class BatonVgs < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1-test-provisioning"
+  version "0.3.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1-test-provisioning/baton-vgs-v0.3.1-test-provisioning-darwin-amd64.zip"
-      sha256 "444f1e62b37ca9d88958bf523d9e1bae76d7e638302a3fd1e1d4feb34562fb96"
+      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1/baton-vgs-v0.3.1-darwin-amd64.zip"
+      sha256 "9ce69b1862f623a2c0d7e9b36f886bca80dc495c241a6013ac82e585f02f9603"
 
       def install
         bin.install "baton-vgs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1-test-provisioning/baton-vgs-v0.3.1-test-provisioning-darwin-arm64.zip"
-      sha256 "f0d0c1270debd81981d36814768ae8bcdc202c05c290e9aad9c929288cfb6165"
+      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1/baton-vgs-v0.3.1-darwin-arm64.zip"
+      sha256 "9ff0289072ffa9916e7f607acf149330de2e5ef362b42e914cc05dbccc849601"
 
       def install
         bin.install "baton-vgs"
@@ -28,15 +28,15 @@ class BatonVgs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1-test-provisioning/baton-vgs-v0.3.1-test-provisioning-linux-amd64.tar.gz"
-      sha256 "f0eddf7ea444f1a4aa2f0abdae9fc3dcefd889aebd621cb5c12eee6b5f31aba7"
+      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1/baton-vgs-v0.3.1-linux-amd64.tar.gz"
+      sha256 "ed7176a6adde2ac69a33ac298d672dbcbe268f7e5fd67c81a43ba0d2c53e9217"
       def install
         bin.install "baton-vgs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1-test-provisioning/baton-vgs-v0.3.1-test-provisioning-linux-arm64.tar.gz"
-      sha256 "a9c5c5636be0d139d102eefb64b1beb5af324ba2384278a7533cf098304f9aeb"
+      url "https://github.com/ConductorOne/baton-vgs/releases/download/v0.3.1/baton-vgs-v0.3.1-linux-arm64.tar.gz"
+      sha256 "f5ea973a37d89dfc7b43a04e9f1716aacc51a8d2b19ee2cac23d801699e37fc8"
       def install
         bin.install "baton-vgs"
       end
