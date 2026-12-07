@@ -5,20 +5,20 @@
 class BatonGoogleCloudPlatform < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.1-test-rbac-roles-2"
+  version "0.5.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1-test-rbac-roles-2/baton-google-cloud-platform-v0.5.1-test-rbac-roles-2-darwin-amd64.zip"
-      sha256 "4e5a02cb3fbb0991839ba5edcccf6a14d532478c020b7e53d319c9fd5fbb1e9f"
+      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1/baton-google-cloud-platform-v0.5.1-darwin-amd64.zip"
+      sha256 "04ebc84043ed3eb25b7f3802ddc2d10a4a4f9fb0dc3aab2b667bd1dc748776dc"
 
       def install
         bin.install "baton-google-cloud-platform"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1-test-rbac-roles-2/baton-google-cloud-platform-v0.5.1-test-rbac-roles-2-darwin-arm64.zip"
-      sha256 "1fe2b1162b5963fa604bdf6ba091ce99a745b2faa30cd7abc3e8bbde904221e0"
+      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1/baton-google-cloud-platform-v0.5.1-darwin-arm64.zip"
+      sha256 "36e2a16ae9fa560d29dbdbd6def6ddc1599253a3b8d8d092490bd9abfc845039"
 
       def install
         bin.install "baton-google-cloud-platform"
@@ -28,15 +28,15 @@ class BatonGoogleCloudPlatform < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1-test-rbac-roles-2/baton-google-cloud-platform-v0.5.1-test-rbac-roles-2-linux-amd64.tar.gz"
-      sha256 "65f6d223d21f955601cd417819eb1fdc1c49ee695e2f2cee949c549b8e6c9f16"
+      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1/baton-google-cloud-platform-v0.5.1-linux-amd64.tar.gz"
+      sha256 "9da4a379349bbe6f352f5d3c8853364cfb5abe3cd509a6ae9256c4d52db86900"
       def install
         bin.install "baton-google-cloud-platform"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1-test-rbac-roles-2/baton-google-cloud-platform-v0.5.1-test-rbac-roles-2-linux-arm64.tar.gz"
-      sha256 "5426ba384c943449a8f1072f9f81665b16d4badb72fe6a7b24c273b4a0c47681"
+      url "https://github.com/ConductorOne/baton-google-cloud-platform/releases/download/v0.5.1/baton-google-cloud-platform-v0.5.1-linux-arm64.tar.gz"
+      sha256 "087902f58778ca18e6f913542071e123c5512e2b6efbce3c0f8d5b08ebf49c70"
       def install
         bin.install "baton-google-cloud-platform"
       end
