@@ -5,20 +5,20 @@
 class BatonVictorops < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.3.0/baton-victorops-v0.3.0-darwin-amd64.zip"
-      sha256 "e32013bc61f9b8e441732116f269b081d741f4281c9cc4c586d38fc0b7c6324a"
+      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.4.0/baton-victorops-v0.4.0-darwin-amd64.zip"
+      sha256 "1d5f1388b916c662dacf85334faa47fada3859d3fe6a4dc8acf412e814831ce7"
 
       def install
         bin.install "baton-victorops"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.3.0/baton-victorops-v0.3.0-darwin-arm64.zip"
-      sha256 "f0e07cd1460d18dca0e304b6cbb479d0b0fdcc0767f102b51d719f6e983ecfe3"
+      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.4.0/baton-victorops-v0.4.0-darwin-arm64.zip"
+      sha256 "8b0861c7253e0bea72583631d8bd50d95fed38f52317834c6fb228d9194ba274"
 
       def install
         bin.install "baton-victorops"
@@ -28,15 +28,15 @@ class BatonVictorops < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.3.0/baton-victorops-v0.3.0-linux-amd64.tar.gz"
-      sha256 "6a27128c54683a3eb090124e955161a3434134fbf9b090f8a6ad19cbae911859"
+      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.4.0/baton-victorops-v0.4.0-linux-amd64.tar.gz"
+      sha256 "312aa9c8b617d49fc2b3d635522770fd7568f4c9f522937031939f2e462171cf"
       def install
         bin.install "baton-victorops"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.3.0/baton-victorops-v0.3.0-linux-arm64.tar.gz"
-      sha256 "ced155ca22d869143ea993595577f1d9254c776cfdde99002618e78d29b0ec0e"
+      url "https://github.com/ConductorOne/baton-victorops/releases/download/v0.4.0/baton-victorops-v0.4.0-linux-arm64.tar.gz"
+      sha256 "68a409e4720d9990a36dfa7c353243764ecf7d939085e444888f4c937ad2708f"
       def install
         bin.install "baton-victorops"
       end
