@@ -5,20 +5,20 @@
 class BatonCiscoIse < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.3.0/baton-cisco-ise-v0.3.0-darwin-amd64.zip"
-      sha256 "38353d5f7ac0ca20c33dc76b9102007dde79c5f578ea298414f4eb243b6b51db"
+      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.4.0/baton-cisco-ise-v0.4.0-darwin-amd64.zip"
+      sha256 "32c94c16ac7da85eb0f328d5647023fec2a1772cb0c97875c253e29b10045b00"
 
       def install
         bin.install "baton-cisco-ise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.3.0/baton-cisco-ise-v0.3.0-darwin-arm64.zip"
-      sha256 "0d05df03dcecfa779fb688c0ebd28cfbdfdd9d3885f970cf7dbe12e7ffee6f02"
+      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.4.0/baton-cisco-ise-v0.4.0-darwin-arm64.zip"
+      sha256 "f760fbe213c07756f475a7b3812715e0fd4ded32416d4ee88b2e1de445b61114"
 
       def install
         bin.install "baton-cisco-ise"
@@ -28,15 +28,15 @@ class BatonCiscoIse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.3.0/baton-cisco-ise-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f0b48266ca105cd2517399fccac76e3b7f289418f6320f98ecac9604d174c081"
+      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.4.0/baton-cisco-ise-v0.4.0-linux-amd64.tar.gz"
+      sha256 "934c5d49dc6f8b04d31b7d07db002816573d5636a8ef21f243967aa0a87f67f2"
       def install
         bin.install "baton-cisco-ise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.3.0/baton-cisco-ise-v0.3.0-linux-arm64.tar.gz"
-      sha256 "947814b344b7727a5c33000dc308910a8d4cf556765cca82b1e287e2a87b83b3"
+      url "https://github.com/ConductorOne/baton-cisco-ise/releases/download/v0.4.0/baton-cisco-ise-v0.4.0-linux-arm64.tar.gz"
+      sha256 "ba697ed1e3710268e87e89601a92ce4bbe69c0981fc14547b0069657dc5b9eb8"
       def install
         bin.install "baton-cisco-ise"
       end
