@@ -5,20 +5,20 @@
 class BatonDiscord < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.1.0/baton-discord-v0.1.0-darwin-amd64.zip"
-      sha256 "32b449e8b46b193e0306fb3a8d586f9ef3e58bbb1700158cc2084ab5fe4ce54c"
+      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.2.0/baton-discord-v0.2.0-darwin-amd64.zip"
+      sha256 "6d915bcdfcea14d87b0eef781087c1d20c84c81841b6bc5c213b5e7feefaa7b4"
 
       def install
         bin.install "baton-discord"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.1.0/baton-discord-v0.1.0-darwin-arm64.zip"
-      sha256 "d73613ae2c19b8ec96342f9def818f94a58fc020c5cf5c517b718dea09db5474"
+      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.2.0/baton-discord-v0.2.0-darwin-arm64.zip"
+      sha256 "d20723fe84a05f45e04e9dfc721df157e337cb49985dc95197a03034f402912d"
 
       def install
         bin.install "baton-discord"
@@ -28,15 +28,15 @@ class BatonDiscord < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.1.0/baton-discord-v0.1.0-linux-amd64.tar.gz"
-      sha256 "99e1f92d1985bfefb639412fd51057f894dd6a3a2e0936e530f3890bc61db69c"
+      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.2.0/baton-discord-v0.2.0-linux-amd64.tar.gz"
+      sha256 "7849c00ee6703eff913d231c705960308b5c612b18ef0d89892e7d221b036386"
       def install
         bin.install "baton-discord"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.1.0/baton-discord-v0.1.0-linux-arm64.tar.gz"
-      sha256 "ce49baebce1f6675b2dac0d81bb62aa2bea6b400bf025ace042a42a9469e6a6a"
+      url "https://github.com/ConductorOne/baton-discord/releases/download/v0.2.0/baton-discord-v0.2.0-linux-arm64.tar.gz"
+      sha256 "0aaef4a4d027ab37390229e84c96cf60e928719a15429e3949324f7157d077ed"
       def install
         bin.install "baton-discord"
       end
