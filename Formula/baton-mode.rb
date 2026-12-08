@@ -5,20 +5,20 @@
 class BatonMode < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.5.0/baton-mode-v0.5.0-darwin-amd64.zip"
-      sha256 "8a7b8d237a08286aeef7cc3c178cc63deab08d87b85f37979fac81bd1ccf6ada"
+      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.6.0/baton-mode-v0.6.0-darwin-amd64.zip"
+      sha256 "b9f9f95488b56bd5c142b8d56346549c07b4de37017c49219cbd0ac5cee08949"
 
       def install
         bin.install "baton-mode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.5.0/baton-mode-v0.5.0-darwin-arm64.zip"
-      sha256 "ce20959bfa4dcdf509bd864d28a8ef48c985a8326c80309fc12cbdfe0285ca1d"
+      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.6.0/baton-mode-v0.6.0-darwin-arm64.zip"
+      sha256 "8666b983b3dd07e6760cc186eb79a14f15a868e54b524d80efbd0856a1e2de91"
 
       def install
         bin.install "baton-mode"
@@ -28,15 +28,15 @@ class BatonMode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.5.0/baton-mode-v0.5.0-linux-amd64.tar.gz"
-      sha256 "3f34284c4f20533e86824b99d7f0d0e8eeddd6d04cb885cc203fd3b0bb7d9338"
+      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.6.0/baton-mode-v0.6.0-linux-amd64.tar.gz"
+      sha256 "6b337fcaf433633bb44f6b588bbf5995218ee5053df6a97367e940e5b33b7bac"
       def install
         bin.install "baton-mode"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.5.0/baton-mode-v0.5.0-linux-arm64.tar.gz"
-      sha256 "30ef9b5df6f8bf6a5dd66fb50fac666a04ab0317ecd01a8e5673ed7f01f08f50"
+      url "https://github.com/ConductorOne/baton-mode/releases/download/v0.6.0/baton-mode-v0.6.0-linux-arm64.tar.gz"
+      sha256 "bc4ab08c3d425a4079ec962dfefac97e40c38fe7a60463a624cf892d50d8f61b"
       def install
         bin.install "baton-mode"
       end
