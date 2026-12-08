@@ -5,20 +5,20 @@
 class BatonFreshdesk < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.4.0/baton-freshdesk-v0.4.0-darwin-amd64.zip"
-      sha256 "5b08d2c87bc9beb64ea638d549588307e1c60403d0b3aa6b322bcbc03cc742fe"
+      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.5.0/baton-freshdesk-v0.5.0-darwin-amd64.zip"
+      sha256 "34fa718d8a3b6771a535666e697855d22616ca73b6e89b0213596d3255c11261"
 
       def install
         bin.install "baton-freshdesk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.4.0/baton-freshdesk-v0.4.0-darwin-arm64.zip"
-      sha256 "caee77ca9a44a35335a76ee03315732d71fdc0d985ef18d74d050f9375feacc9"
+      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.5.0/baton-freshdesk-v0.5.0-darwin-arm64.zip"
+      sha256 "4385268eff0ed0576da411d38bb0799b5aa5cd130fd5dfafb702389d3f6ff74f"
 
       def install
         bin.install "baton-freshdesk"
@@ -28,15 +28,15 @@ class BatonFreshdesk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.4.0/baton-freshdesk-v0.4.0-linux-amd64.tar.gz"
-      sha256 "77b95200f3441244617822d0e497c03c0636747803ce6513339d0c31f3bf0bae"
+      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.5.0/baton-freshdesk-v0.5.0-linux-amd64.tar.gz"
+      sha256 "49e83208ed78cf93d5f506ecad05e591a4c88840fce97cbe3eb30d2f290e90a6"
       def install
         bin.install "baton-freshdesk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.4.0/baton-freshdesk-v0.4.0-linux-arm64.tar.gz"
-      sha256 "72dc190478389fead0704249d23dde90868c3ac49a2c536d2b841e24ff8c2a39"
+      url "https://github.com/ConductorOne/baton-freshdesk/releases/download/v0.5.0/baton-freshdesk-v0.5.0-linux-arm64.tar.gz"
+      sha256 "54990a28c3638601488c5f0095ea43b9bab7ecbd6fcfb033e05f80ca0f118e27"
       def install
         bin.install "baton-freshdesk"
       end
