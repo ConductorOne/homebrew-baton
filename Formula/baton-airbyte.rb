@@ -5,20 +5,20 @@
 class BatonAirbyte < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.5.0/baton-airbyte-v0.5.0-darwin-amd64.zip"
-      sha256 "c5b6e513ebb5ff0283ed452bddac841c4436712cc36cde1981c5e586c924fa3c"
+      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.6.0/baton-airbyte-v0.6.0-darwin-amd64.zip"
+      sha256 "dba87513a6a383728616de282c84b1e886b25078083f28cbf74e1560acc46c36"
 
       def install
         bin.install "baton-airbyte"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.5.0/baton-airbyte-v0.5.0-darwin-arm64.zip"
-      sha256 "14fb577917c13954668870ce8c56e1ba692cf26dfb56e5a1c64d94a1c8170275"
+      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.6.0/baton-airbyte-v0.6.0-darwin-arm64.zip"
+      sha256 "36af38d6125f538cd7b78a7156e1a9dc82b1f1fcdc54ec5e73540181ace875b9"
 
       def install
         bin.install "baton-airbyte"
@@ -28,15 +28,15 @@ class BatonAirbyte < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.5.0/baton-airbyte-v0.5.0-linux-amd64.tar.gz"
-      sha256 "b7c6f885e038eab49fc32bf241b13b1b0ebd1cf4c4baadc0f657735a9b22d92d"
+      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.6.0/baton-airbyte-v0.6.0-linux-amd64.tar.gz"
+      sha256 "0a4f599d40359b66d87cb3191152026dd6866f8441016d66f3bde9e3e9240cb9"
       def install
         bin.install "baton-airbyte"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.5.0/baton-airbyte-v0.5.0-linux-arm64.tar.gz"
-      sha256 "8729c34ea29165bfb17f944c93db71261833dff08c0c7e6438cff09f5cc18255"
+      url "https://github.com/ConductorOne/baton-airbyte/releases/download/v0.6.0/baton-airbyte-v0.6.0-linux-arm64.tar.gz"
+      sha256 "55a44bd4260e1b5f8d1739a0d6ddbaaf55ebd959257231224dd8c83f87229c17"
       def install
         bin.install "baton-airbyte"
       end
