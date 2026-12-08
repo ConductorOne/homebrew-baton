@@ -5,20 +5,20 @@
 class C1i < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/c1i/releases/download/v0.12.0/c1i-v0.12.0-darwin-amd64.zip"
-      sha256 "aa648be4ba7185f47f9568f914eee170ab4d1808f146979412ed2be34dcc69ee"
+      url "https://github.com/ConductorOne/c1i/releases/download/v0.13.0/c1i-v0.13.0-darwin-amd64.zip"
+      sha256 "307d8fd2758cea4721f4221b6217d98ac77a921c7a5ae902ec0186d977cdb763"
 
       def install
         bin.install "c1i"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/c1i/releases/download/v0.12.0/c1i-v0.12.0-darwin-arm64.zip"
-      sha256 "53f15299f3fa2c4a460dd2cd90b5a22e6a5c133b98b3577ef31aae442357d6b9"
+      url "https://github.com/ConductorOne/c1i/releases/download/v0.13.0/c1i-v0.13.0-darwin-arm64.zip"
+      sha256 "002072d3bfa306290cc3f5be0c98ec95ba8230b88357b4524598e5657b9862ed"
 
       def install
         bin.install "c1i"
@@ -28,15 +28,15 @@ class C1i < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/c1i/releases/download/v0.12.0/c1i-v0.12.0-linux-amd64.tar.gz"
-      sha256 "6958a03d92e9b687ec1509919fd9286354f71ed245715a77de41d6fd6764cf99"
+      url "https://github.com/ConductorOne/c1i/releases/download/v0.13.0/c1i-v0.13.0-linux-amd64.tar.gz"
+      sha256 "89fe1ce4e1357a644b294df0f79453b6b2f2cfb2069a87b91bdec3da40f2ab62"
       def install
         bin.install "c1i"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/c1i/releases/download/v0.12.0/c1i-v0.12.0-linux-arm64.tar.gz"
-      sha256 "5a4b0b19cd344c1ed883652255eb8bbb03b5783d2567df1f710aa4c0eb2dc82a"
+      url "https://github.com/ConductorOne/c1i/releases/download/v0.13.0/c1i-v0.13.0-linux-arm64.tar.gz"
+      sha256 "37ebcdc86853de92b514d73d4b1cdc0c33854015b62679a5016c1cba30da2839"
       def install
         bin.install "c1i"
       end
