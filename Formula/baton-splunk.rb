@@ -5,20 +5,20 @@
 class BatonSplunk < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.3.0/baton-splunk-v0.3.0-darwin-amd64.zip"
-      sha256 "7084e44263e4de704cdf624b2d8675351874034a353f51c9fec4abe5e2a1d353"
+      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.4.0/baton-splunk-v0.4.0-darwin-amd64.zip"
+      sha256 "dd53ed6458a536beb5eecaed7f59aeb7b5e5859dbaa93c393fa4c394fc1f1bda"
 
       def install
         bin.install "baton-splunk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.3.0/baton-splunk-v0.3.0-darwin-arm64.zip"
-      sha256 "4d515dcfd65b82b18010ae8f424e80dffa675545f803975dfb01c4631342703d"
+      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.4.0/baton-splunk-v0.4.0-darwin-arm64.zip"
+      sha256 "b67330eedfd0a5a83ea5382821051a2a45fb57796dca8e98603339d2f1b74dfa"
 
       def install
         bin.install "baton-splunk"
@@ -28,15 +28,15 @@ class BatonSplunk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.3.0/baton-splunk-v0.3.0-linux-amd64.tar.gz"
-      sha256 "8142cc472751f123f77f6ab34e2b47f413ba37bcc6896fc11535ace386aec628"
+      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.4.0/baton-splunk-v0.4.0-linux-amd64.tar.gz"
+      sha256 "0b0472f91c91d4c6984ff9fa01f03766d028b27c198ce18da94c25006eb98d0d"
       def install
         bin.install "baton-splunk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.3.0/baton-splunk-v0.3.0-linux-arm64.tar.gz"
-      sha256 "1e756a76068becdaa198e662753438d162f7a394f1d1524b5cc283f128e387fb"
+      url "https://github.com/ConductorOne/baton-splunk/releases/download/v0.4.0/baton-splunk-v0.4.0-linux-arm64.tar.gz"
+      sha256 "1d420cd3e2fdf77acac67abd4e973dd54cb83e6b557ff5eb3172705e02b8029c"
       def install
         bin.install "baton-splunk"
       end
