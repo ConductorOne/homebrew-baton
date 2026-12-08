@@ -5,20 +5,20 @@
 class BatonZuora < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.3.0/baton-zuora-v0.3.0-darwin-amd64.zip"
-      sha256 "a2a5f63d1e3f2e67849a5ccf1e2e38f750c7d98d318723d46e1d6796a20f23a6"
+      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.4.0/baton-zuora-v0.4.0-darwin-amd64.zip"
+      sha256 "aa0b40e579465b3e6ed5af2293c04109541ce36c80d04ec5c1b2f2b6e1f6d584"
 
       def install
         bin.install "baton-zuora"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.3.0/baton-zuora-v0.3.0-darwin-arm64.zip"
-      sha256 "2b33160eae476bf33f0da769e404cc6aabbc0be479dd12dead091dfeb2441760"
+      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.4.0/baton-zuora-v0.4.0-darwin-arm64.zip"
+      sha256 "d87d07b01af304110bfc0bb440fe36081b956a2d6a48ae4070a284a6d4cb6a67"
 
       def install
         bin.install "baton-zuora"
@@ -28,15 +28,15 @@ class BatonZuora < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.3.0/baton-zuora-v0.3.0-linux-amd64.tar.gz"
-      sha256 "87bdadf79431b22f11a45337fa755a684d0b97f4c6d74129e02b4179dd6ea75b"
+      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.4.0/baton-zuora-v0.4.0-linux-amd64.tar.gz"
+      sha256 "8fc5379a2275bbc0770f6d01e79041c19c5ae32d6bef28e92e8bfff055b50293"
       def install
         bin.install "baton-zuora"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.3.0/baton-zuora-v0.3.0-linux-arm64.tar.gz"
-      sha256 "48ff4bf2dc01b7db074929881738b23d7f704ba84713471804397d9414eebcf8"
+      url "https://github.com/ConductorOne/baton-zuora/releases/download/v0.4.0/baton-zuora-v0.4.0-linux-arm64.tar.gz"
+      sha256 "c4b8443de3cd28b1ad48211657ca3566572929e2ee79863a121ab96f3e984990"
       def install
         bin.install "baton-zuora"
       end
