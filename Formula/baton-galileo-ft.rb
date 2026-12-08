@@ -5,20 +5,20 @@
 class BatonGalileoFt < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.4.0/baton-galileo-ft-v0.4.0-darwin-amd64.zip"
-      sha256 "feed4177ae88a2c4f4f3726f3087e3689f352eccedc47aab565833e1a336d283"
+      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.5.0/baton-galileo-ft-v0.5.0-darwin-amd64.zip"
+      sha256 "7f9c41caa9d15a8281c8dc09a61ada21f3ed4d430ac6e0b9fddf993fd6026c15"
 
       def install
         bin.install "baton-galileo-ft"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.4.0/baton-galileo-ft-v0.4.0-darwin-arm64.zip"
-      sha256 "641e3c20a92cfa3016a966fc1d5909ae2e9e27940c070d6c7df3b9922dd25cb2"
+      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.5.0/baton-galileo-ft-v0.5.0-darwin-arm64.zip"
+      sha256 "0f25ad0418a45d0ebd28d69805e9cb98385310873dbed6ff3b25ce12f96ca16f"
 
       def install
         bin.install "baton-galileo-ft"
@@ -28,15 +28,15 @@ class BatonGalileoFt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.4.0/baton-galileo-ft-v0.4.0-linux-amd64.tar.gz"
-      sha256 "703dce35471607e12676646616d1ded8792cdcda40545ff57bf1f0a321307cb3"
+      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.5.0/baton-galileo-ft-v0.5.0-linux-amd64.tar.gz"
+      sha256 "4a3c9b132595270088af9e6a81cba4bdfb966c7139e5d753f076a651425851bc"
       def install
         bin.install "baton-galileo-ft"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.4.0/baton-galileo-ft-v0.4.0-linux-arm64.tar.gz"
-      sha256 "10d9ace5ff41cf7944a008383e7ad7f40d1a39f759faa28f311d2025026790fb"
+      url "https://github.com/ConductorOne/baton-galileo-ft/releases/download/v0.5.0/baton-galileo-ft-v0.5.0-linux-arm64.tar.gz"
+      sha256 "fad3630777427d61879b18a5638054056b6faefdb89f687e4d67643c8e4414cf"
       def install
         bin.install "baton-galileo-ft"
       end
