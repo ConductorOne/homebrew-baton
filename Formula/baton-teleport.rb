@@ -5,20 +5,20 @@
 class BatonTeleport < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.3.0/baton-teleport-v0.3.0-darwin-amd64.zip"
-      sha256 "3b9c6b29c150e598c1174df870003faae74db348ef555ac818df699bf8066ff3"
+      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.4.0/baton-teleport-v0.4.0-darwin-amd64.zip"
+      sha256 "1fcb69b32755f877ac522fbb0a59142f127641fdeba5e95a7f942a1851757ad7"
 
       def install
         bin.install "baton-teleport"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.3.0/baton-teleport-v0.3.0-darwin-arm64.zip"
-      sha256 "57b62dd044c7f688e0c7cac36ed89e18d1f106b65f4ea978679ea7495b903107"
+      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.4.0/baton-teleport-v0.4.0-darwin-arm64.zip"
+      sha256 "f402847d32b8056d09cbaac31c3b97a1f681be0c5dda34181cde30c379394e9a"
 
       def install
         bin.install "baton-teleport"
@@ -28,15 +28,15 @@ class BatonTeleport < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.3.0/baton-teleport-v0.3.0-linux-amd64.tar.gz"
-      sha256 "c8753b70a7541abae3e9a530d2b9e3b3d84bca2f13879796f884359847dbed1a"
+      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.4.0/baton-teleport-v0.4.0-linux-amd64.tar.gz"
+      sha256 "cad9f37943fb39107d130139ee5152ce55eafae32ec697e78b799f67cde0bbe2"
       def install
         bin.install "baton-teleport"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.3.0/baton-teleport-v0.3.0-linux-arm64.tar.gz"
-      sha256 "00152a2ea9484a78304bc7d822e901d41cdd739d97c9388bebaccccaf8952815"
+      url "https://github.com/ConductorOne/baton-teleport/releases/download/v0.4.0/baton-teleport-v0.4.0-linux-arm64.tar.gz"
+      sha256 "85716c7c0133ebe0ba2a065b74d90bb94d58de1891b77875ea45814ef2de64db"
       def install
         bin.install "baton-teleport"
       end
