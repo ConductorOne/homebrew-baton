@@ -5,20 +5,20 @@
 class BatonContentful < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.5.0/baton-contentful-v0.5.0-darwin-amd64.zip"
-      sha256 "7061067fc6eb491c54d9a11f59448c3ac1b929572b8f272c7d352de6e86d61a3"
+      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.6.0/baton-contentful-v0.6.0-darwin-amd64.zip"
+      sha256 "1f283ad4cc1fc7a7db2a24dd935327953bf35f2663262be4e46237c0f1404528"
 
       def install
         bin.install "baton-contentful"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.5.0/baton-contentful-v0.5.0-darwin-arm64.zip"
-      sha256 "d550d14631538f1ab71ff2534f85ebdf0a25dbe9141bf7b9c1fae5d78d2d9527"
+      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.6.0/baton-contentful-v0.6.0-darwin-arm64.zip"
+      sha256 "eca15c431dd7821e2aa889d027ae0052bd7857dd2507eececd158fab68c66bca"
 
       def install
         bin.install "baton-contentful"
@@ -28,15 +28,15 @@ class BatonContentful < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.5.0/baton-contentful-v0.5.0-linux-amd64.tar.gz"
-      sha256 "689bd611294d077daebfd6877802b12dd3b04fd90e8a026dc70008f02185022d"
+      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.6.0/baton-contentful-v0.6.0-linux-amd64.tar.gz"
+      sha256 "b3fffa02309ceb716926fecb1f88d0daef471fb1f34b8034ed88b735238f55b6"
       def install
         bin.install "baton-contentful"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.5.0/baton-contentful-v0.5.0-linux-arm64.tar.gz"
-      sha256 "88208a775ad117d7f4e2a4e533b41cc330d416c9a1bf17de0c4e4016364e7de7"
+      url "https://github.com/ConductorOne/baton-contentful/releases/download/v0.6.0/baton-contentful-v0.6.0-linux-arm64.tar.gz"
+      sha256 "bfa3f0f429b7e6a04b48e732a559f5e0e520b573b9afaeaa2b97154e034bed7b"
       def install
         bin.install "baton-contentful"
       end
