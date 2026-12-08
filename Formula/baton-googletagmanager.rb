@@ -5,20 +5,20 @@
 class BatonGoogletagmanager < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.3.0/baton-googletagmanager-v0.3.0-darwin-amd64.zip"
-      sha256 "e244787c484f975bccd179b533afb2d22e6af9ec2e785580b85bfb0103a92160"
+      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.4.0/baton-googletagmanager-v0.4.0-darwin-amd64.zip"
+      sha256 "c751b671789a1223427cd3fbe9d7592a287d81b407356bf4cd6524fcea82aaf0"
 
       def install
         bin.install "baton-googletagmanager"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.3.0/baton-googletagmanager-v0.3.0-darwin-arm64.zip"
-      sha256 "28d188d00a9c6ed01b0cd4934b64c5f52aee26b88bac92daa8a925490a93dd11"
+      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.4.0/baton-googletagmanager-v0.4.0-darwin-arm64.zip"
+      sha256 "1ffe62bfc3da7637b07c5197d09a54faf017b09eedd22f9dce2af165caacccd4"
 
       def install
         bin.install "baton-googletagmanager"
@@ -28,15 +28,15 @@ class BatonGoogletagmanager < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.3.0/baton-googletagmanager-v0.3.0-linux-amd64.tar.gz"
-      sha256 "571f214bf42701fd6e1095b9ad273ba790e5b8e6aa7cbdde9bdfccd13364b790"
+      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.4.0/baton-googletagmanager-v0.4.0-linux-amd64.tar.gz"
+      sha256 "31cc71a262f7186099796291215937bdbf7aab3ec5114494d1229c520ead9bc7"
       def install
         bin.install "baton-googletagmanager"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.3.0/baton-googletagmanager-v0.3.0-linux-arm64.tar.gz"
-      sha256 "5dbe4e8183d0fcbd7584aa47bf58a9384626c9e327574cc3750149fb602c57d0"
+      url "https://github.com/ConductorOne/baton-googletagmanager/releases/download/v0.4.0/baton-googletagmanager-v0.4.0-linux-arm64.tar.gz"
+      sha256 "a1ad4da5e383eec7d17f7171864cd24de528a0b92ee675f8cd5bb29afccdb75b"
       def install
         bin.install "baton-googletagmanager"
       end
