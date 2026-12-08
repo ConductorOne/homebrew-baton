@@ -5,20 +5,20 @@
 class BatonAmazonSagemaker < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.0.1"
+  version "0.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.0.1/baton-amazon-sagemaker-v0.0.1-darwin-amd64.zip"
-      sha256 "3f563143d93f4b6196319d84d5cb96831a95bb23b1342c61aedbaa073b9a0502"
+      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.1.0/baton-amazon-sagemaker-v0.1.0-darwin-amd64.zip"
+      sha256 "0745837262c02997f858b12305c081d6c1e23619370f4b2a5efd0cd4ede197f2"
 
       def install
         bin.install "baton-amazon-sagemaker"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.0.1/baton-amazon-sagemaker-v0.0.1-darwin-arm64.zip"
-      sha256 "a3c5b049f9be47ff9b7f326ee45d6deb78af75e1c7175e5a542ef12179030728"
+      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.1.0/baton-amazon-sagemaker-v0.1.0-darwin-arm64.zip"
+      sha256 "130cc981339b397acd6461ad67d2fa5612dd1f6c7120e4303ce824effa0fe75f"
 
       def install
         bin.install "baton-amazon-sagemaker"
@@ -28,15 +28,15 @@ class BatonAmazonSagemaker < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.0.1/baton-amazon-sagemaker-v0.0.1-linux-amd64.tar.gz"
-      sha256 "ea293a538f514071ef568691c3bd74dfa8020cc19889c95a86d86a9f83be905b"
+      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.1.0/baton-amazon-sagemaker-v0.1.0-linux-amd64.tar.gz"
+      sha256 "014d58718119a2e02dca1924721679f0e877c138e85add936b6bbe1604f4bd11"
       def install
         bin.install "baton-amazon-sagemaker"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.0.1/baton-amazon-sagemaker-v0.0.1-linux-arm64.tar.gz"
-      sha256 "89eb37a4ea350251b91d6651150e2bfb4943c4251291aa0bb65baf8415ca84a5"
+      url "https://github.com/ConductorOne/baton-amazon-sagemaker/releases/download/v0.1.0/baton-amazon-sagemaker-v0.1.0-linux-arm64.tar.gz"
+      sha256 "a812554739890cd298fe004665019b1b3d6de83dc021889fde36ba0bcc0fa4fc"
       def install
         bin.install "baton-amazon-sagemaker"
       end
