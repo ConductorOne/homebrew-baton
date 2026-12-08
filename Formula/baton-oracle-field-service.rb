@@ -5,20 +5,20 @@
 class BatonOracleFieldService < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.3.0/baton-oracle-field-service-v0.3.0-darwin-amd64.zip"
-      sha256 "e54fafe705e0cf8037b2d213c538976cb19b53a169aace7f8ca7fc83e5ce2352"
+      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.4.0/baton-oracle-field-service-v0.4.0-darwin-amd64.zip"
+      sha256 "46231aea1cc3dc2138d252a863c435aea84f60a69f0be8dc82dfee0e21a106c0"
 
       def install
         bin.install "baton-oracle-field-service"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.3.0/baton-oracle-field-service-v0.3.0-darwin-arm64.zip"
-      sha256 "d637f8da6961349da39d903aa64f2cbbfbe77541860e06dc9b7451d9dd9dadbd"
+      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.4.0/baton-oracle-field-service-v0.4.0-darwin-arm64.zip"
+      sha256 "e9039762b9485b912ce6669b6f7781b06b875f4a2e2deab4413a9b19b6d13ab8"
 
       def install
         bin.install "baton-oracle-field-service"
@@ -28,15 +28,15 @@ class BatonOracleFieldService < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.3.0/baton-oracle-field-service-v0.3.0-linux-amd64.tar.gz"
-      sha256 "d3949e39d058cf1c9b2e11c05ab7c2f9d838bbce4f96105df5d216e9aac4617b"
+      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.4.0/baton-oracle-field-service-v0.4.0-linux-amd64.tar.gz"
+      sha256 "3551de78aa2bed5df92159b986958818efeb8a587466a05344d5819e56873a50"
       def install
         bin.install "baton-oracle-field-service"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.3.0/baton-oracle-field-service-v0.3.0-linux-arm64.tar.gz"
-      sha256 "5b24c96457c27c3596fb187910519bbe74cbe0a392ae9cbbad4eca73ff45388d"
+      url "https://github.com/ConductorOne/baton-oracle-field-service/releases/download/v0.4.0/baton-oracle-field-service-v0.4.0-linux-arm64.tar.gz"
+      sha256 "5c0fdb081f913d3931f76124741a7a102d93f48bc320c95fa4f2bdac728c9d2b"
       def install
         bin.install "baton-oracle-field-service"
       end
