@@ -5,20 +5,20 @@
 class BatonCrewlineHr < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.4.0/baton-crewline-hr-v0.4.0-darwin-amd64.zip"
-      sha256 "183a49dbc6eea1b4a9ff1db9d0b42e6aed8c39c68962fd65a2d5b0f0130ad088"
+      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.5.0/baton-crewline-hr-v0.5.0-darwin-amd64.zip"
+      sha256 "b52e72f452430470fb1e1e2ffe62df219f3bda881bc64286f9d43749f29efcd8"
 
       def install
         bin.install "baton-crewline-hr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.4.0/baton-crewline-hr-v0.4.0-darwin-arm64.zip"
-      sha256 "0c59a9e0a06fbccc0c3a9315be1ad7110f8b24d5cb203489a1ef2f213f8ce8d0"
+      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.5.0/baton-crewline-hr-v0.5.0-darwin-arm64.zip"
+      sha256 "37b5d581121d8e357f48b2bf1ef9229bd2327147d42b7d1c96615f8893229bad"
 
       def install
         bin.install "baton-crewline-hr"
@@ -28,15 +28,15 @@ class BatonCrewlineHr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.4.0/baton-crewline-hr-v0.4.0-linux-amd64.tar.gz"
-      sha256 "2dd9d6d3e2a46eeba4d5759be4cd8736244089a2164e6d3001b06b23e2a0c686"
+      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.5.0/baton-crewline-hr-v0.5.0-linux-amd64.tar.gz"
+      sha256 "1c739229ce2b7b3e4a3f8f0ac5d907ae1d99eb90db9c01e99db00d87bc439b63"
       def install
         bin.install "baton-crewline-hr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.4.0/baton-crewline-hr-v0.4.0-linux-arm64.tar.gz"
-      sha256 "e78c0d827136427a9724cc78f6e9ec8deab5124d022b6106dc33c76545a05900"
+      url "https://github.com/ConductorOne/baton-crewline-hr/releases/download/v0.5.0/baton-crewline-hr-v0.5.0-linux-arm64.tar.gz"
+      sha256 "cff6106c2ba4e14b1ea92f00f43d776a7244f7852778803f5c4f57d38ae28ac7"
       def install
         bin.install "baton-crewline-hr"
       end
