@@ -5,20 +5,20 @@
 class BatonOktaCiam < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.6.0/baton-okta-ciam-v0.6.0-darwin-amd64.zip"
-      sha256 "10d6b420150e8978b59401154e150f52a5b338211c2cbe21dae03c8cc0b635d1"
+      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.7.0/baton-okta-ciam-v0.7.0-darwin-amd64.zip"
+      sha256 "ccaf033d39e515863e5de056be694619ada118ace584dd04921c684bb2e7b33e"
 
       def install
         bin.install "baton-okta-ciam"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.6.0/baton-okta-ciam-v0.6.0-darwin-arm64.zip"
-      sha256 "efcf1c829895ac2b4780cda08b6224895fd0ad7c53f094875126e64e18d92f2a"
+      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.7.0/baton-okta-ciam-v0.7.0-darwin-arm64.zip"
+      sha256 "665ffcff1a9c106afac72c6166b6894b12949c8e14e2be3a890f2664db097663"
 
       def install
         bin.install "baton-okta-ciam"
@@ -28,15 +28,15 @@ class BatonOktaCiam < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.6.0/baton-okta-ciam-v0.6.0-linux-amd64.tar.gz"
-      sha256 "26c04c4358d81e4b1fc38d019d9ea982d6d6054a01c818843e9d4701ce774b9f"
+      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.7.0/baton-okta-ciam-v0.7.0-linux-amd64.tar.gz"
+      sha256 "d73b0bf4b8abf8bdd7dcb1d6e1959b87cec7da34ed0b107eb76fdcaa5026d864"
       def install
         bin.install "baton-okta-ciam"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.6.0/baton-okta-ciam-v0.6.0-linux-arm64.tar.gz"
-      sha256 "63cbbf905f8291e3f3233ca83f86ecf67f1f0c264d4b592b468f1103bcb83de6"
+      url "https://github.com/ConductorOne/baton-okta-ciam/releases/download/v0.7.0/baton-okta-ciam-v0.7.0-linux-arm64.tar.gz"
+      sha256 "01fa4287acc963fabc095614fd292561691efade991c5977d9a0d36f694d928c"
       def install
         bin.install "baton-okta-ciam"
       end
