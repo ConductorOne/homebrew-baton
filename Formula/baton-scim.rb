@@ -5,20 +5,20 @@
 class BatonScim < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.3.0/baton-scim-v0.3.0-darwin-amd64.zip"
-      sha256 "6078467e3f58737547f97ce6c0668543928a914651f2812695a60a4df720f4f5"
+      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.4.0/baton-scim-v0.4.0-darwin-amd64.zip"
+      sha256 "d9528a97f99c51d3b5d92ea4e23d0e960dade3aecc4e5771e5d9f1c1d6727255"
 
       def install
         bin.install "baton-scim"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.3.0/baton-scim-v0.3.0-darwin-arm64.zip"
-      sha256 "cd7c7b06b3e3b6c5f7c0b39e0c7860f6e583f341d2bf8ba2a00d7eb44dc6860d"
+      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.4.0/baton-scim-v0.4.0-darwin-arm64.zip"
+      sha256 "c89b57ce4cffcc3c8b8a6bbe786340303fd6b3013c5d3f15a71565ffa9c8908b"
 
       def install
         bin.install "baton-scim"
@@ -28,15 +28,15 @@ class BatonScim < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.3.0/baton-scim-v0.3.0-linux-amd64.tar.gz"
-      sha256 "e116bf1ff4884e74e1cb553b0ca9773a045a5bb1b4f29caeff99ce570ec5d13b"
+      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.4.0/baton-scim-v0.4.0-linux-amd64.tar.gz"
+      sha256 "90f75cf11d827a1d35b4ffb4aad669e896f6711a58612fd743727b5f13955d66"
       def install
         bin.install "baton-scim"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.3.0/baton-scim-v0.3.0-linux-arm64.tar.gz"
-      sha256 "4e6740b0d7ea3978c321098000350556f6836239628e6fd6b5b718cab80ef5ef"
+      url "https://github.com/ConductorOne/baton-scim/releases/download/v0.4.0/baton-scim-v0.4.0-linux-arm64.tar.gz"
+      sha256 "675fb27bc8173f0457b3c97a6af82b5400724b2e25eee45de4e3e063bb5d7e8d"
       def install
         bin.install "baton-scim"
       end
