@@ -5,20 +5,20 @@
 class BatonBrex < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.3.0/baton-brex-v0.3.0-darwin-amd64.zip"
-      sha256 "9c1cf522b8bea549f560a5b28322cfd7deaa4a81716075c1e944604db0899955"
+      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.4.0/baton-brex-v0.4.0-darwin-amd64.zip"
+      sha256 "3e80eb8e819b9505547d3d3abe83eff47d895f835da864def561c3b26eada8f2"
 
       def install
         bin.install "baton-brex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.3.0/baton-brex-v0.3.0-darwin-arm64.zip"
-      sha256 "01c6fe90a9af768b6cc3d26fc8d71cecdfdedda4077b0c0e2dc39733fe243e7d"
+      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.4.0/baton-brex-v0.4.0-darwin-arm64.zip"
+      sha256 "2634d2d3dded7876917db745a85af40dfa2b57aee066c843535a65f4352c730f"
 
       def install
         bin.install "baton-brex"
@@ -28,15 +28,15 @@ class BatonBrex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.3.0/baton-brex-v0.3.0-linux-amd64.tar.gz"
-      sha256 "df581fd6ce503f24ddc3527244f470abd4124a6f070c02de0276fb1a34904b84"
+      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.4.0/baton-brex-v0.4.0-linux-amd64.tar.gz"
+      sha256 "a1f8bef631feb9c578fe496ea1631783a2ac2c40aaea5f103c7fa97d42512408"
       def install
         bin.install "baton-brex"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.3.0/baton-brex-v0.3.0-linux-arm64.tar.gz"
-      sha256 "267a271217e977a24f2647c8f335281f52fcb947a4c2f7f4990b6378cc4d3185"
+      url "https://github.com/ConductorOne/baton-brex/releases/download/v0.4.0/baton-brex-v0.4.0-linux-arm64.tar.gz"
+      sha256 "10dac00e1c88b2b4885f9bdb4a9d1f854a91b9b4d0de51fa593fdf12eda3ce3e"
       def install
         bin.install "baton-brex"
       end
