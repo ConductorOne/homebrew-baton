@@ -5,20 +5,20 @@
 class BatonKeycloak < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.2.0/baton-keycloak-v0.2.0-darwin-amd64.zip"
-      sha256 "cdafc3c681cad9d0854c11a85e27a7372f4db1a77f7e700fea4d7e836bb1bc62"
+      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.3.0/baton-keycloak-v0.3.0-darwin-amd64.zip"
+      sha256 "5484fc65c9855a6c38f93d01464479fe42699b6ac9059502e66bb02174b9a327"
 
       def install
         bin.install "baton-keycloak"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.2.0/baton-keycloak-v0.2.0-darwin-arm64.zip"
-      sha256 "545868ba05026eb98759302df99b3dba0a18c28a2587c411803ece056ac61e1c"
+      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.3.0/baton-keycloak-v0.3.0-darwin-arm64.zip"
+      sha256 "897a6f7945a24253a9b0b9801daa8b2759bb9bf8cb9d296ff822a293437dcce4"
 
       def install
         bin.install "baton-keycloak"
@@ -28,15 +28,15 @@ class BatonKeycloak < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.2.0/baton-keycloak-v0.2.0-linux-amd64.tar.gz"
-      sha256 "dc282fbd92c733dd35abf95c3d80706d70de302b29046eff38f9ec6591082b2b"
+      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.3.0/baton-keycloak-v0.3.0-linux-amd64.tar.gz"
+      sha256 "22f0545f19ea23728c82248b00c2ecb253ec1d54923e1266ca3b79cdf9663557"
       def install
         bin.install "baton-keycloak"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.2.0/baton-keycloak-v0.2.0-linux-arm64.tar.gz"
-      sha256 "cfaff14ef7333283424de2ffcb62020444b7ca2800e10f49cc283145601cbaec"
+      url "https://github.com/ConductorOne/baton-keycloak/releases/download/v0.3.0/baton-keycloak-v0.3.0-linux-arm64.tar.gz"
+      sha256 "c7db97918a7edac63817cdad5790bf1717d6c0fc419a5f8cb2180cfea4a26c3a"
       def install
         bin.install "baton-keycloak"
       end
