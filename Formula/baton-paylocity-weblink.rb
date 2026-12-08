@@ -5,20 +5,20 @@
 class BatonPaylocityWeblink < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.2.0/baton-paylocity-weblink-v0.2.0-darwin-amd64.zip"
-      sha256 "7a979cee1bed9c2e67d533093afb8b749c7c6bd95543705dc27ff75f46ac6d50"
+      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.3.0/baton-paylocity-weblink-v0.3.0-darwin-amd64.zip"
+      sha256 "7a2611c07e63ba77bd68c0e93935602796989299c25aa3e31a93c767331458eb"
 
       def install
         bin.install "baton-paylocity-weblink"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.2.0/baton-paylocity-weblink-v0.2.0-darwin-arm64.zip"
-      sha256 "8728cdac1586da4db04607752b77494ca50c8c84c6e29244546d39c78c65cde9"
+      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.3.0/baton-paylocity-weblink-v0.3.0-darwin-arm64.zip"
+      sha256 "dd3dcb09d532ee2d9f48161414eae9b0f1f28f5174810c01e09212a3b13e78f9"
 
       def install
         bin.install "baton-paylocity-weblink"
@@ -28,15 +28,15 @@ class BatonPaylocityWeblink < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.2.0/baton-paylocity-weblink-v0.2.0-linux-amd64.tar.gz"
-      sha256 "60a1ad2bae2e69cefe5f35bfddd1255167f0403f4cabb3b083863527101ab573"
+      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.3.0/baton-paylocity-weblink-v0.3.0-linux-amd64.tar.gz"
+      sha256 "b2cae4482a1e40b4340a13a113d265ffb88706063f26a29901cf88ea57eaaf4c"
       def install
         bin.install "baton-paylocity-weblink"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.2.0/baton-paylocity-weblink-v0.2.0-linux-arm64.tar.gz"
-      sha256 "e1d586dad18c0311de63a620b7a9a87867c7a95d0c0e12581728bb3f575538fa"
+      url "https://github.com/ConductorOne/baton-paylocity-weblink/releases/download/v0.3.0/baton-paylocity-weblink-v0.3.0-linux-arm64.tar.gz"
+      sha256 "babffceab312877169f15f7c8eb2e4cb77efc67e280820e2341367e841ebb1fd"
       def install
         bin.install "baton-paylocity-weblink"
       end
