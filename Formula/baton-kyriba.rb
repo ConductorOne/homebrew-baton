@@ -5,20 +5,20 @@
 class BatonKyriba < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.5.0/baton-kyriba-v0.5.0-darwin-amd64.zip"
-      sha256 "ef044a9b1f81d801b3e130e65c5b1f8e6d1346b5adcc74018e32373a2676420d"
+      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.6.0/baton-kyriba-v0.6.0-darwin-amd64.zip"
+      sha256 "b2cffe1fca67249a40e02f38a9d8fdfd90c6d0778b0ff9f94093d2bf11d91dc9"
 
       def install
         bin.install "baton-kyriba"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.5.0/baton-kyriba-v0.5.0-darwin-arm64.zip"
-      sha256 "2a23f59c18c779b2cfec650af6fac70931e2b12cac79bfaad869685cd5bb5629"
+      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.6.0/baton-kyriba-v0.6.0-darwin-arm64.zip"
+      sha256 "c988f811521c5f8cb704659fe3be0395af810c8890dacfb503980ab26cc55e89"
 
       def install
         bin.install "baton-kyriba"
@@ -28,15 +28,15 @@ class BatonKyriba < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.5.0/baton-kyriba-v0.5.0-linux-amd64.tar.gz"
-      sha256 "05742ec47195d6a5de35975fcd080f3b4cc09beb051bab92fb4de928c2345ae6"
+      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.6.0/baton-kyriba-v0.6.0-linux-amd64.tar.gz"
+      sha256 "af1891c2a3b35a3f5b8c947e67caba13fb13ffdf467a920f87ee83e8ec3bc02a"
       def install
         bin.install "baton-kyriba"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.5.0/baton-kyriba-v0.5.0-linux-arm64.tar.gz"
-      sha256 "51abe775f4fdb438fc53454cfc37a181d95f4e46de1bd4e9f5bb6a50ba7adb73"
+      url "https://github.com/ConductorOne/baton-kyriba/releases/download/v0.6.0/baton-kyriba-v0.6.0-linux-arm64.tar.gz"
+      sha256 "c0ee44409b186e32e45f640e38efcf8c7a1f61ba1e73bf7d3b0515a5ea670475"
       def install
         bin.install "baton-kyriba"
       end
