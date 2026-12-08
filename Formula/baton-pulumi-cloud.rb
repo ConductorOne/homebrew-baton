@@ -5,20 +5,20 @@
 class BatonPulumiCloud < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.3.0/baton-pulumi-cloud-v0.3.0-darwin-amd64.zip"
-      sha256 "283f46733d5663314744c8cf307b5e685c16e3a5efd3887dc3ca7089c95dda0b"
+      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.4.0/baton-pulumi-cloud-v0.4.0-darwin-amd64.zip"
+      sha256 "f69c58143db4803ebce216c016ca3ec9b6243ac45f34bc7555f1d003403ccd43"
 
       def install
         bin.install "baton-pulumi-cloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.3.0/baton-pulumi-cloud-v0.3.0-darwin-arm64.zip"
-      sha256 "a5b96c08b270fa47a70c28191148fede1a089c1351049aa2679fa3d1b99c18b6"
+      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.4.0/baton-pulumi-cloud-v0.4.0-darwin-arm64.zip"
+      sha256 "2bbaa346c6db909c33293e33c9a18ac6b793893dcb60702d3355ab5abf250d3b"
 
       def install
         bin.install "baton-pulumi-cloud"
@@ -28,15 +28,15 @@ class BatonPulumiCloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.3.0/baton-pulumi-cloud-v0.3.0-linux-amd64.tar.gz"
-      sha256 "1cf410be6ba06c89be2835f47ad6f587820728f07bb4909551a46e82d076a2ff"
+      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.4.0/baton-pulumi-cloud-v0.4.0-linux-amd64.tar.gz"
+      sha256 "3f4894ae2c1116d2b21b9dbdc6ed68ad5423000397508a1fb21abe77036a2681"
       def install
         bin.install "baton-pulumi-cloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.3.0/baton-pulumi-cloud-v0.3.0-linux-arm64.tar.gz"
-      sha256 "7a6ef8b4f27dfeb6901417b513e2034346dcf2ff0f8c8c4246921cb5c044cdc8"
+      url "https://github.com/ConductorOne/baton-pulumi-cloud/releases/download/v0.4.0/baton-pulumi-cloud-v0.4.0-linux-arm64.tar.gz"
+      sha256 "68769a3c198b2ee916f49821597e9bbb64f3a99bc278fe32aae774d3cc7a9b8e"
       def install
         bin.install "baton-pulumi-cloud"
       end
