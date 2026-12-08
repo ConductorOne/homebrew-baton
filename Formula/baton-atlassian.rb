@@ -5,20 +5,20 @@
 class BatonAtlassian < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.4"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.2.4/baton-atlassian-v0.2.4-darwin-amd64.zip"
-      sha256 "4e1adf31d7ceb1de369ae0c9e416575180b51d0d48d40f7b204bbdd5ead362eb"
+      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.3.0/baton-atlassian-v0.3.0-darwin-amd64.zip"
+      sha256 "25d38f8516ff935ce4d60fcb0f7687045c6a54f7fb2ad7a0439b4f50429b527d"
 
       def install
         bin.install "baton-atlassian"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.2.4/baton-atlassian-v0.2.4-darwin-arm64.zip"
-      sha256 "c87ff795a47e5977a2ecf45c177767a81af9643ae6e473b0d165fb788f032dd0"
+      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.3.0/baton-atlassian-v0.3.0-darwin-arm64.zip"
+      sha256 "a5d47f5ad9c620347315fb8641fd43e46ec170ed22abcdda72da3bea4d4eee73"
 
       def install
         bin.install "baton-atlassian"
@@ -28,15 +28,15 @@ class BatonAtlassian < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.2.4/baton-atlassian-v0.2.4-linux-amd64.tar.gz"
-      sha256 "d4d974ffe1db2deb17f50c40c7167d8e0a871f2f03aa738d2536a943e0dbd518"
+      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.3.0/baton-atlassian-v0.3.0-linux-amd64.tar.gz"
+      sha256 "79f50accbe9e0ab774b53dd7a0fd2f1a6681e8b8981a371480d46588853f3454"
       def install
         bin.install "baton-atlassian"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.2.4/baton-atlassian-v0.2.4-linux-arm64.tar.gz"
-      sha256 "6a35cee5f7e50a50d7988e14b161006bd1df9e3223c16af6d99fecf23fa9ba73"
+      url "https://github.com/ConductorOne/baton-atlassian/releases/download/v0.3.0/baton-atlassian-v0.3.0-linux-arm64.tar.gz"
+      sha256 "6a05ec326598a0dc8ddf159a3d28e54c3650b0884916c11a5b834f117c5ba26a"
       def install
         bin.install "baton-atlassian"
       end
