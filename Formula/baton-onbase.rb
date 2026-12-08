@@ -5,20 +5,20 @@
 class BatonOnbase < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.3.0/baton-onbase-v0.3.0-darwin-amd64.zip"
-      sha256 "c87ae7ffcce016d2f5c829f862c3cff994815ea041db951ddb3f34e19ba73e21"
+      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.4.0/baton-onbase-v0.4.0-darwin-amd64.zip"
+      sha256 "199dfd8434a768354f6337e1b68dc71bc06393a6aa55ed81c1dd616fa4ac983a"
 
       def install
         bin.install "baton-onbase"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.3.0/baton-onbase-v0.3.0-darwin-arm64.zip"
-      sha256 "91235baa86dd894a03e9cadbe26282fd82dfb71f4cda1d9e993ce1e07190c831"
+      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.4.0/baton-onbase-v0.4.0-darwin-arm64.zip"
+      sha256 "6546ab9ca7427ca0f146644a54ec127baee165df2eb4c98b8ec6c7943b94da31"
 
       def install
         bin.install "baton-onbase"
@@ -28,15 +28,15 @@ class BatonOnbase < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.3.0/baton-onbase-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f428a2ecb2e0b3da8184e12465bc08fea453fc796bb3209d2f0ddb1b99075e97"
+      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.4.0/baton-onbase-v0.4.0-linux-amd64.tar.gz"
+      sha256 "906082682e8629ad7969ee3c02a0aa21f10b173b3a09c14264112f0985ed7296"
       def install
         bin.install "baton-onbase"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.3.0/baton-onbase-v0.3.0-linux-arm64.tar.gz"
-      sha256 "99ad4f0f40ac5e9c1f5d33e95288236d0859a031f9a6ee33d2e9d50c6a8aa9eb"
+      url "https://github.com/ConductorOne/baton-onbase/releases/download/v0.4.0/baton-onbase-v0.4.0-linux-arm64.tar.gz"
+      sha256 "3a86750ed87a484dc6fe1992232d68762710a43081504597d2306006d737e4a9"
       def install
         bin.install "baton-onbase"
       end
