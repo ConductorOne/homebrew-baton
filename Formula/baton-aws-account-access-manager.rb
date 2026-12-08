@@ -5,20 +5,20 @@
 class BatonAwsAccountAccessManager < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.2.0/baton-aws-account-access-manager-v0.2.0-darwin-amd64.zip"
-      sha256 "b1259eed47fab57b3013c97e304210f82616cc1a2b2cb47c018681e9ca1b87c1"
+      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.3.0/baton-aws-account-access-manager-v0.3.0-darwin-amd64.zip"
+      sha256 "023e312ff7abb16a1e938501845327eb3b34396801e854fd9482ac9a9a3654af"
 
       def install
         bin.install "baton-aws-account-access-manager"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.2.0/baton-aws-account-access-manager-v0.2.0-darwin-arm64.zip"
-      sha256 "a04e5f2f2c60c1bf129d71c2f4d9951b3dcde7ea7970fd6c987d31cf9270f91d"
+      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.3.0/baton-aws-account-access-manager-v0.3.0-darwin-arm64.zip"
+      sha256 "7bb3bfe93f464ffd7abcb7dc942def32b3ecc5b90b2c44ba51c2457f5d56d129"
 
       def install
         bin.install "baton-aws-account-access-manager"
@@ -28,15 +28,15 @@ class BatonAwsAccountAccessManager < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.2.0/baton-aws-account-access-manager-v0.2.0-linux-amd64.tar.gz"
-      sha256 "86f62901b422d32b3e3cd4453a40495213fc42a315be49b1af97135ff19ff7ad"
+      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.3.0/baton-aws-account-access-manager-v0.3.0-linux-amd64.tar.gz"
+      sha256 "83e65721bb42f9ca770f2e1a1e9d274780cea67d80181210ca0825da1950b7e6"
       def install
         bin.install "baton-aws-account-access-manager"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.2.0/baton-aws-account-access-manager-v0.2.0-linux-arm64.tar.gz"
-      sha256 "e21c5e53149eaaf1082784a0e3e9815fa61cb0396d782e350254a46d9e337a31"
+      url "https://github.com/ConductorOne/baton-aws-account-access-manager/releases/download/v0.3.0/baton-aws-account-access-manager-v0.3.0-linux-arm64.tar.gz"
+      sha256 "804dd30c7a152edd155bac3d3a973ef1876acf180e348dcd1fc991d7c47eabea"
       def install
         bin.install "baton-aws-account-access-manager"
       end
