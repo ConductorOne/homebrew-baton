@@ -5,20 +5,20 @@
 class BatonCeligo < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.3.0/baton-celigo-v0.3.0-darwin-amd64.zip"
-      sha256 "428f0e869a2514c4eeded7bafd28efcada4a8073820c5b63b23294e547c41f04"
+      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.4.0/baton-celigo-v0.4.0-darwin-amd64.zip"
+      sha256 "1af7b275e11a420aa09063644304a6c9305c71492ca69e1a48542091c76e5d20"
 
       def install
         bin.install "baton-celigo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.3.0/baton-celigo-v0.3.0-darwin-arm64.zip"
-      sha256 "4ac0e90f67ea18f8bf36e7e35960993a402550053565b4560d98baa1f6dfcbc1"
+      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.4.0/baton-celigo-v0.4.0-darwin-arm64.zip"
+      sha256 "0b92fcfff12e19ba763fb83fec66d1ec300f2c3ceb009135752e2b67163e32c8"
 
       def install
         bin.install "baton-celigo"
@@ -28,15 +28,15 @@ class BatonCeligo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.3.0/baton-celigo-v0.3.0-linux-amd64.tar.gz"
-      sha256 "eb4bc21bcf707cab3b1d3467b87e0210256975ecfa4b3c428aaf824b69659e8f"
+      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.4.0/baton-celigo-v0.4.0-linux-amd64.tar.gz"
+      sha256 "69d0c1f090fa276b3b64b974fa8373f1bf602f8b440edcbfc8f5213242f94dd4"
       def install
         bin.install "baton-celigo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.3.0/baton-celigo-v0.3.0-linux-arm64.tar.gz"
-      sha256 "b05106e413d4dc77364d7a4efae9536133e0d7de261d309b3811694239ce6f9a"
+      url "https://github.com/ConductorOne/baton-celigo/releases/download/v0.4.0/baton-celigo-v0.4.0-linux-arm64.tar.gz"
+      sha256 "393fae63b493dc10c385050db757de3e2f7bc470d3fb509e86f023664305b82d"
       def install
         bin.install "baton-celigo"
       end
