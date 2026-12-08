@@ -5,20 +5,20 @@
 class BatonGong < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.5.0/baton-gong-v0.5.0-darwin-amd64.zip"
-      sha256 "8897ef43318db119a071e37d2bc7dae915e5f3b703d010941aabbd84d1871afd"
+      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.6.0/baton-gong-v0.6.0-darwin-amd64.zip"
+      sha256 "6dddfcdf358cb430333646f6c864a05dc7d0f4db442896ef6de537273451b83c"
 
       def install
         bin.install "baton-gong"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.5.0/baton-gong-v0.5.0-darwin-arm64.zip"
-      sha256 "61b81514475f87d8c68c860076da4a1f15b5108aff3388b0b30dc1367d2fff4a"
+      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.6.0/baton-gong-v0.6.0-darwin-arm64.zip"
+      sha256 "5e6cdf8b987f72032ae0effc394312ec55f24b0fc98df5d546eb384a06998244"
 
       def install
         bin.install "baton-gong"
@@ -28,15 +28,15 @@ class BatonGong < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.5.0/baton-gong-v0.5.0-linux-amd64.tar.gz"
-      sha256 "4dbc89f4a2d13fa1ec34fd34ae5daf419e8a849e3b80c99643500bbae82cffab"
+      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.6.0/baton-gong-v0.6.0-linux-amd64.tar.gz"
+      sha256 "bf89696702ebb23a80131d4f7b8b90a18962493c63b456922ecd9d22bf88f57f"
       def install
         bin.install "baton-gong"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.5.0/baton-gong-v0.5.0-linux-arm64.tar.gz"
-      sha256 "68d5d4aea229b705e38569c5249fe85b761e6117a2a96d9dd95a914ee77be900"
+      url "https://github.com/ConductorOne/baton-gong/releases/download/v0.6.0/baton-gong-v0.6.0-linux-arm64.tar.gz"
+      sha256 "de9874ac7f17cab9d939d7ecd1f9a62889a920edb17376cdeb6125abdc304750"
       def install
         bin.install "baton-gong"
       end
