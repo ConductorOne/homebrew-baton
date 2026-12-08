@@ -5,20 +5,20 @@
 class BatonYoutrack < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.2"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.4.2/baton-youtrack-v0.4.2-darwin-amd64.zip"
-      sha256 "e37211f82035f7fe7828d4c2013b8ec11f61300f652dcdfb05cda746e93f1dd8"
+      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.5.0/baton-youtrack-v0.5.0-darwin-amd64.zip"
+      sha256 "eb3b966cad7c442fe2d8701fe75e2c26fd77bef8037d3e73956a7d653d774082"
 
       def install
         bin.install "baton-youtrack"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.4.2/baton-youtrack-v0.4.2-darwin-arm64.zip"
-      sha256 "614bbe54f753f2be5b7ebce0b89dc899d30b538b7f9f6dd16ea139cef9815b18"
+      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.5.0/baton-youtrack-v0.5.0-darwin-arm64.zip"
+      sha256 "3680f2f760bc3ff98e47c0b1d0de306c9e5edff30816aefcc2939b6ba0aa6bf1"
 
       def install
         bin.install "baton-youtrack"
@@ -28,15 +28,15 @@ class BatonYoutrack < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.4.2/baton-youtrack-v0.4.2-linux-amd64.tar.gz"
-      sha256 "24bb9c5d30e02421d28fa518421db583de3a22663993222e1d90a5fa15252f09"
+      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.5.0/baton-youtrack-v0.5.0-linux-amd64.tar.gz"
+      sha256 "6bad3c79d94e2d5b3f91ba6d32eba8c12adc12c117a5223c62037992eb57cd2d"
       def install
         bin.install "baton-youtrack"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.4.2/baton-youtrack-v0.4.2-linux-arm64.tar.gz"
-      sha256 "d15f4d4f52be621c00d5be339d8d807e4d2b43894a399e2bad46ecd4d90d462b"
+      url "https://github.com/ConductorOne/baton-youtrack/releases/download/v0.5.0/baton-youtrack-v0.5.0-linux-arm64.tar.gz"
+      sha256 "a240834d414b57e42dc26494f05dc3422bfbca69914a5a3315ba512ece16b61b"
       def install
         bin.install "baton-youtrack"
       end
