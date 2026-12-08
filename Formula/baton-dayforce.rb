@@ -5,20 +5,20 @@
 class BatonDayforce < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.6.0/baton-dayforce-v0.6.0-darwin-amd64.zip"
-      sha256 "5c7c6e27040a51c0008d3744d89b1f017a261c10ac98843c3b1e416239d5aa16"
+      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.7.0/baton-dayforce-v0.7.0-darwin-amd64.zip"
+      sha256 "d0d4026cea8942bc635ade88f05b80db42bdc2571908ec43665aa46984cd9976"
 
       def install
         bin.install "baton-dayforce"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.6.0/baton-dayforce-v0.6.0-darwin-arm64.zip"
-      sha256 "cf3282fbd38eef81efa977d05ed9d0b4066aa47359acaa5d253313a4e8dbd5e6"
+      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.7.0/baton-dayforce-v0.7.0-darwin-arm64.zip"
+      sha256 "f8d24a83b627caa6880b8fa465ba38976982b626d075ff1db98dffabc04bb1a7"
 
       def install
         bin.install "baton-dayforce"
@@ -28,15 +28,15 @@ class BatonDayforce < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.6.0/baton-dayforce-v0.6.0-linux-amd64.tar.gz"
-      sha256 "ca2c9c11a0e618e66c5efcde4e7840622c5912ee54bcadfed8e053d56cd930cf"
+      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.7.0/baton-dayforce-v0.7.0-linux-amd64.tar.gz"
+      sha256 "6aba45d1c4891edf4415626635a24a08f8255b11f4d2d6b14c63e5a0809fe578"
       def install
         bin.install "baton-dayforce"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.6.0/baton-dayforce-v0.6.0-linux-arm64.tar.gz"
-      sha256 "4eb5b20f6f59b3f9e6b623ff8e30379c22516756da114f45161f55df628c5645"
+      url "https://github.com/ConductorOne/baton-dayforce/releases/download/v0.7.0/baton-dayforce-v0.7.0-linux-arm64.tar.gz"
+      sha256 "0aab0d78be3a3f976d6d59748049c2714cf3c18ddd691b53f4de502b73379206"
       def install
         bin.install "baton-dayforce"
       end
