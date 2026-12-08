@@ -5,20 +5,20 @@
 class BatonAriba < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.3.0/baton-ariba-v0.3.0-darwin-amd64.zip"
-      sha256 "ccf431517d3cf83624d7d7d12352113ac43681d7df1dd175e268a71520f2e9e5"
+      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.4.0/baton-ariba-v0.4.0-darwin-amd64.zip"
+      sha256 "de263473e8b163f114b31ee67cd20240f2f7de8cf5015bf20f9fe4f9a1a9bdee"
 
       def install
         bin.install "baton-ariba"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.3.0/baton-ariba-v0.3.0-darwin-arm64.zip"
-      sha256 "a327621884ed63d537510ade8f45284a85f9512c97b01979b6c9549c357a6753"
+      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.4.0/baton-ariba-v0.4.0-darwin-arm64.zip"
+      sha256 "9b78e7ec6404580012811dbbf51cf82cdd4dca39c7f070e9f9976eba90a856ae"
 
       def install
         bin.install "baton-ariba"
@@ -28,15 +28,15 @@ class BatonAriba < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.3.0/baton-ariba-v0.3.0-linux-amd64.tar.gz"
-      sha256 "eea476b41a92d3e3e02f06aa79a4ddc88c63fee1f1e8b4f9fac3aad82044cace"
+      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.4.0/baton-ariba-v0.4.0-linux-amd64.tar.gz"
+      sha256 "526536bafeb46bf79ee05976448ad8da2f130c5cf7dec4e4f705d88c4538683e"
       def install
         bin.install "baton-ariba"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.3.0/baton-ariba-v0.3.0-linux-arm64.tar.gz"
-      sha256 "1454d61532c49f79e59f030961d2002e61d52fc876282f1af4573b9e8ce87caa"
+      url "https://github.com/ConductorOne/baton-ariba/releases/download/v0.4.0/baton-ariba-v0.4.0-linux-arm64.tar.gz"
+      sha256 "f1dbcfd0a5d850b9984f9c255e7adc49e1199eafbf1520d076d8c0278e779e07"
       def install
         bin.install "baton-ariba"
       end
