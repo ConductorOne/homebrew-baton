@@ -5,20 +5,20 @@
 class BatonAdobe < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.3.1/baton-adobe-v0.3.1-darwin-amd64.zip"
-      sha256 "9b5fbc1a3d2349c3f79f95d4b893df2093372c188653221d5b561d5587637932"
+      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.4.0/baton-adobe-v0.4.0-darwin-amd64.zip"
+      sha256 "2ac8827c9d716403983beafd778e649de26f488f58f4f42c9822ba45a5829a8b"
 
       def install
         bin.install "baton-adobe"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.3.1/baton-adobe-v0.3.1-darwin-arm64.zip"
-      sha256 "2fc3755c11d6669a0cc5125be0c38225c4a2b949cfd01ea9a95e4e96cefd72b2"
+      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.4.0/baton-adobe-v0.4.0-darwin-arm64.zip"
+      sha256 "8adf05a6b459656046c4fdf1480766cff83ca416225588937a2e40a05bf4e420"
 
       def install
         bin.install "baton-adobe"
@@ -28,15 +28,15 @@ class BatonAdobe < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.3.1/baton-adobe-v0.3.1-linux-amd64.tar.gz"
-      sha256 "846589f91451fc2ec182da630d03dacec6a5c116c07569bbaf10f89bb83c6b84"
+      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.4.0/baton-adobe-v0.4.0-linux-amd64.tar.gz"
+      sha256 "5864f2ad1b38f3d9849a6e8b0ad526c08839beec1c787a1d3cd962285d2999bb"
       def install
         bin.install "baton-adobe"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.3.1/baton-adobe-v0.3.1-linux-arm64.tar.gz"
-      sha256 "6e2e907ff4fa212bb37196578588355f01c9271a15ac7dd93b100edfe6a77f37"
+      url "https://github.com/ConductorOne/baton-adobe/releases/download/v0.4.0/baton-adobe-v0.4.0-linux-arm64.tar.gz"
+      sha256 "7b7ac9b25ba6a3d532d9ab480c281a3f8d976f637c6fb3075d65cdf7ed79294c"
       def install
         bin.install "baton-adobe"
       end
