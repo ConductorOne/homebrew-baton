@@ -5,20 +5,20 @@
 class BatonGitlab < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.3.1/baton-gitlab-v0.3.1-darwin-amd64.zip"
-      sha256 "0221f0e6f66273e59d8f4889908739fb8852217b516df449d2b37adf0dabb887"
+      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.4.0/baton-gitlab-v0.4.0-darwin-amd64.zip"
+      sha256 "017eec0d761756d1604a4ec263ff4b6ff593561cd14a71bf4a081df57e931d27"
 
       def install
         bin.install "baton-gitlab"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.3.1/baton-gitlab-v0.3.1-darwin-arm64.zip"
-      sha256 "d10ba650897ed02c6668b50d1bb543d310ac3e295ff0d07e6f4b2455eecf503a"
+      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.4.0/baton-gitlab-v0.4.0-darwin-arm64.zip"
+      sha256 "9cd27fa88941bf47d30863705476d54160f2ae269c16f2bb53d1e1cc6c1f877c"
 
       def install
         bin.install "baton-gitlab"
@@ -28,15 +28,15 @@ class BatonGitlab < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.3.1/baton-gitlab-v0.3.1-linux-amd64.tar.gz"
-      sha256 "1d0534a9a8b23fa79895d190c2455eb54e82cb83b9f8b906f121450ea83e6a8a"
+      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.4.0/baton-gitlab-v0.4.0-linux-amd64.tar.gz"
+      sha256 "2836ea514310a8696f99ba440e5552d8c8d9b4f27bba9708f931fb2a442240de"
       def install
         bin.install "baton-gitlab"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.3.1/baton-gitlab-v0.3.1-linux-arm64.tar.gz"
-      sha256 "a96fa12d590ff56a6a2ef940a07a41472ea49aa60bdc02e3f6dc25295c8cc498"
+      url "https://github.com/ConductorOne/baton-gitlab/releases/download/v0.4.0/baton-gitlab-v0.4.0-linux-arm64.tar.gz"
+      sha256 "5963d1db16e7b5c6c896214b9d06c53feb138e243f7d0e265c9e587760971fc3"
       def install
         bin.install "baton-gitlab"
       end
