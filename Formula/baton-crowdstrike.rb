@@ -5,20 +5,20 @@
 class BatonCrowdstrike < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.3.0/baton-crowdstrike-v0.3.0-darwin-amd64.zip"
-      sha256 "7e60d3358f387b78408f329511bf3ad184380033caac540711173124971db90f"
+      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.4.0/baton-crowdstrike-v0.4.0-darwin-amd64.zip"
+      sha256 "59e32ff9aa778c723edfdf46257c768e7243d7816c7c7f798626dd7b7c6ac272"
 
       def install
         bin.install "baton-crowdstrike"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.3.0/baton-crowdstrike-v0.3.0-darwin-arm64.zip"
-      sha256 "a55c56b311bb7a7ea90bf1eb8a608d2fadf4f318e105ca832483fdf35ebff7ac"
+      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.4.0/baton-crowdstrike-v0.4.0-darwin-arm64.zip"
+      sha256 "de43937dd36c4349b99288f36bf96fafc9762636fe72363075fa764b06a54819"
 
       def install
         bin.install "baton-crowdstrike"
@@ -28,15 +28,15 @@ class BatonCrowdstrike < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.3.0/baton-crowdstrike-v0.3.0-linux-amd64.tar.gz"
-      sha256 "638d955d4acd021ae358a0484cf446a916ec8d1b3242141ad00a39e18350fadb"
+      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.4.0/baton-crowdstrike-v0.4.0-linux-amd64.tar.gz"
+      sha256 "58069acb125c5379a32af506b5f883e38b57d64bcb8369581e679fac9caa36d1"
       def install
         bin.install "baton-crowdstrike"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.3.0/baton-crowdstrike-v0.3.0-linux-arm64.tar.gz"
-      sha256 "9ee8ba5ba280a7f9b3d5fd21cf4e33bbabe31f21abb31ff6a7462c7707071363"
+      url "https://github.com/ConductorOne/baton-crowdstrike/releases/download/v0.4.0/baton-crowdstrike-v0.4.0-linux-arm64.tar.gz"
+      sha256 "ab8f3aa74c2724db4289f3da6718386b392bb3fa32f8dfb6712e5b19e59b4566"
       def install
         bin.install "baton-crowdstrike"
       end
