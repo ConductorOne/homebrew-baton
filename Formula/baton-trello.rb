@@ -5,20 +5,20 @@
 class BatonTrello < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.4.0/baton-trello-v0.4.0-darwin-amd64.zip"
-      sha256 "4a2d2d0d675e4fdcf374b243bc883180c3de7d8ef7c5dcd09c9dfbd49d21b942"
+      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.5.0/baton-trello-v0.5.0-darwin-amd64.zip"
+      sha256 "d11f456421f2f9883aae06cf0d9077c2eebe402b0ce23e1ed55dd5b42d61b434"
 
       def install
         bin.install "baton-trello"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.4.0/baton-trello-v0.4.0-darwin-arm64.zip"
-      sha256 "c280f0091ae67bc6269dced4c291b2f630a8e067acbde5e04a9d81ec6610751e"
+      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.5.0/baton-trello-v0.5.0-darwin-arm64.zip"
+      sha256 "81e5d743f889d116e8c118f59c23cf5b6c39f1a06ad2e082a3f1efbd15bbde98"
 
       def install
         bin.install "baton-trello"
@@ -28,15 +28,15 @@ class BatonTrello < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.4.0/baton-trello-v0.4.0-linux-amd64.tar.gz"
-      sha256 "856c34edf1ce2eba88aa7f2d4fa1ba7d58be84202b40cd337451fd067598afec"
+      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.5.0/baton-trello-v0.5.0-linux-amd64.tar.gz"
+      sha256 "7f710452fcfc980e73f52993cfa39b20ec8d3860dc4844c723d6ae0d9bdb00f0"
       def install
         bin.install "baton-trello"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.4.0/baton-trello-v0.4.0-linux-arm64.tar.gz"
-      sha256 "8aa18541bc3ac330190a1600a18c516b5477798072e2677baff112867952aef8"
+      url "https://github.com/ConductorOne/baton-trello/releases/download/v0.5.0/baton-trello-v0.5.0-linux-arm64.tar.gz"
+      sha256 "8e7235beb0e9dd64259a48bb610cbd8722b722aa17ad3e26e0980163348c4fb5"
       def install
         bin.install "baton-trello"
       end
