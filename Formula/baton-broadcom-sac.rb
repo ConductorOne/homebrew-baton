@@ -5,20 +5,20 @@
 class BatonBroadcomSac < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.3.0/baton-broadcom-sac-v0.3.0-darwin-amd64.zip"
-      sha256 "4c3652f922163363bf1bbccbc41cf535abbf4c99b929f0b235448860ec4e7187"
+      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.4.0/baton-broadcom-sac-v0.4.0-darwin-amd64.zip"
+      sha256 "b100a2aca470644937078c8fd362a19b34baba2ffcbe06a80353e8fc8d12fa54"
 
       def install
         bin.install "baton-broadcom-sac"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.3.0/baton-broadcom-sac-v0.3.0-darwin-arm64.zip"
-      sha256 "1ae2d18a21c30416d1f371d2919977bd17ff60d11b573122259c473925f5a4dd"
+      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.4.0/baton-broadcom-sac-v0.4.0-darwin-arm64.zip"
+      sha256 "fe99b761f58ff75698aafab7372c3bcbd50bb17cf3ccbe5fc5df7fb2ce4d08bb"
 
       def install
         bin.install "baton-broadcom-sac"
@@ -28,15 +28,15 @@ class BatonBroadcomSac < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.3.0/baton-broadcom-sac-v0.3.0-linux-amd64.tar.gz"
-      sha256 "4e6b2ed37cf19fdd4b7ce8670bbf697e5d2d8e4b3d3278331f5e0cfc3fea3eb2"
+      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.4.0/baton-broadcom-sac-v0.4.0-linux-amd64.tar.gz"
+      sha256 "8058a624b6b2fd8800701c8f17a3ecd468cfbe25b92e4984dc54c820617df694"
       def install
         bin.install "baton-broadcom-sac"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.3.0/baton-broadcom-sac-v0.3.0-linux-arm64.tar.gz"
-      sha256 "9c8da51f20df20c33803124bb504bc4bb9e682b026efd7f885093887d702d9a8"
+      url "https://github.com/ConductorOne/baton-broadcom-sac/releases/download/v0.4.0/baton-broadcom-sac-v0.4.0-linux-arm64.tar.gz"
+      sha256 "5a613264080e035e79050522a0be8d1c3d169a3827398087a11db661cc453e78"
       def install
         bin.install "baton-broadcom-sac"
       end
