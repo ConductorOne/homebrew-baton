@@ -5,20 +5,20 @@
 class BatonAdpWorkforceNow < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.3.0/baton-adp-workforce-now-v0.3.0-darwin-amd64.zip"
-      sha256 "9e976a232d030c59e412dbc06e951de674ea6f66d5eaadf630d7ee43ef7deb68"
+      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.4.0/baton-adp-workforce-now-v0.4.0-darwin-amd64.zip"
+      sha256 "0b3b56aed2f45e337801a7b53296ec4766a5c1d0d4bfb354b5c1f3bf8343c18b"
 
       def install
         bin.install "baton-adp-workforce-now"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.3.0/baton-adp-workforce-now-v0.3.0-darwin-arm64.zip"
-      sha256 "f0f6514d2f6372c90f5d15d58fa7e0c00e5762ce43ba1771560ecc4fa4c63fb4"
+      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.4.0/baton-adp-workforce-now-v0.4.0-darwin-arm64.zip"
+      sha256 "6196c69ed53a64933eae0afd61a946cd0cd2fd4effc67ad9f922b9136360e86c"
 
       def install
         bin.install "baton-adp-workforce-now"
@@ -28,15 +28,15 @@ class BatonAdpWorkforceNow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.3.0/baton-adp-workforce-now-v0.3.0-linux-amd64.tar.gz"
-      sha256 "b182e40ed75fcdc2fd9dc1724930473e6d95a6046f3458ea3d939138f8f27d6c"
+      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.4.0/baton-adp-workforce-now-v0.4.0-linux-amd64.tar.gz"
+      sha256 "644985aef6030bcbbea0b92a109e3db64888a09fc95bcb348468d721bec4310f"
       def install
         bin.install "baton-adp-workforce-now"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.3.0/baton-adp-workforce-now-v0.3.0-linux-arm64.tar.gz"
-      sha256 "a776bdc42a8e83b1cd21f7a6781d851e5c612fbcc04f461af137e3aec8e98ee2"
+      url "https://github.com/ConductorOne/baton-adp-workforce-now/releases/download/v0.4.0/baton-adp-workforce-now-v0.4.0-linux-arm64.tar.gz"
+      sha256 "384cae57fae3667568d16c0c82dec562b87300ae8fdb2da6fa6e3f895645c5ab"
       def install
         bin.install "baton-adp-workforce-now"
       end
