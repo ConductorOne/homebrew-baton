@@ -5,20 +5,20 @@
 class BatonZuper < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.3.0/baton-zuper-v0.3.0-darwin-amd64.zip"
-      sha256 "a70becb35e459f51a06534f9a1dc31f3ed43e0af153860936e566c506b4c1940"
+      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.4.0/baton-zuper-v0.4.0-darwin-amd64.zip"
+      sha256 "d1784a381aaf068378e2b105521f66e4661008435666c6264424aca84d3fb702"
 
       def install
         bin.install "baton-zuper"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.3.0/baton-zuper-v0.3.0-darwin-arm64.zip"
-      sha256 "94cf570288b4b7d9978bd3ad40f0c74c58a576d538056b0070f0c8d786b884b0"
+      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.4.0/baton-zuper-v0.4.0-darwin-arm64.zip"
+      sha256 "7f857b6298614a6719c4b97bdd37e4942ab7e50d9cb93610d7c662f7de8f560d"
 
       def install
         bin.install "baton-zuper"
@@ -28,15 +28,15 @@ class BatonZuper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.3.0/baton-zuper-v0.3.0-linux-amd64.tar.gz"
-      sha256 "a24563047561dbd889306c0dda2be67a51ae61dc2708dec4aa4c635fea4e7d15"
+      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.4.0/baton-zuper-v0.4.0-linux-amd64.tar.gz"
+      sha256 "7b5a74e68057c9c6f67f58a8aba2dc59cda3f4eea67a790cb4797747c65bce12"
       def install
         bin.install "baton-zuper"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.3.0/baton-zuper-v0.3.0-linux-arm64.tar.gz"
-      sha256 "abdcc73783216ceca05cb1152f872fb31dc1b7a6acd936aec659f757575cb807"
+      url "https://github.com/ConductorOne/baton-zuper/releases/download/v0.4.0/baton-zuper-v0.4.0-linux-arm64.tar.gz"
+      sha256 "4da5fd7f36cdc88f9c760dfddc7a819043d119ac17857578e281ff541ae51b2c"
       def install
         bin.install "baton-zuper"
       end
