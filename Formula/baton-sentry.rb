@@ -5,20 +5,20 @@
 class BatonSentry < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.4.0/baton-sentry-v0.4.0-darwin-amd64.zip"
-      sha256 "8f30e423a1e7cbcae8d4dbe9331a7f27d4539ec6cd80583d0e1965479397d826"
+      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.5.0/baton-sentry-v0.5.0-darwin-amd64.zip"
+      sha256 "1c0f8373999433cd33827edda95414255529114536dca7e749463b3ddb9f724b"
 
       def install
         bin.install "baton-sentry"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.4.0/baton-sentry-v0.4.0-darwin-arm64.zip"
-      sha256 "3ff06474ee51f3061453935b0a5f635013a04877903d9480c648743458857a32"
+      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.5.0/baton-sentry-v0.5.0-darwin-arm64.zip"
+      sha256 "822d552d3527225036ed736493e7f13ab97d4bf1b35544cd2ec1ab46152de722"
 
       def install
         bin.install "baton-sentry"
@@ -28,15 +28,15 @@ class BatonSentry < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.4.0/baton-sentry-v0.4.0-linux-amd64.tar.gz"
-      sha256 "5c7e991336cedd43ee4f1af2df78f3163d907ef0ced8e5e97b409be9a4d4f112"
+      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.5.0/baton-sentry-v0.5.0-linux-amd64.tar.gz"
+      sha256 "c0ea06ca4a310939cd943c4324e6da8d003fd05b5f5245ab297c7399040adaee"
       def install
         bin.install "baton-sentry"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.4.0/baton-sentry-v0.4.0-linux-arm64.tar.gz"
-      sha256 "2fc1f09837f9506f1bccc825662ef7b22fd9fe6732686d40595b83a06385a2a5"
+      url "https://github.com/ConductorOne/baton-sentry/releases/download/v0.5.0/baton-sentry-v0.5.0-linux-arm64.tar.gz"
+      sha256 "c7faefeea4de4dafdd7bb09a38c5a0c6f2bd0a086e2744d7f15dc39a295a61f7"
       def install
         bin.install "baton-sentry"
       end
