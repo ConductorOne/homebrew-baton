@@ -5,20 +5,20 @@
 class BatonMicrosoftDynamicsFo < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.3.0/baton-microsoft-dynamics-fo-v0.3.0-darwin-amd64.zip"
-      sha256 "eb38c3a7dbcc7af96d964916012e35abc12126b4447717897f39e90fba7dbae7"
+      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.4.0/baton-microsoft-dynamics-fo-v0.4.0-darwin-amd64.zip"
+      sha256 "6a3d1bde943db1e78139c81b978ed24a91237bead2a20520afc01671121d1b6f"
 
       def install
         bin.install "baton-microsoft-dynamics-fo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.3.0/baton-microsoft-dynamics-fo-v0.3.0-darwin-arm64.zip"
-      sha256 "4a7e5de98683a1dffd684e4c42ef24ee616b921419329ef1002db928260667db"
+      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.4.0/baton-microsoft-dynamics-fo-v0.4.0-darwin-arm64.zip"
+      sha256 "762033a0dfe843267e186b7b423510cc149b99ea2cdfc48758ecfd21df7a664e"
 
       def install
         bin.install "baton-microsoft-dynamics-fo"
@@ -28,15 +28,15 @@ class BatonMicrosoftDynamicsFo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.3.0/baton-microsoft-dynamics-fo-v0.3.0-linux-amd64.tar.gz"
-      sha256 "9c8e654326ba0075a4659fd4efad0cd91a6a5226f2c5e0a8c505d12455547b90"
+      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.4.0/baton-microsoft-dynamics-fo-v0.4.0-linux-amd64.tar.gz"
+      sha256 "042e1ba3825b7df05bc12e2f1561107eb75a6de6e929e1b9d23249e6641c1295"
       def install
         bin.install "baton-microsoft-dynamics-fo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.3.0/baton-microsoft-dynamics-fo-v0.3.0-linux-arm64.tar.gz"
-      sha256 "831c6a22a96e201a7ee0e1ddea8e30d4169ac3126efe84d5affb8a5eb87f69f6"
+      url "https://github.com/ConductorOne/baton-microsoft-dynamics-fo/releases/download/v0.4.0/baton-microsoft-dynamics-fo-v0.4.0-linux-arm64.tar.gz"
+      sha256 "408cde355d3181e8975f7b539f46e6f51514bc23e6c23b4342e54037688c14ec"
       def install
         bin.install "baton-microsoft-dynamics-fo"
       end
