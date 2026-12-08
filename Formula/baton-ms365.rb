@@ -5,20 +5,20 @@
 class BatonMs365 < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.3.0/baton-ms365-v0.3.0-darwin-amd64.zip"
-      sha256 "f0021b435853373746699fb64a5f6eac447f7f78235bd337925ead0b71ca4786"
+      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.4.0/baton-ms365-v0.4.0-darwin-amd64.zip"
+      sha256 "16d8bfa84a0bbadf89e9f1edde62ac987107d696c2743b9fafe0282c5190cbe6"
 
       def install
         bin.install "baton-ms365"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.3.0/baton-ms365-v0.3.0-darwin-arm64.zip"
-      sha256 "d7a905dbddf6c2d60cb0b22ac864e8fb22d31a819bb5812430a179edf5f61eb1"
+      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.4.0/baton-ms365-v0.4.0-darwin-arm64.zip"
+      sha256 "3fb35bc68d79877b0112dcaab4ddbc583206fd9fbaf7ecace5f04028268ba7d1"
 
       def install
         bin.install "baton-ms365"
@@ -28,15 +28,15 @@ class BatonMs365 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.3.0/baton-ms365-v0.3.0-linux-amd64.tar.gz"
-      sha256 "07fcec913810ff9e0b5cdf727eb268d25633ece29afeeced280c794f0a9589d8"
+      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.4.0/baton-ms365-v0.4.0-linux-amd64.tar.gz"
+      sha256 "9c3f743eb5a62966a93cfcfd3f7940e53d46c2ffaff255803ef182b54bac8137"
       def install
         bin.install "baton-ms365"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.3.0/baton-ms365-v0.3.0-linux-arm64.tar.gz"
-      sha256 "713132ba142ba7913db2bb8e0bf0487bf571de6f21960a60a087965fad1c083f"
+      url "https://github.com/ConductorOne/baton-ms365/releases/download/v0.4.0/baton-ms365-v0.4.0-linux-arm64.tar.gz"
+      sha256 "b88ca8e1856063bfa87c20f9d1440464a7e2194b7600f873bbd5c7a6a579d58a"
       def install
         bin.install "baton-ms365"
       end
