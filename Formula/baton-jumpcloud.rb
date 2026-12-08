@@ -5,20 +5,20 @@
 class BatonJumpcloud < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.0/baton-jumpcloud-v0.2.0-darwin-amd64.zip"
-      sha256 "1d2343e4a9c627fc5e7d4793fb697a621543c48ffe0e659512cbf3f5112e4c77"
+      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.1/baton-jumpcloud-v0.2.1-darwin-amd64.zip"
+      sha256 "110bcf0edfce47f9cae771393372f5938efdfcde5d03473c6ca29ee99756f922"
 
       def install
         bin.install "baton-jumpcloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.0/baton-jumpcloud-v0.2.0-darwin-arm64.zip"
-      sha256 "23514091fa05582db203a26ceded124bb90439e705e054d1fe1d6c519f0171a9"
+      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.1/baton-jumpcloud-v0.2.1-darwin-arm64.zip"
+      sha256 "0ac28f8372aeb5c074b52f98397f9022642e0be3948966ade26fee39db2e4f39"
 
       def install
         bin.install "baton-jumpcloud"
@@ -28,15 +28,15 @@ class BatonJumpcloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.0/baton-jumpcloud-v0.2.0-linux-amd64.tar.gz"
-      sha256 "c3533b445954df3a76e89fc01727375b36c5249bdbc614a7ddfbdd57151c4940"
+      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.1/baton-jumpcloud-v0.2.1-linux-amd64.tar.gz"
+      sha256 "a1ffca8d22e22442c61540330abee6e36f4369fe2b3dc81eccd5969e554788b8"
       def install
         bin.install "baton-jumpcloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.0/baton-jumpcloud-v0.2.0-linux-arm64.tar.gz"
-      sha256 "f57193c7a2bdc49be0d1f600f2d823b1ee2e72bb7e6edfc3a070eebe489ad0f3"
+      url "https://github.com/ConductorOne/baton-jumpcloud/releases/download/v0.2.1/baton-jumpcloud-v0.2.1-linux-arm64.tar.gz"
+      sha256 "07ee0e155ee795d6fd8f5c04cc4e685dac1dcca1c5617f2ed0edb067d802be37"
       def install
         bin.install "baton-jumpcloud"
       end
