@@ -5,20 +5,20 @@
 class BatonSnyk < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.5.0/baton-snyk-v0.5.0-darwin-amd64.zip"
-      sha256 "ed3031c067f9e991d598aa8b69db2a3d1d7b281f332368aae8efbc6791110ccd"
+      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.6.0/baton-snyk-v0.6.0-darwin-amd64.zip"
+      sha256 "e1c8154594981bebeea295214da14c699f9553bfcd86e2f49617d2bb60bcce6d"
 
       def install
         bin.install "baton-snyk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.5.0/baton-snyk-v0.5.0-darwin-arm64.zip"
-      sha256 "ce5baf1504b7a11792e0d643d94e154b522a9c90bf93ebf04361ed80d360ef77"
+      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.6.0/baton-snyk-v0.6.0-darwin-arm64.zip"
+      sha256 "78b1a69bc67d9dce8dc28a7372468f26bbe11bad11e0c81d67ae1e1dfacfcfd9"
 
       def install
         bin.install "baton-snyk"
@@ -28,15 +28,15 @@ class BatonSnyk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.5.0/baton-snyk-v0.5.0-linux-amd64.tar.gz"
-      sha256 "7b30cbd649a0baf6caf544e64568ecb8aeabaf0dd58e1cfd68f43fa5fd067fc8"
+      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.6.0/baton-snyk-v0.6.0-linux-amd64.tar.gz"
+      sha256 "88fa1c5157228609d0aec33348c6ecf751adcd09543e53fb34b0c8cfe0d6e07b"
       def install
         bin.install "baton-snyk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.5.0/baton-snyk-v0.5.0-linux-arm64.tar.gz"
-      sha256 "7f25a3a5187b26265f0736f89461b9474492e6f3b915d44c2ddc3db5a84663b0"
+      url "https://github.com/ConductorOne/baton-snyk/releases/download/v0.6.0/baton-snyk-v0.6.0-linux-arm64.tar.gz"
+      sha256 "fe1b968b59b341a8088071912353a36e5e92227b96db1241aa46e814175f23a2"
       def install
         bin.install "baton-snyk"
       end
