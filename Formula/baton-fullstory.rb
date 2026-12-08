@@ -5,20 +5,20 @@
 class BatonFullstory < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.4.0/baton-fullstory-v0.4.0-darwin-amd64.zip"
-      sha256 "6b639aca86fbe06c5dab3e9f1cf5768d9d7ea0cb8265ffe2cfe64aa307bbe026"
+      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.5.0/baton-fullstory-v0.5.0-darwin-amd64.zip"
+      sha256 "de05008bfb8917f4fd680190327aa8a995f6e6a8e352139c2aa57cefd0ba9185"
 
       def install
         bin.install "baton-fullstory"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.4.0/baton-fullstory-v0.4.0-darwin-arm64.zip"
-      sha256 "6325e7fcad6f005e0b3d0d6ced8df883c070cf465062a2b96f2fd229944e3394"
+      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.5.0/baton-fullstory-v0.5.0-darwin-arm64.zip"
+      sha256 "f565d3e4b472318e0152215e79bb266967ed0977147779d14ee1fc33b5ce5338"
 
       def install
         bin.install "baton-fullstory"
@@ -28,15 +28,15 @@ class BatonFullstory < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.4.0/baton-fullstory-v0.4.0-linux-amd64.tar.gz"
-      sha256 "0f1d996dfd3d46ed080c57d392d91f73a800ef8186c0ab35431077f25b3a0ad9"
+      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.5.0/baton-fullstory-v0.5.0-linux-amd64.tar.gz"
+      sha256 "ea7a4dcf73dea521585abb1fca3285706bacc353c447c43f1424bcca5b8839b9"
       def install
         bin.install "baton-fullstory"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.4.0/baton-fullstory-v0.4.0-linux-arm64.tar.gz"
-      sha256 "6d776a0168d51ef1dc791bf58c6b163780ab70e7eda7304aa98d2701f4badcfe"
+      url "https://github.com/ConductorOne/baton-fullstory/releases/download/v0.5.0/baton-fullstory-v0.5.0-linux-arm64.tar.gz"
+      sha256 "5d81f1164156b72cdd50de7241368d44d1d60193faca830cb604e9d6f26b0927"
       def install
         bin.install "baton-fullstory"
       end
