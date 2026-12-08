@@ -5,20 +5,20 @@
 class BatonPandaDoc < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.4.0/baton-panda-doc-v0.4.0-darwin-amd64.zip"
-      sha256 "61e7e8557243c1a03e3a58317fd32acdd95b58f545f17ed19f85a7ac5354f30e"
+      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.5.0/baton-panda-doc-v0.5.0-darwin-amd64.zip"
+      sha256 "f4f30661ab352eb945ce28a0c155c2137eb22e2dc5286ea0e65d9a37bbbf8db4"
 
       def install
         bin.install "baton-panda-doc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.4.0/baton-panda-doc-v0.4.0-darwin-arm64.zip"
-      sha256 "bb2d1827215f8413b9f89e11bccb1f624c503eca025c50f6f1de479db4ab9a95"
+      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.5.0/baton-panda-doc-v0.5.0-darwin-arm64.zip"
+      sha256 "395d2741859a6a5b864a04861ea8369223e49f9cb1a5b4b1e595479bd1339b17"
 
       def install
         bin.install "baton-panda-doc"
@@ -28,15 +28,15 @@ class BatonPandaDoc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.4.0/baton-panda-doc-v0.4.0-linux-amd64.tar.gz"
-      sha256 "79035b1dcdaed4edcc20592810caabb310851de76538d14557afb87ec942a4d6"
+      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.5.0/baton-panda-doc-v0.5.0-linux-amd64.tar.gz"
+      sha256 "b71b26533a07c9d44e2ae41291f5c21609099323768d48cee739bdebb55cd445"
       def install
         bin.install "baton-panda-doc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.4.0/baton-panda-doc-v0.4.0-linux-arm64.tar.gz"
-      sha256 "d527f29e07026a50ff8de0d14290e9269dca149c788fd402b74463834e185168"
+      url "https://github.com/ConductorOne/baton-panda-doc/releases/download/v0.5.0/baton-panda-doc-v0.5.0-linux-arm64.tar.gz"
+      sha256 "f81e1eb75d202ee27702353e4eabff8578b949e695346fc91d3d57843bec6598"
       def install
         bin.install "baton-panda-doc"
       end
