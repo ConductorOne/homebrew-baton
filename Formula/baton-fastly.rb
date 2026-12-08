@@ -5,20 +5,20 @@
 class BatonFastly < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.3.0/baton-fastly-v0.3.0-darwin-amd64.zip"
-      sha256 "bcd822f189b933d04f1b454bad989558015401fbfc0aee1dfc49c3212f3e3e34"
+      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.4.0/baton-fastly-v0.4.0-darwin-amd64.zip"
+      sha256 "fb9c920eadcab245f87dfca895e1f89b86cebc63f93655180a429ecde0f411c5"
 
       def install
         bin.install "baton-fastly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.3.0/baton-fastly-v0.3.0-darwin-arm64.zip"
-      sha256 "9326e144809c0ac6e9ea36dbf1f9cd1a9cf5b8ca75eda32ddadf57668fafe76d"
+      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.4.0/baton-fastly-v0.4.0-darwin-arm64.zip"
+      sha256 "bb53792e0fde4199a7db08306c72939ac48a17e68baf8efa8e9328a4b6d006a3"
 
       def install
         bin.install "baton-fastly"
@@ -28,15 +28,15 @@ class BatonFastly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.3.0/baton-fastly-v0.3.0-linux-amd64.tar.gz"
-      sha256 "6f6061795a2a3bc52739af0b0eabaac9bc30096ec246222ac98823dbebd23673"
+      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.4.0/baton-fastly-v0.4.0-linux-amd64.tar.gz"
+      sha256 "291d449d4d62f1b06d5050f8307b89db3faa8c3519e754460d151c0b81bf4967"
       def install
         bin.install "baton-fastly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.3.0/baton-fastly-v0.3.0-linux-arm64.tar.gz"
-      sha256 "30f022e9af8e03c0bcd77e59cef6db41c2ba82a684e0245e52ddbf515a9b59cd"
+      url "https://github.com/ConductorOne/baton-fastly/releases/download/v0.4.0/baton-fastly-v0.4.0-linux-arm64.tar.gz"
+      sha256 "6a2e1e7972d601ed28dc296a7b589a39af2a30d8aafa1434a2263424f3cce505"
       def install
         bin.install "baton-fastly"
       end
