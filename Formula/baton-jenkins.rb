@@ -5,20 +5,20 @@
 class BatonJenkins < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.3.0/baton-jenkins-v0.3.0-darwin-amd64.zip"
-      sha256 "c3c447e64fca5df5f73c411c3bc06818fa202166976c6370b45ee6dd9f2022ac"
+      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.4.0/baton-jenkins-v0.4.0-darwin-amd64.zip"
+      sha256 "bb6290148cefb685a5dbbec90470e4f072e9fa5b3bbaf84784cc7793e6b9ac0e"
 
       def install
         bin.install "baton-jenkins"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.3.0/baton-jenkins-v0.3.0-darwin-arm64.zip"
-      sha256 "2e6a147f1f51371bf31eebb8df5b6740cbebfe3034c791413bb0f9f68ec9e0e3"
+      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.4.0/baton-jenkins-v0.4.0-darwin-arm64.zip"
+      sha256 "e4dbd54879a34029b276a992ceadf99b6106832a9ae1c5ef9591cb2669f40e25"
 
       def install
         bin.install "baton-jenkins"
@@ -28,15 +28,15 @@ class BatonJenkins < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.3.0/baton-jenkins-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f801fef504037e0e310f6900d9fb7bf62222c21a66b3cd16461300b002388fa1"
+      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.4.0/baton-jenkins-v0.4.0-linux-amd64.tar.gz"
+      sha256 "1a6f4f33f07aacfd0e21eafa5a47fd6f3f6bf3d11ac1eb821d8ed4d9e00313b9"
       def install
         bin.install "baton-jenkins"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.3.0/baton-jenkins-v0.3.0-linux-arm64.tar.gz"
-      sha256 "e8ebbf59a3c28be0c69766d7d6c94c4445e3a51ef6f963a523253d7a83a0805a"
+      url "https://github.com/ConductorOne/baton-jenkins/releases/download/v0.4.0/baton-jenkins-v0.4.0-linux-arm64.tar.gz"
+      sha256 "d0c39ccc291803883e7aad651c3f4d716a74660f80efbba72444685161e62080"
       def install
         bin.install "baton-jenkins"
       end
