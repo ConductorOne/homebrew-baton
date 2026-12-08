@@ -5,20 +5,20 @@
 class BatonCiscoMeraki < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.3.1/baton-cisco-meraki-v0.3.1-darwin-amd64.zip"
-      sha256 "bbbe67550683e3dbd46894dec2f88aa4f8dfcb6c75cd48715588cc8ddeda087c"
+      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.4.0/baton-cisco-meraki-v0.4.0-darwin-amd64.zip"
+      sha256 "b6cb143c72b5f2bb4189d3efcd21b63add42fe527802bd29c86e004935f73844"
 
       def install
         bin.install "baton-cisco-meraki"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.3.1/baton-cisco-meraki-v0.3.1-darwin-arm64.zip"
-      sha256 "98f84b4219bd6c206605ed52cd88eb90c7cb25a37685d57565cfc2cc9f127d6d"
+      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.4.0/baton-cisco-meraki-v0.4.0-darwin-arm64.zip"
+      sha256 "502416301d2e9e6ad84496089bb6a3c3cb366ea7ad82bd5c06ff5b4935ff7241"
 
       def install
         bin.install "baton-cisco-meraki"
@@ -28,15 +28,15 @@ class BatonCiscoMeraki < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.3.1/baton-cisco-meraki-v0.3.1-linux-amd64.tar.gz"
-      sha256 "41e77a1d43835bcf8dca642b20e06bd9d6576a960e7966911120e7dd265f409c"
+      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.4.0/baton-cisco-meraki-v0.4.0-linux-amd64.tar.gz"
+      sha256 "5fe0c57465c1bd7b5ce860a4ff1586e4cdd8a71efbb91d8d47af77bdd921a515"
       def install
         bin.install "baton-cisco-meraki"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.3.1/baton-cisco-meraki-v0.3.1-linux-arm64.tar.gz"
-      sha256 "ca824e366955d74cf62a46785dc8e0873247f7400652fb77cb8abc6978f90ebe"
+      url "https://github.com/ConductorOne/baton-cisco-meraki/releases/download/v0.4.0/baton-cisco-meraki-v0.4.0-linux-arm64.tar.gz"
+      sha256 "d76756f6cd79cd09a11fcf072eb4fadc0b2152a969304fed2d6f1133a8fd03e8"
       def install
         bin.install "baton-cisco-meraki"
       end
