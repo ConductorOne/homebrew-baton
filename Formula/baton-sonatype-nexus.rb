@@ -5,20 +5,20 @@
 class BatonSonatypeNexus < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.1.0/baton-sonatype-nexus-v0.1.0-darwin-amd64.zip"
-      sha256 "a53e8b39493a30d2bc91ffe3a220ced297dba23acfad0b94d9b076c286dee34c"
+      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.2.0/baton-sonatype-nexus-v0.2.0-darwin-amd64.zip"
+      sha256 "2f931fabd62e353b7ec1fcc219b11c040a1e397e2bbf85e673e49f44f7969941"
 
       def install
         bin.install "baton-sonatype-nexus"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.1.0/baton-sonatype-nexus-v0.1.0-darwin-arm64.zip"
-      sha256 "c7463bfe558fa45dac3c7a7135da542fec57edcbff200229a6386e95783e082c"
+      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.2.0/baton-sonatype-nexus-v0.2.0-darwin-arm64.zip"
+      sha256 "4ae4b4672b6fe3f8b85f3eac8f64e6a34769d68f675626eac4a6197e6490ba56"
 
       def install
         bin.install "baton-sonatype-nexus"
@@ -28,15 +28,15 @@ class BatonSonatypeNexus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.1.0/baton-sonatype-nexus-v0.1.0-linux-amd64.tar.gz"
-      sha256 "35711d57f34bc5a1f1b1b9d7e17ab085552f25284696f4407e6886751f143cdf"
+      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.2.0/baton-sonatype-nexus-v0.2.0-linux-amd64.tar.gz"
+      sha256 "ff3e78318e5ce193ade1b17e0a4e28d8b8a5f7952ed11860ab5921550549daae"
       def install
         bin.install "baton-sonatype-nexus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.1.0/baton-sonatype-nexus-v0.1.0-linux-arm64.tar.gz"
-      sha256 "4e27e1bf5c41c652c3199bc3f20dd27c03354bdf38a73361a06c16e2083724a8"
+      url "https://github.com/ConductorOne/baton-sonatype-nexus/releases/download/v0.2.0/baton-sonatype-nexus-v0.2.0-linux-arm64.tar.gz"
+      sha256 "c290daf33969cbf3b92149590fe307e90601ac9a8bac63fcda7a0c6ab52ff512"
       def install
         bin.install "baton-sonatype-nexus"
       end
