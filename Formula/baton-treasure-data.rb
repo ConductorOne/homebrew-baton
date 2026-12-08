@@ -5,20 +5,20 @@
 class BatonTreasureData < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.3.0/baton-treasure-data-v0.3.0-darwin-amd64.zip"
-      sha256 "aacd12ecedc4d45ec988f7723a6ad4ee47733288646a4fe7ca9ddb99c8247c42"
+      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.4.0/baton-treasure-data-v0.4.0-darwin-amd64.zip"
+      sha256 "c80588d93663334709c17512427bacce3b29cfe0513b38db43280d3a6c2cc1f0"
 
       def install
         bin.install "baton-treasure-data"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.3.0/baton-treasure-data-v0.3.0-darwin-arm64.zip"
-      sha256 "3b7aa1d999d68c8bd6714dd1d1252895a297e294034ddf403f5e14bbd01e04be"
+      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.4.0/baton-treasure-data-v0.4.0-darwin-arm64.zip"
+      sha256 "cadb1e3b0be00b792b994e907f805f4af8995008f3f2bc905cc5bb0bf45dcb05"
 
       def install
         bin.install "baton-treasure-data"
@@ -28,15 +28,15 @@ class BatonTreasureData < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.3.0/baton-treasure-data-v0.3.0-linux-amd64.tar.gz"
-      sha256 "68ec7d3fada7d1c570c010aab79d99c75c5f5eec481c98799b1be0d5d3c16d20"
+      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.4.0/baton-treasure-data-v0.4.0-linux-amd64.tar.gz"
+      sha256 "b9f64109d01b749758e1cf67046c2308e40c1f6b70de9a3711b2608e9812054c"
       def install
         bin.install "baton-treasure-data"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.3.0/baton-treasure-data-v0.3.0-linux-arm64.tar.gz"
-      sha256 "306e910528ec41932e060737c65bdfaef39916798d8d1ef3c55733e38966081e"
+      url "https://github.com/ConductorOne/baton-treasure-data/releases/download/v0.4.0/baton-treasure-data-v0.4.0-linux-arm64.tar.gz"
+      sha256 "c8cfc12555d1135a4ae663b242da9b98c02871abf8631ff4490f451f457f0028"
       def install
         bin.install "baton-treasure-data"
       end
