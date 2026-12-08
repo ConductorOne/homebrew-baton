@@ -5,20 +5,20 @@
 class BatonArgoCd < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.3.0/baton-argo-cd-v0.3.0-darwin-amd64.zip"
-      sha256 "7fb4c37e8c25036d3caee30553569aae23a8a77f9459e52c1a7cdf3d63403b81"
+      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.4.0/baton-argo-cd-v0.4.0-darwin-amd64.zip"
+      sha256 "a95f0788d2cf14e4392ca9f7993f29e46d84e5238de627570ae3d1c2b7a0f08a"
 
       def install
         bin.install "baton-argo-cd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.3.0/baton-argo-cd-v0.3.0-darwin-arm64.zip"
-      sha256 "8ba8e369ec08106d5ef4648368b3c29e0e75c52d21fc1d545c4e6cd7c5752c7b"
+      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.4.0/baton-argo-cd-v0.4.0-darwin-arm64.zip"
+      sha256 "f4ffad3b30fe9ff72295821454875279252d17b63ec40f52ea1abcc1a1793641"
 
       def install
         bin.install "baton-argo-cd"
@@ -28,15 +28,15 @@ class BatonArgoCd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.3.0/baton-argo-cd-v0.3.0-linux-amd64.tar.gz"
-      sha256 "b1848bc587b89fc4ae1880fbe8caebd48e12d34db5ab85e2c54668352b3286b0"
+      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.4.0/baton-argo-cd-v0.4.0-linux-amd64.tar.gz"
+      sha256 "7517e3c8164efc049bb3a05c07aa096189a2b08bf64111e6577915287618d4e4"
       def install
         bin.install "baton-argo-cd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.3.0/baton-argo-cd-v0.3.0-linux-arm64.tar.gz"
-      sha256 "f636a1c034ecc6d3aa527563d1491b12f01e1fb62a623723c1d3de6a1fe1969d"
+      url "https://github.com/ConductorOne/baton-argo-cd/releases/download/v0.4.0/baton-argo-cd-v0.4.0-linux-arm64.tar.gz"
+      sha256 "7f89f52119152b92457a621a063f47406f64c8c45bc432a169dbd3977828fbcb"
       def install
         bin.install "baton-argo-cd"
       end
