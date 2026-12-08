@@ -5,20 +5,20 @@
 class BatonDemo < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.12.0/baton-demo-v0.12.0-darwin-amd64.zip"
-      sha256 "22a1ad4f04100802d8aa1b50b27805b0e8d03091b84b401557f977e123f0b206"
+      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.13.0/baton-demo-v0.13.0-darwin-amd64.zip"
+      sha256 "c62a83ca3138cd4a58f6361576ade74775fee01bf563585fa2086c0506933a96"
 
       def install
         bin.install "baton-demo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.12.0/baton-demo-v0.12.0-darwin-arm64.zip"
-      sha256 "158be9752bb9f5eb5a6db6592494a924d05b25d8d4fc3484533ec33c23dbc49a"
+      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.13.0/baton-demo-v0.13.0-darwin-arm64.zip"
+      sha256 "2607c169636bd5fbcc73eba5b274bb4aff67c14578443e12486b0149cecf4080"
 
       def install
         bin.install "baton-demo"
@@ -28,15 +28,15 @@ class BatonDemo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.12.0/baton-demo-v0.12.0-linux-amd64.tar.gz"
-      sha256 "65b54f5cd61fc078145d1b90813f5454614662cfbf845acfadd8ac4b61acccce"
+      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.13.0/baton-demo-v0.13.0-linux-amd64.tar.gz"
+      sha256 "c245087259bc43790062e9dcfb36cc440f71bae4d951b177ceda9fad9d2e0d76"
       def install
         bin.install "baton-demo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.12.0/baton-demo-v0.12.0-linux-arm64.tar.gz"
-      sha256 "7eca00b49541061f56cc0c7ee2b8de114483a9413daed7125eb8aa4db46f7375"
+      url "https://github.com/ConductorOne/baton-demo/releases/download/v0.13.0/baton-demo-v0.13.0-linux-arm64.tar.gz"
+      sha256 "73e8d18615032975368cb876c8cd0478d5bfbe4c835938ad8762a8f854f0624a"
       def install
         bin.install "baton-demo"
       end
