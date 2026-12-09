@@ -5,20 +5,20 @@
 class BatonTableau < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.5.0/baton-tableau-v0.5.0-darwin-amd64.zip"
-      sha256 "a87e61304fdc6301d391e46fd94414778d0182fe5b99cb23c71b1f409fe20f3c"
+      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.6.0/baton-tableau-v0.6.0-darwin-amd64.zip"
+      sha256 "5e78d8904062632081fd1baaeaec95ff6b32c27d30b73dadca04ad49c1dd8b35"
 
       def install
         bin.install "baton-tableau"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.5.0/baton-tableau-v0.5.0-darwin-arm64.zip"
-      sha256 "808a0c23beb407f7d2d4ef93ea0c0d70cb35b5adffbb1fbbf76c4d7c2bfd5dbc"
+      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.6.0/baton-tableau-v0.6.0-darwin-arm64.zip"
+      sha256 "74d6acda6d3e3e72bd3a57c5ded2676c475de38a03defa75dfa254907a633d93"
 
       def install
         bin.install "baton-tableau"
@@ -28,15 +28,15 @@ class BatonTableau < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.5.0/baton-tableau-v0.5.0-linux-amd64.tar.gz"
-      sha256 "f8e5a1881221ad7a3ab44669be36969bf256ae119c17cffb2f23af7b896ca91b"
+      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.6.0/baton-tableau-v0.6.0-linux-amd64.tar.gz"
+      sha256 "240ef6795ecbe3e948051539b58c824a9e9812aa9e18c041373f4de6eb5729da"
       def install
         bin.install "baton-tableau"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.5.0/baton-tableau-v0.5.0-linux-arm64.tar.gz"
-      sha256 "61f4c3e8a517b08ee31dcb9096e1e0ee33d4e868ef3f4d164e3dbd66349eb927"
+      url "https://github.com/ConductorOne/baton-tableau/releases/download/v0.6.0/baton-tableau-v0.6.0-linux-arm64.tar.gz"
+      sha256 "ea0c1c6655ad9fe97c22e0d05142f08fddddb8b31f8c33548b0de744ea822bc3"
       def install
         bin.install "baton-tableau"
       end
