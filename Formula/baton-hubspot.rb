@@ -5,20 +5,20 @@
 class BatonHubspot < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.1-test"
+  version "0.3.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1-test/baton-hubspot-v0.3.1-test-darwin-amd64.zip"
-      sha256 "550f253a0f6478f8fafc1e80a515c2295eb12d8fc6ec3b06666b3a2ce8091ea2"
+      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1/baton-hubspot-v0.3.1-darwin-amd64.zip"
+      sha256 "18f95744d908818a4e62f112f96c82bfb2f8fd95ac948589c935e9fc6b6d4dd8"
 
       def install
         bin.install "baton-hubspot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1-test/baton-hubspot-v0.3.1-test-darwin-arm64.zip"
-      sha256 "e732c308931b9106cb0742a42cb4c679085c41d1e1328393bc8bde098bddb5a5"
+      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1/baton-hubspot-v0.3.1-darwin-arm64.zip"
+      sha256 "ba822e9456bbc4c401cbca154b65fcd9b3547e98ff8eb6a920c6a5e0103d7a7a"
 
       def install
         bin.install "baton-hubspot"
@@ -28,15 +28,15 @@ class BatonHubspot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1-test/baton-hubspot-v0.3.1-test-linux-amd64.tar.gz"
-      sha256 "d42795d9eb986569fc48e30148a006ec834540db1e262f15d232fd9eaadf8a3c"
+      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1/baton-hubspot-v0.3.1-linux-amd64.tar.gz"
+      sha256 "eb9b8e80839ab7a7488535e2b5c66d3dff18f7a56f67a0735cd8c974434d3e4f"
       def install
         bin.install "baton-hubspot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1-test/baton-hubspot-v0.3.1-test-linux-arm64.tar.gz"
-      sha256 "710b278eeddfd355745cc7af701aea56edaff899bbd2d0ce48fdf1868ed14553"
+      url "https://github.com/ConductorOne/baton-hubspot/releases/download/v0.3.1/baton-hubspot-v0.3.1-linux-arm64.tar.gz"
+      sha256 "fbb0eefa39d6c18e8ba1903447fe7336c8dd77885483b4cf02e04eb1f5ee87ad"
       def install
         bin.install "baton-hubspot"
       end
