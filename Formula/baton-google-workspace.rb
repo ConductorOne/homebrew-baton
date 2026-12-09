@@ -5,20 +5,20 @@
 class BatonGoogleWorkspace < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.2-test-keyless"
+  version "0.5.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.2-test-keyless/baton-google-workspace-v0.5.2-test-keyless-darwin-amd64.zip"
-      sha256 "c9137deef5c2bfd39c563fe8eff935bfa5de2cd18c1310ce18d6224008be2238"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.4/baton-google-workspace-v0.5.4-darwin-amd64.zip"
+      sha256 "c36940f82a71cd97ac1ce0edd693f3bb9df77b88549b232969788739bae41d8a"
 
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.2-test-keyless/baton-google-workspace-v0.5.2-test-keyless-darwin-arm64.zip"
-      sha256 "fd3f9ba68fbacad474f5346b8d93575bfa318e337482ab9007c496ecdb748474"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.4/baton-google-workspace-v0.5.4-darwin-arm64.zip"
+      sha256 "1de07d4f3feaf91c4c8d840eb7520ab4f4cc4498045a005ce7d8ea6e728b56e2"
 
       def install
         bin.install "baton-google-workspace"
@@ -28,15 +28,15 @@ class BatonGoogleWorkspace < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.2-test-keyless/baton-google-workspace-v0.5.2-test-keyless-linux-amd64.tar.gz"
-      sha256 "07e4baead1f3d39b951761d2ddff3ff4bff06e56e4dad28d55ea89cb3ceba73e"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.4/baton-google-workspace-v0.5.4-linux-amd64.tar.gz"
+      sha256 "5d788bb758814381f97a5a59431342ac75285758c102eb99909a1b9ff6395ad1"
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.2-test-keyless/baton-google-workspace-v0.5.2-test-keyless-linux-arm64.tar.gz"
-      sha256 "3160d664e82d921142b59d5a01c8cc00be5a8d417cbd09978c7cb6e391b6171f"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.4/baton-google-workspace-v0.5.4-linux-arm64.tar.gz"
+      sha256 "8d96078958306a0bdd27c45485b001aa93b7cbd92d67227e3c3f4887f723153e"
       def install
         bin.install "baton-google-workspace"
       end
