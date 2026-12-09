@@ -5,20 +5,20 @@
 class BatonNetsuite < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.7.1"
+  version "0.7.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.1/baton-netsuite-v0.7.1-darwin-amd64.zip"
-      sha256 "dd261301b1f003a458ade70f0682b13f62791b003eead91121decbcd46214c9b"
+      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.2/baton-netsuite-v0.7.2-darwin-amd64.zip"
+      sha256 "cdfbfb88f1bfee6d53f983f75e6f0d316082a237342db46886ee36d4994d4b9a"
 
       def install
         bin.install "baton-netsuite"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.1/baton-netsuite-v0.7.1-darwin-arm64.zip"
-      sha256 "679a05cd96f4c8aaac13c0b5e85add87852fb85f08e15ae199af4bb13674c9ef"
+      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.2/baton-netsuite-v0.7.2-darwin-arm64.zip"
+      sha256 "30b7c23125cb81b49f0a5f1ef7e422d42786e57af569ef89ec28dd21f7e9cac7"
 
       def install
         bin.install "baton-netsuite"
@@ -28,15 +28,15 @@ class BatonNetsuite < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.1/baton-netsuite-v0.7.1-linux-amd64.tar.gz"
-      sha256 "450d953183dfe53a6e1737317c82d0e8032bd793667915bfa46ff40b9e057bdc"
+      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.2/baton-netsuite-v0.7.2-linux-amd64.tar.gz"
+      sha256 "47fd68321b96597c4ba8c792a2fd0629ed9a313ac8d8893fc8fbcb5eb52efcf4"
       def install
         bin.install "baton-netsuite"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.1/baton-netsuite-v0.7.1-linux-arm64.tar.gz"
-      sha256 "4b05f641c0761724bbb54da3f928d6a010eb2b921c58bb5dcf440928bb8eddd9"
+      url "https://github.com/ConductorOne/baton-netsuite/releases/download/v0.7.2/baton-netsuite-v0.7.2-linux-arm64.tar.gz"
+      sha256 "0e9b2f2a02127c31250e11d5218720327cea261a2f1874850b4e51c4b89371bb"
       def install
         bin.install "baton-netsuite"
       end
