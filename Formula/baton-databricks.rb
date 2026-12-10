@@ -5,20 +5,20 @@
 class BatonDatabricks < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.10-test-report-the-grants-a-macro-revoke"
+  version "0.2.10-test-preserve-privileges-on-macro-revoke"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-darwin-amd64.zip"
-      sha256 "afc93b655420dddf595a54851887c80b5dc0ccd043b0188ac5cacbbd768b5455"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-darwin-amd64.zip"
+      sha256 "a1872583c105bb38a6989f2c8dbbff8c8c37d040d2524e3cc145967b421abc6f"
 
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-darwin-arm64.zip"
-      sha256 "20578ea71e8fc75aa5423ba9e63f5a64609861547237962a9dd932bdcda77165"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-darwin-arm64.zip"
+      sha256 "ad2f78a8802487331148e172076004470aa90e573dbf0c307d10c8a89be52917"
 
       def install
         bin.install "baton-databricks"
@@ -28,15 +28,15 @@ class BatonDatabricks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-linux-amd64.tar.gz"
-      sha256 "be82c7d9c0e58b4a1a21b0cf61704930f005280fe2c3e7b7eea3b631cd265e6a"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-linux-amd64.tar.gz"
+      sha256 "18c01816b6c975fe8718d576573ec8ffb8313c78de2156f9794b7b28beb79492"
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-report-the-grants-a-macro-revoke/baton-databricks-v0.2.10-test-report-the-grants-a-macro-revoke-linux-arm64.tar.gz"
-      sha256 "32d585ffb1ab9ca34bac3c67779fcb4e93fee19490b5b4526fec88ad876892f9"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-linux-arm64.tar.gz"
+      sha256 "607edfc32fda459eceacd0d81f0945640b72c24cfe78b4f82ef8da00d5adca36"
       def install
         bin.install "baton-databricks"
       end
