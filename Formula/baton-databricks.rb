@@ -5,20 +5,20 @@
 class BatonDatabricks < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.10-test-preserve-privileges-on-macro-revoke"
+  version "0.2.10-test-unity-catalog-schema-sync"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-darwin-amd64.zip"
-      sha256 "a1872583c105bb38a6989f2c8dbbff8c8c37d040d2524e3cc145967b421abc6f"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-unity-catalog-schema-sync/baton-databricks-v0.2.10-test-unity-catalog-schema-sync-darwin-amd64.zip"
+      sha256 "7ef422811f1f63c4901f88781da45d36e851d5cdeac69a5d58306092d0243a71"
 
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-darwin-arm64.zip"
-      sha256 "ad2f78a8802487331148e172076004470aa90e573dbf0c307d10c8a89be52917"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-unity-catalog-schema-sync/baton-databricks-v0.2.10-test-unity-catalog-schema-sync-darwin-arm64.zip"
+      sha256 "d8e75362b167da758c3e331180c8358668cba445d53f6ea8d3f4d4ee6c6d38f8"
 
       def install
         bin.install "baton-databricks"
@@ -28,15 +28,15 @@ class BatonDatabricks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-linux-amd64.tar.gz"
-      sha256 "18c01816b6c975fe8718d576573ec8ffb8313c78de2156f9794b7b28beb79492"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-unity-catalog-schema-sync/baton-databricks-v0.2.10-test-unity-catalog-schema-sync-linux-amd64.tar.gz"
+      sha256 "efac5831c09b5396ad0865c84be094b8ac0ebcb84a1174d74be26e8afe433c59"
       def install
         bin.install "baton-databricks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-preserve-privileges-on-macro-revoke/baton-databricks-v0.2.10-test-preserve-privileges-on-macro-revoke-linux-arm64.tar.gz"
-      sha256 "607edfc32fda459eceacd0d81f0945640b72c24cfe78b4f82ef8da00d5adca36"
+      url "https://github.com/ConductorOne/baton-databricks/releases/download/v0.2.10-test-unity-catalog-schema-sync/baton-databricks-v0.2.10-test-unity-catalog-schema-sync-linux-arm64.tar.gz"
+      sha256 "e38a66a10b2098324cc140b82503785835c4435613f0cc1ca2faea438665b0ac"
       def install
         bin.install "baton-databricks"
       end
