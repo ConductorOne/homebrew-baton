@@ -5,20 +5,20 @@
 class BatonLdap < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.8.4"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.8.4/baton-ldap-v0.8.4-darwin-amd64.zip"
-      sha256 "6fce887cbc58ea0e6ca4a4bbe5ee35451988dbf13d72b32c41264e221f31b9d5"
+      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.9.0/baton-ldap-v0.9.0-darwin-amd64.zip"
+      sha256 "6e8648f044134e748f89752b463c7fb9ffad6b1be58e09ce18806ce30b6cf7a3"
 
       def install
         bin.install "baton-ldap"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.8.4/baton-ldap-v0.8.4-darwin-arm64.zip"
-      sha256 "38e0be32d003009165436d6259a3d11cc925e8c4fafc69237ecbfaaf9dde11dd"
+      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.9.0/baton-ldap-v0.9.0-darwin-arm64.zip"
+      sha256 "87deeda3e22604a65de6241385a862c4dcc4e033e501af1fdc5fdb77ac35b784"
 
       def install
         bin.install "baton-ldap"
@@ -28,15 +28,15 @@ class BatonLdap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.8.4/baton-ldap-v0.8.4-linux-amd64.tar.gz"
-      sha256 "79131727f82eabf297dd73ac45a60a814b01e1b757fae94d1f4b9a80c5bfff7e"
+      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.9.0/baton-ldap-v0.9.0-linux-amd64.tar.gz"
+      sha256 "aceb3f2d36bd1ce6d7f5fb22b114a3b27d16b1b32fbb64af90871e68c2353e21"
       def install
         bin.install "baton-ldap"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.8.4/baton-ldap-v0.8.4-linux-arm64.tar.gz"
-      sha256 "3c4c2b928c02d8647dd2bf1b3ed56b2b07e27ca9b1280e6447b229c3295dd386"
+      url "https://github.com/ConductorOne/baton-ldap/releases/download/v0.9.0/baton-ldap-v0.9.0-linux-arm64.tar.gz"
+      sha256 "125f49ffdf2cb770505482ffb6ba45f8ebfd0356ce32490ab488f123ccda8f58"
       def install
         bin.install "baton-ldap"
       end
