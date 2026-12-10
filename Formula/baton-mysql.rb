@@ -5,20 +5,20 @@
 class BatonMysql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.2"
+  version "0.4.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.2/baton-mysql-v0.4.2-darwin-amd64.zip"
-      sha256 "f5a343df26e70f80c29ac2902c8b49ce1f0fbc62433430189f8cb88f954b1874"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.3/baton-mysql-v0.4.3-darwin-amd64.zip"
+      sha256 "ed45b0a2c44f6f8b56dde61959033b7a366002e2fbdc0bc40a88033c83dff097"
 
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.2/baton-mysql-v0.4.2-darwin-arm64.zip"
-      sha256 "19af938b043cdbd9be5b2e3580f5b0d2d3772afcd0456883d210ab56005992f0"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.3/baton-mysql-v0.4.3-darwin-arm64.zip"
+      sha256 "33e026e409608234c813e2cfc6c33208537382b1247368761685d4bc101f600b"
 
       def install
         bin.install "baton-mysql"
@@ -28,15 +28,15 @@ class BatonMysql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.2/baton-mysql-v0.4.2-linux-amd64.tar.gz"
-      sha256 "74fdde1ef8caa6375abf578c298e8841f76b72bf68c8a77afb5f7099ab5d75b0"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.3/baton-mysql-v0.4.3-linux-amd64.tar.gz"
+      sha256 "034ad0026e182a3c29a6de112cea222516f0a4608704e6c583d913807a998286"
       def install
         bin.install "baton-mysql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.2/baton-mysql-v0.4.2-linux-arm64.tar.gz"
-      sha256 "c8004218188e87cfef35941b38ce81d64e0f281697aa8f10c82c21f899acd71c"
+      url "https://github.com/ConductorOne/baton-mysql/releases/download/v0.4.3/baton-mysql-v0.4.3-linux-arm64.tar.gz"
+      sha256 "3c15b008bfb068bac8f58a6907adb22fb1c2bd88daf82a0d9dc95c2974e39188"
       def install
         bin.install "baton-mysql"
       end
