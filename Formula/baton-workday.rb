@@ -5,20 +5,20 @@
 class BatonWorkday < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.6"
+  version "0.3.7"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.6/baton-workday-v0.3.6-darwin-amd64.zip"
-      sha256 "fe97562dba12b48470f14e504c2930614bccc10fc436f40b05d442851834b2ed"
+      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.7/baton-workday-v0.3.7-darwin-amd64.zip"
+      sha256 "288fdd1793605921ae42e53e399c69bf150bbb981473872358f5f1acdc9474bb"
 
       def install
         bin.install "baton-workday"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.6/baton-workday-v0.3.6-darwin-arm64.zip"
-      sha256 "44ff33b09000a8ce02d3ac856bcd1f9836f7a23794d6535b59146d50e84a689f"
+      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.7/baton-workday-v0.3.7-darwin-arm64.zip"
+      sha256 "e5ceefaa8180b1f2d875cef3d1fb4feec3ad9356af60bf5c466be1cb89dc363a"
 
       def install
         bin.install "baton-workday"
@@ -28,15 +28,15 @@ class BatonWorkday < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.6/baton-workday-v0.3.6-linux-amd64.tar.gz"
-      sha256 "12652d3631365f744e0eb96143479b9ee7b5ff1d0dd584afcd8eeb6eb89af4a4"
+      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.7/baton-workday-v0.3.7-linux-amd64.tar.gz"
+      sha256 "d59e671208b88f99da3653071298d251fe26ef2e8d23ed76aa1007d3a430596d"
       def install
         bin.install "baton-workday"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.6/baton-workday-v0.3.6-linux-arm64.tar.gz"
-      sha256 "07155613c8af733b3631b032a89bff17d922e705e36b9e8985ffe133e878deb1"
+      url "https://github.com/ConductorOne/baton-workday/releases/download/v0.3.7/baton-workday-v0.3.7-linux-arm64.tar.gz"
+      sha256 "e9c9e2d90495b3f7bc4615c0cc7a576fc85a62712dc1ab99c8818bfa6f92a2e9"
       def install
         bin.install "baton-workday"
       end
