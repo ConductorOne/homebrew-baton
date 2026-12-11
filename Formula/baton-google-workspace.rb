@@ -5,20 +5,20 @@
 class BatonGoogleWorkspace < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.5-test-usage-v2"
+  version "0.5.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5-test-usage-v2/baton-google-workspace-v0.5.5-test-usage-v2-darwin-amd64.zip"
-      sha256 "c20a63a4083697bf5ae27eb81dbdbb1eb2cd4b27fbfffd63d8d78920f635a038"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-darwin-amd64.zip"
+      sha256 "203b656f23af8940fad1d51d0426d12ff06795e99aed5b5cfb74e0f822812fc3"
 
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5-test-usage-v2/baton-google-workspace-v0.5.5-test-usage-v2-darwin-arm64.zip"
-      sha256 "b0a530ab5d254e24b44493bba6d455c7ea61d4ba088b0b5cacd36c091eb9f920"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-darwin-arm64.zip"
+      sha256 "f7c6431c49baf30bdb975a6fcd82a0e4d8bcd73329403c4ec54cd53c9adbb002"
 
       def install
         bin.install "baton-google-workspace"
@@ -28,15 +28,15 @@ class BatonGoogleWorkspace < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5-test-usage-v2/baton-google-workspace-v0.5.5-test-usage-v2-linux-amd64.tar.gz"
-      sha256 "c43912bbd38bfca943172274691da8cc376513d0dddb7764ebc650c3f3e5fd1c"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-linux-amd64.tar.gz"
+      sha256 "dd6d4a593267fe529853597d40cb456746dea11e79a3d85469f4d09365ab4d35"
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5-test-usage-v2/baton-google-workspace-v0.5.5-test-usage-v2-linux-arm64.tar.gz"
-      sha256 "e64320199234cfc80305bbde42060b4202cc4d72c0453a93356ae4886c432868"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-linux-arm64.tar.gz"
+      sha256 "c6db4de3b77d20edda7a9f075d0a3e717485375a018403705519dd8575d7733a"
       def install
         bin.install "baton-google-workspace"
       end
