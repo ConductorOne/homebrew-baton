@@ -5,20 +5,20 @@
 class BatonGoogleWorkspace < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.5"
+  version "0.5.6-test-revoke-role"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-darwin-amd64.zip"
-      sha256 "203b656f23af8940fad1d51d0426d12ff06795e99aed5b5cfb74e0f822812fc3"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.6-test-revoke-role/baton-google-workspace-v0.5.6-test-revoke-role-darwin-amd64.zip"
+      sha256 "83ada66980544db5b9552355dd30fd5f402047e32e4d4ebe667056334d3e74f6"
 
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-darwin-arm64.zip"
-      sha256 "f7c6431c49baf30bdb975a6fcd82a0e4d8bcd73329403c4ec54cd53c9adbb002"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.6-test-revoke-role/baton-google-workspace-v0.5.6-test-revoke-role-darwin-arm64.zip"
+      sha256 "2642106cec52311fe6457c3badd84f2a6143e513c60facff86ff9fc795cc521b"
 
       def install
         bin.install "baton-google-workspace"
@@ -28,15 +28,15 @@ class BatonGoogleWorkspace < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-linux-amd64.tar.gz"
-      sha256 "dd6d4a593267fe529853597d40cb456746dea11e79a3d85469f4d09365ab4d35"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.6-test-revoke-role/baton-google-workspace-v0.5.6-test-revoke-role-linux-amd64.tar.gz"
+      sha256 "d481d2a8b7c2e80bffd8538abbdc6ac2c55ad3e45fd236cb2cb9f8d86d5cd5ce"
       def install
         bin.install "baton-google-workspace"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.5/baton-google-workspace-v0.5.5-linux-arm64.tar.gz"
-      sha256 "c6db4de3b77d20edda7a9f075d0a3e717485375a018403705519dd8575d7733a"
+      url "https://github.com/ConductorOne/baton-google-workspace/releases/download/v0.5.6-test-revoke-role/baton-google-workspace-v0.5.6-test-revoke-role-linux-arm64.tar.gz"
+      sha256 "76d3ce88a81492d80f8565af040e50306e2f38678820205b913ff9d3fd2ea312"
       def install
         bin.install "baton-google-workspace"
       end
