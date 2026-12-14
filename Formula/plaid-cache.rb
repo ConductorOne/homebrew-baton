@@ -5,20 +5,20 @@
 class PlaidCache < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "1.0.0-rc.21"
+  version "1.0.0-rc.22"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.21/plaid-cache-v1.0.0-rc.21-darwin-amd64.zip"
-      sha256 "da21680bf5bc7314eed6894a57a496bbdf07fad5725a0617cc5c349d59a76303"
+      url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.22/plaid-cache-v1.0.0-rc.22-darwin-amd64.zip"
+      sha256 "29c58790ce866721cea8aa7be001c0f3b9c5a5cf08117359bf4d5018d24d83d1"
 
       def install
         bin.install "plaid-cache"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.21/plaid-cache-v1.0.0-rc.21-darwin-arm64.zip"
-      sha256 "0b5117589d88c46ae8d110f839642b93fa4e3c868b724385e908e4f1c4908ba0"
+      url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.22/plaid-cache-v1.0.0-rc.22-darwin-arm64.zip"
+      sha256 "5d349b326aea6fbad630dc7961fd33e76b6adc2382aa99cab2a7e822e396e27c"
 
       def install
         bin.install "plaid-cache"
@@ -29,8 +29,8 @@ class PlaidCache < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.21/plaid-cache-v1.0.0-rc.21-linux-amd64.tar.gz"
-        sha256 "07e2cda2bf5437321d204fdb23ee466da4feea1eeeadb4ff99df5dfd76ed1a50"
+        url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.22/plaid-cache-v1.0.0-rc.22-linux-amd64.tar.gz"
+        sha256 "28733c87bd050b75fb4e2f225e49b1cfbda519f2154d31f6a6903432b08bc13f"
 
         def install
           bin.install "plaid-cache"
@@ -39,8 +39,8 @@ class PlaidCache < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.21/plaid-cache-v1.0.0-rc.21-linux-arm64.tar.gz"
-        sha256 "20bece9eac76543582c1dbc46129c380ff7d10baf7ebae097b4d6e4700419c4e"
+        url "https://github.com/ConductorOne/plaid-cache/releases/download/v1.0.0-rc.22/plaid-cache-v1.0.0-rc.22-linux-arm64.tar.gz"
+        sha256 "a5d7da80d5ee043cbf42f9a3c12cc6a0a5ab9863d8eabc8673eee116af4aba35"
 
         def install
           bin.install "plaid-cache"
