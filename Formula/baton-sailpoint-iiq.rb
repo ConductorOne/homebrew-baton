@@ -5,20 +5,20 @@
 class BatonSailpointIiq < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.5.0/baton-sailpoint-iiq-v0.5.0-darwin-amd64.zip"
-      sha256 "33c22389e909751505edd3d5fe8e335e425d2b3b9055c72292f5714b603668a6"
+      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.6.0/baton-sailpoint-iiq-v0.6.0-darwin-amd64.zip"
+      sha256 "6a59ac4bf6333ce022266934c8793fe486d0ac7b34fa93990fb9c38b23e3474e"
 
       def install
         bin.install "baton-sailpoint-iiq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.5.0/baton-sailpoint-iiq-v0.5.0-darwin-arm64.zip"
-      sha256 "217ba47d964dc34ca04937cd063e755c6d2a3e4c203b71ab812430c194a48e6c"
+      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.6.0/baton-sailpoint-iiq-v0.6.0-darwin-arm64.zip"
+      sha256 "bbb2146b49d318d481fe5ba493af4bd0302fa1c4435c5a24982c522e63dead40"
 
       def install
         bin.install "baton-sailpoint-iiq"
@@ -28,15 +28,15 @@ class BatonSailpointIiq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.5.0/baton-sailpoint-iiq-v0.5.0-linux-amd64.tar.gz"
-      sha256 "11e9123e1cad36b208ef114db57f855bf177182220db1863891ffe1cb651f6bd"
+      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.6.0/baton-sailpoint-iiq-v0.6.0-linux-amd64.tar.gz"
+      sha256 "22794c0840926eff37828a335b8a14672cce993289672b00183eb74d2dad9d22"
       def install
         bin.install "baton-sailpoint-iiq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.5.0/baton-sailpoint-iiq-v0.5.0-linux-arm64.tar.gz"
-      sha256 "acd73348c7d9cee1cbad4aa04b4e45bc8b71020f075984b5d4c10b323ade8b21"
+      url "https://github.com/ConductorOne/baton-sailpoint-iiq/releases/download/v0.6.0/baton-sailpoint-iiq-v0.6.0-linux-arm64.tar.gz"
+      sha256 "d25376623013f4381fd3f67fe9642742d0f157a1036fe71eacba710662794923"
       def install
         bin.install "baton-sailpoint-iiq"
       end
