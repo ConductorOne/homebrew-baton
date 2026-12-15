@@ -5,20 +5,20 @@
 class Baton1password < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.7.0/baton-1password-v0.7.0-darwin-amd64.zip"
-      sha256 "a9087c67e52c383fd0aa9ac69f5372437b2fe1d31703b89b3777f19d00e706d1"
+      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.8.0/baton-1password-v0.8.0-darwin-amd64.zip"
+      sha256 "bcb0b450660c0005a076c300b5f371dda5c495aeffe114eb5815818f3bcde4a5"
 
       def install
         bin.install "baton-1password"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.7.0/baton-1password-v0.7.0-darwin-arm64.zip"
-      sha256 "5f758f52a0910d6f703d1759b60c674a94f0518b83b28616c3b8b77e1e83a4c1"
+      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.8.0/baton-1password-v0.8.0-darwin-arm64.zip"
+      sha256 "44ef74699120682127c2c266a92e125cc7ebb91ceaec01b67f5949096b72695b"
 
       def install
         bin.install "baton-1password"
@@ -28,15 +28,15 @@ class Baton1password < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.7.0/baton-1password-v0.7.0-linux-amd64.tar.gz"
-      sha256 "71ed89e1741eb63897c84bdd18baa5d6a9543fab91bc763774a704b31d9aa090"
+      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.8.0/baton-1password-v0.8.0-linux-amd64.tar.gz"
+      sha256 "96444fb3a77fa5d6a4b13624c204be8de1cced1d074d7d737a9ed414fa667cf7"
       def install
         bin.install "baton-1password"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.7.0/baton-1password-v0.7.0-linux-arm64.tar.gz"
-      sha256 "0dac4ee7e53ec2055f907d4dac448e17cdf1fe9de69334aa3bcb5ef03cd03d44"
+      url "https://github.com/ConductorOne/baton-1password/releases/download/v0.8.0/baton-1password-v0.8.0-linux-arm64.tar.gz"
+      sha256 "85a480d6cfcf357b49d1521a73f0eb76232aa8154544ebab7fa51360ea07b41d"
       def install
         bin.install "baton-1password"
       end
