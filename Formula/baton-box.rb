@@ -5,20 +5,20 @@
 class BatonBox < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-darwin-amd64.zip"
-      sha256 "eca7069646caddc68592016f03c354886a53aaac45682d7b187033cc55a074af"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.2.0/baton-box-v0.2.0-darwin-amd64.zip"
+      sha256 "94c3e9be1ded355207d52c70f7c0d4ff48386a631c88d4fe767e21aba77d2a23"
 
       def install
         bin.install "baton-box"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-darwin-arm64.zip"
-      sha256 "010991173c32ad6fd7b5a20a396e5d7691bdcc206ecf53dd4763701b00c380f1"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.2.0/baton-box-v0.2.0-darwin-arm64.zip"
+      sha256 "df1ab60affdd904f5326a5ad4a1796c705b435a249cf3193578771cc6340eff2"
 
       def install
         bin.install "baton-box"
@@ -28,15 +28,15 @@ class BatonBox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-linux-amd64.tar.gz"
-      sha256 "ed0096136209bca310d7425b8a3f535c9bcd1188fc972322fc83f61725fa59c2"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.2.0/baton-box-v0.2.0-linux-amd64.tar.gz"
+      sha256 "1209e67ad63a3c910dafad4f4fffc1f366ad614bab49e6dfc5503d338be651b5"
       def install
         bin.install "baton-box"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-box/releases/download/v0.1.1/baton-box-v0.1.1-linux-arm64.tar.gz"
-      sha256 "8b505c4860b18d2f8ab8c2eecb451c1a7d7ce77dfcd71695bfaff71c990096bc"
+      url "https://github.com/ConductorOne/baton-box/releases/download/v0.2.0/baton-box-v0.2.0-linux-arm64.tar.gz"
+      sha256 "d1436e518961713accf3074f3360e51a7de61ac2edd6e608712d81a9602724e9"
       def install
         bin.install "baton-box"
       end
