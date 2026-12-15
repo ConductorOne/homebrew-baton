@@ -5,20 +5,20 @@
 class BatonNcino < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.3.0/baton-ncino-v0.3.0-darwin-amd64.zip"
-      sha256 "290ec64aeec668d33cd99895bb3727bd156ab8ab97cad1a095b9336b3648c0b4"
+      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.4.0/baton-ncino-v0.4.0-darwin-amd64.zip"
+      sha256 "07ca1743ba13674cfbe9595187c1766f65bef9d80ce22009a67943d6dd41f709"
 
       def install
         bin.install "baton-ncino"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.3.0/baton-ncino-v0.3.0-darwin-arm64.zip"
-      sha256 "e8066025542599883c2068bf5abe70c4465637d94d5b68301e43cad495ffcae9"
+      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.4.0/baton-ncino-v0.4.0-darwin-arm64.zip"
+      sha256 "1c928192e64f511bb90634eeec6fa3e152fc2790d8b13308b30e44ddc7e1c49d"
 
       def install
         bin.install "baton-ncino"
@@ -28,15 +28,15 @@ class BatonNcino < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.3.0/baton-ncino-v0.3.0-linux-amd64.tar.gz"
-      sha256 "3fb3e5d460ec28b59c3470289cdd95a251afbeb8fe3dfc8eacbaab576a943ff6"
+      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.4.0/baton-ncino-v0.4.0-linux-amd64.tar.gz"
+      sha256 "46db1a19fa21d6e5cb55039f2d49589b6c492465918f8a4944be20b58a98d13b"
       def install
         bin.install "baton-ncino"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.3.0/baton-ncino-v0.3.0-linux-arm64.tar.gz"
-      sha256 "73c7ac71dd876a8f07e61f414de018bc2c3daf6cf1faa36f69a44f9b7d8299f6"
+      url "https://github.com/ConductorOne/baton-ncino/releases/download/v0.4.0/baton-ncino-v0.4.0-linux-arm64.tar.gz"
+      sha256 "631ebe0bde2cd7fccfeb5617c5e5f12297f93084c0cb730b7636d2ac8970e458"
       def install
         bin.install "baton-ncino"
       end
