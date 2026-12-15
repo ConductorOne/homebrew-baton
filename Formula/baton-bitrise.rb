@@ -5,20 +5,20 @@
 class BatonBitrise < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.3.0/baton-bitrise-v0.3.0-darwin-amd64.zip"
-      sha256 "da2a7ca2101603720e9630d47fd1d8b59dd2ab186f59cd63eb921fd534596c5c"
+      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.4.0/baton-bitrise-v0.4.0-darwin-amd64.zip"
+      sha256 "d875552c4d619448d740b585c19e9cb4647051ea508f6231908546568ebbdfb9"
 
       def install
         bin.install "baton-bitrise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.3.0/baton-bitrise-v0.3.0-darwin-arm64.zip"
-      sha256 "d0ba11aa74d506af5630b2f974afc3686b721ecdf7e6eea7be028a47a9fa6b48"
+      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.4.0/baton-bitrise-v0.4.0-darwin-arm64.zip"
+      sha256 "8220b93700aaafde7d9d7ec8686b98194c1f47cc56202ade65768d79c54c0386"
 
       def install
         bin.install "baton-bitrise"
@@ -28,15 +28,15 @@ class BatonBitrise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.3.0/baton-bitrise-v0.3.0-linux-amd64.tar.gz"
-      sha256 "354f1767f4383893e617a5b383ef0546a380eeb66236f6f064230d4ee5227136"
+      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.4.0/baton-bitrise-v0.4.0-linux-amd64.tar.gz"
+      sha256 "e4ffeb7624c43c3d03b1205b997b1a903f2c4c2108e2363365e403ae02937d9f"
       def install
         bin.install "baton-bitrise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.3.0/baton-bitrise-v0.3.0-linux-arm64.tar.gz"
-      sha256 "d2f4c59b90af4b32bed53343978ee03e658e49358246cc852a1ac816baee3f2c"
+      url "https://github.com/ConductorOne/baton-bitrise/releases/download/v0.4.0/baton-bitrise-v0.4.0-linux-arm64.tar.gz"
+      sha256 "9fd75434471b2803a85ae89702a4fba435bf6f34d67776e96e222114e9192c06"
       def install
         bin.install "baton-bitrise"
       end
