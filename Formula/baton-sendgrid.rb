@@ -5,20 +5,20 @@
 class BatonSendgrid < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.5.0/baton-sendgrid-v0.5.0-darwin-amd64.zip"
-      sha256 "de0ea08b22b888950b2b949b2c6c8de3316c9464cc7e35858e68ad8a3f8e37bd"
+      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.6.0/baton-sendgrid-v0.6.0-darwin-amd64.zip"
+      sha256 "3a27cf0804d6d95ee54b408e0141c3b16c0ced3a00fd6e929e9aac4046cbb4b7"
 
       def install
         bin.install "baton-sendgrid"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.5.0/baton-sendgrid-v0.5.0-darwin-arm64.zip"
-      sha256 "df37c9896cb75dacabf2478dbf806d36f4015207e742a667d4faa32837973e13"
+      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.6.0/baton-sendgrid-v0.6.0-darwin-arm64.zip"
+      sha256 "8a214eee709d516ee3a55ef576081b106ab80a48d157dd82c3ffed63cf48d587"
 
       def install
         bin.install "baton-sendgrid"
@@ -28,15 +28,15 @@ class BatonSendgrid < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.5.0/baton-sendgrid-v0.5.0-linux-amd64.tar.gz"
-      sha256 "0375e72aca67c55cb9a12f309e913c4383a86d57dd890d3f3d13cd04ff6f5646"
+      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.6.0/baton-sendgrid-v0.6.0-linux-amd64.tar.gz"
+      sha256 "cbe5193c44d26ece96a089f7bb76839e5919633430f417fed11a649899d10a5f"
       def install
         bin.install "baton-sendgrid"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.5.0/baton-sendgrid-v0.5.0-linux-arm64.tar.gz"
-      sha256 "57eafe53ba6c7dca4b2e6d3791e7528336e79e5e51bbfb1c90d918d2c56ffb79"
+      url "https://github.com/ConductorOne/baton-sendgrid/releases/download/v0.6.0/baton-sendgrid-v0.6.0-linux-arm64.tar.gz"
+      sha256 "9bb45805cd5fd720179d3f8b96579a336bd01cf0ffd7a2dd9604a24ba38e16d2"
       def install
         bin.install "baton-sendgrid"
       end
