@@ -5,20 +5,20 @@
 class BatonCalendly < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.1.0/baton-calendly-v0.1.0-darwin-amd64.zip"
-      sha256 "d36b9c75aa738c25312aa28696983047c01439fff9f84f575bc53ed925274270"
+      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.2.0/baton-calendly-v0.2.0-darwin-amd64.zip"
+      sha256 "02c0c1273f0e5449b3057718f024efd8ed0d0f8cf784113fdad2ca1e23f29249"
 
       def install
         bin.install "baton-calendly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.1.0/baton-calendly-v0.1.0-darwin-arm64.zip"
-      sha256 "6a30e0c6a2434c934f5d6184c997565ff4c8eed2f8b73d2e2684240a224d54cb"
+      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.2.0/baton-calendly-v0.2.0-darwin-arm64.zip"
+      sha256 "a708832ca4d7db6cf535e26057f7efd912d0a00db3aa007b7bf81596cf932956"
 
       def install
         bin.install "baton-calendly"
@@ -28,15 +28,15 @@ class BatonCalendly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.1.0/baton-calendly-v0.1.0-linux-amd64.tar.gz"
-      sha256 "5be43c346db7e40a3abe9d7b43ae652edd44e53bef49bc63b5c7dfdfaec5cc1b"
+      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.2.0/baton-calendly-v0.2.0-linux-amd64.tar.gz"
+      sha256 "ffab7485645d15ede6c278ee70af54a9d7a4e110d63ab4a50cad03ea2bff0f62"
       def install
         bin.install "baton-calendly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.1.0/baton-calendly-v0.1.0-linux-arm64.tar.gz"
-      sha256 "a189aca8b2c201a33ab9dc796dc4bff587aeb32dcac109f2d8b4858f79b7fcc2"
+      url "https://github.com/ConductorOne/baton-calendly/releases/download/v0.2.0/baton-calendly-v0.2.0-linux-arm64.tar.gz"
+      sha256 "fec69fe8f90682ba1bf7941ee56f6fb8b94cb22532023322d02cda40881c5f93"
       def install
         bin.install "baton-calendly"
       end
