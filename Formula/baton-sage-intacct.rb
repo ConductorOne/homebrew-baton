@@ -5,20 +5,20 @@
 class BatonSageIntacct < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.1.0/baton-sage-intacct-v0.1.0-darwin-amd64.zip"
-      sha256 "687aa9a4eb3d66c29de8ebce7c411ef869f78f23c3e1b275506e03176acb77b7"
+      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.2.0/baton-sage-intacct-v0.2.0-darwin-amd64.zip"
+      sha256 "fd6739b9c777821125dbd1036064e4410e78f45c2f6af19e5344e4911d4809b1"
 
       def install
         bin.install "baton-sage-intacct"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.1.0/baton-sage-intacct-v0.1.0-darwin-arm64.zip"
-      sha256 "87b6288dc2b413a6591e37fd4e6d8ada14af2bc443b564bd427b1cdadebdb50f"
+      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.2.0/baton-sage-intacct-v0.2.0-darwin-arm64.zip"
+      sha256 "1041329230e4a1102ef2f8b43ba2a33e92e56dddeeff223e449604dffbd4e065"
 
       def install
         bin.install "baton-sage-intacct"
@@ -28,15 +28,15 @@ class BatonSageIntacct < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.1.0/baton-sage-intacct-v0.1.0-linux-amd64.tar.gz"
-      sha256 "1630c5db56a86c57b8fd33a0f8598c190b960110a7d481c6b55c60fab89b8ef1"
+      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.2.0/baton-sage-intacct-v0.2.0-linux-amd64.tar.gz"
+      sha256 "70fa5b0b2ad5a21a4990ecd5ebe6ef5600296afecd57ca2a4aa7b3b160937030"
       def install
         bin.install "baton-sage-intacct"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.1.0/baton-sage-intacct-v0.1.0-linux-arm64.tar.gz"
-      sha256 "051b7b7f473c1af68cc881e7a1a486522d4f9be1e52466060f36fd70c21de534"
+      url "https://github.com/ConductorOne/baton-sage-intacct/releases/download/v0.2.0/baton-sage-intacct-v0.2.0-linux-arm64.tar.gz"
+      sha256 "5063ce8d206a02cb4af438d1bfc8767fc6b2435062f5a636851eca1afa4e0484"
       def install
         bin.install "baton-sage-intacct"
       end
