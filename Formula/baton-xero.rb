@@ -5,20 +5,20 @@
 class BatonXero < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.3.0/baton-xero-v0.3.0-darwin-amd64.zip"
-      sha256 "deac16d80014f7a4cbc28de347826877808c2567d3c4bcc98dd24a0a3330aa73"
+      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.4.0/baton-xero-v0.4.0-darwin-amd64.zip"
+      sha256 "36e7c6a5a1d2ea5c46e9517b54b0c92b1491cd72e140626870dc9456e35d592d"
 
       def install
         bin.install "baton-xero"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.3.0/baton-xero-v0.3.0-darwin-arm64.zip"
-      sha256 "c0eb987808056f33bc8f3b6023b41fcfcb87326086a56310d9367ee298a939dc"
+      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.4.0/baton-xero-v0.4.0-darwin-arm64.zip"
+      sha256 "b4f2047d2915f56d568895872d8509ab173dc981fefd329f9b3fb9d8fedd27f2"
 
       def install
         bin.install "baton-xero"
@@ -28,15 +28,15 @@ class BatonXero < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.3.0/baton-xero-v0.3.0-linux-amd64.tar.gz"
-      sha256 "c44b2100c92abb42b787de85765643989d85ebd24d55263d6d550fe48d78b10c"
+      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.4.0/baton-xero-v0.4.0-linux-amd64.tar.gz"
+      sha256 "518d7d35f1816379c683d0e2e3e6d4659abc280843145c58746cda70c03b3fbc"
       def install
         bin.install "baton-xero"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.3.0/baton-xero-v0.3.0-linux-arm64.tar.gz"
-      sha256 "6ce4228bfc94f84806ca8643732336c48ffc88e0fb160000d4ceb51ed6ceb1b1"
+      url "https://github.com/ConductorOne/baton-xero/releases/download/v0.4.0/baton-xero-v0.4.0-linux-arm64.tar.gz"
+      sha256 "1d93fa34c6429cfc189d7877c1b3c1ec3945f700cb332302a218c326b5e88b9e"
       def install
         bin.install "baton-xero"
       end
