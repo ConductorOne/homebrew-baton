@@ -5,20 +5,20 @@
 class BatonZohoPeople < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.3.0/baton-zoho-people-v0.3.0-darwin-amd64.zip"
-      sha256 "d8839fed7b2033b97dccad3163aa3947c921e6e539685847ffcd33c464349e07"
+      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.4.0/baton-zoho-people-v0.4.0-darwin-amd64.zip"
+      sha256 "b5f13b87a984a49396e1412b23c7d16e96315eedb47ed02a4a44af2fe82deb9a"
 
       def install
         bin.install "baton-zoho-people"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.3.0/baton-zoho-people-v0.3.0-darwin-arm64.zip"
-      sha256 "46e635d83c94111c2f7e3bb6efb39d6315aa7a1bf9fbc14a272261b8e4a35b05"
+      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.4.0/baton-zoho-people-v0.4.0-darwin-arm64.zip"
+      sha256 "a9f0368f65651bc9125fc312cbd384a2bfd0fb9655503127e09e2f8bfc7796b1"
 
       def install
         bin.install "baton-zoho-people"
@@ -28,15 +28,15 @@ class BatonZohoPeople < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.3.0/baton-zoho-people-v0.3.0-linux-amd64.tar.gz"
-      sha256 "45714d3bb767c68c83465fc12d91850e29a95e445183791992b5a2785dd85694"
+      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.4.0/baton-zoho-people-v0.4.0-linux-amd64.tar.gz"
+      sha256 "68dbfa31514c50a9a5911367da91498669366bfdd10e38422c75658c3972b93f"
       def install
         bin.install "baton-zoho-people"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.3.0/baton-zoho-people-v0.3.0-linux-arm64.tar.gz"
-      sha256 "54dc37d2c2119a2d6c99d14ba711e7ff5640d7d6fa7440dc24c3f1583ab4cef4"
+      url "https://github.com/ConductorOne/baton-zoho-people/releases/download/v0.4.0/baton-zoho-people-v0.4.0-linux-arm64.tar.gz"
+      sha256 "b26278f6337371f764515b7abfeb1370e1d1d34ee3aeed477d740cb6eecbbfcc"
       def install
         bin.install "baton-zoho-people"
       end
