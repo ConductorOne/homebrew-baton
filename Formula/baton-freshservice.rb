@@ -5,20 +5,20 @@
 class BatonFreshservice < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.2.0/baton-freshservice-v0.2.0-darwin-amd64.zip"
-      sha256 "b70a3eb43c51bbb8ccbcf6e975250c513b757d24a490d334e3b9539987d8c220"
+      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.3.0/baton-freshservice-v0.3.0-darwin-amd64.zip"
+      sha256 "9fdb9990c16ffeb8c19a7df3c65dffb8855f4a19dc6cb5a31d0a87047d151a13"
 
       def install
         bin.install "baton-freshservice"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.2.0/baton-freshservice-v0.2.0-darwin-arm64.zip"
-      sha256 "052a551950d80e676b83d33cc74ddfe11382f34502aa2a8d47ae167b2d674aa7"
+      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.3.0/baton-freshservice-v0.3.0-darwin-arm64.zip"
+      sha256 "87eefaeb8b42c4e1046221f5735054fb932b084bdf77211ca12fbab31bf45ccd"
 
       def install
         bin.install "baton-freshservice"
@@ -28,15 +28,15 @@ class BatonFreshservice < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.2.0/baton-freshservice-v0.2.0-linux-amd64.tar.gz"
-      sha256 "de92db6a94e687a347ba19e6a4e8ebec17cc0f6ab72547f1cb311dbccef25b8b"
+      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.3.0/baton-freshservice-v0.3.0-linux-amd64.tar.gz"
+      sha256 "b3fd9367d7b047398781e1a419bb7f151cec61e4a46a79dbe2175982cae2e139"
       def install
         bin.install "baton-freshservice"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.2.0/baton-freshservice-v0.2.0-linux-arm64.tar.gz"
-      sha256 "5989f0b6c7482bbe67596805b8fb2049c69d65db6b284b53a54ee921226c6c27"
+      url "https://github.com/ConductorOne/baton-freshservice/releases/download/v0.3.0/baton-freshservice-v0.3.0-linux-arm64.tar.gz"
+      sha256 "e989fc74b57941a8c98e6f8fa81a11d66ab20106417269071af35593e1859e6f"
       def install
         bin.install "baton-freshservice"
       end
