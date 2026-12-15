@@ -5,20 +5,20 @@
 class BatonFloqast < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.5.0/baton-floqast-v0.5.0-darwin-amd64.zip"
-      sha256 "43d4659fea9abaf8843261bdc6da98d1a5ec7f184c2ce65912d3896f724340c1"
+      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.6.0/baton-floqast-v0.6.0-darwin-amd64.zip"
+      sha256 "7798e4e98e54f9a3a8c52681dda9c93660b70471b760f9560ef1718097e8a74c"
 
       def install
         bin.install "baton-floqast"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.5.0/baton-floqast-v0.5.0-darwin-arm64.zip"
-      sha256 "605af90afdc55f139a594966e31d75fa691572c7f930600a9708c182b2be8f0f"
+      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.6.0/baton-floqast-v0.6.0-darwin-arm64.zip"
+      sha256 "73064439e0d80ed30498c30c500c268f8c62a3b1e2c06c7b23ce99cd34bcefcb"
 
       def install
         bin.install "baton-floqast"
@@ -28,15 +28,15 @@ class BatonFloqast < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.5.0/baton-floqast-v0.5.0-linux-amd64.tar.gz"
-      sha256 "5ab49fa62027302aaeb4ef00f5a7ee630321baf5271a2bbc51764c5b3e44971c"
+      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.6.0/baton-floqast-v0.6.0-linux-amd64.tar.gz"
+      sha256 "a96f96b974492294b45509ee69b05f67badc9f3ad46ab3dc917521ee547e4638"
       def install
         bin.install "baton-floqast"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.5.0/baton-floqast-v0.5.0-linux-arm64.tar.gz"
-      sha256 "0cf69d00d67f41248ef3492f559ee033aac554fc23a87e833bf0cd2afbc55137"
+      url "https://github.com/ConductorOne/baton-floqast/releases/download/v0.6.0/baton-floqast-v0.6.0-linux-arm64.tar.gz"
+      sha256 "c36041af2b55974337fa307a01878420b791b3bbc51d7afa67ff16ee45b5d11d"
       def install
         bin.install "baton-floqast"
       end
