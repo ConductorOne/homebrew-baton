@@ -5,20 +5,20 @@
 class BatonTorq < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.1.0/baton-torq-v0.1.0-darwin-amd64.zip"
-      sha256 "40e6fa74135149a9e32735906ca198cfc9b5a3f6d0a59e87a1af9071e7cae0b6"
+      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.2.0/baton-torq-v0.2.0-darwin-amd64.zip"
+      sha256 "1c455c5f65aeda2a115d0283e22db21cad57fadd60d88ec0f21b07fe6f299898"
 
       def install
         bin.install "baton-torq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.1.0/baton-torq-v0.1.0-darwin-arm64.zip"
-      sha256 "b757029ce5e16b07aa497fd8825513612582779520337805daeca620a5fa0868"
+      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.2.0/baton-torq-v0.2.0-darwin-arm64.zip"
+      sha256 "a93c08b52e591a1b15adc486343f198113e2d30fee1e7e24a97f8f4dd9a41400"
 
       def install
         bin.install "baton-torq"
@@ -28,15 +28,15 @@ class BatonTorq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.1.0/baton-torq-v0.1.0-linux-amd64.tar.gz"
-      sha256 "62d8715f5cb27e1e63ef6de2f48c907179b7870c7832d5c2a08f706e1dbc584e"
+      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.2.0/baton-torq-v0.2.0-linux-amd64.tar.gz"
+      sha256 "5baae439b9773ce4b94bb616ab5ddf304c370b14fab90aaa6036f94accf73876"
       def install
         bin.install "baton-torq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.1.0/baton-torq-v0.1.0-linux-arm64.tar.gz"
-      sha256 "3a4be15c38fe6b9d127518e293c7c146f61191b431aaa47601f6116cd8373a86"
+      url "https://github.com/ConductorOne/baton-torq/releases/download/v0.2.0/baton-torq-v0.2.0-linux-arm64.tar.gz"
+      sha256 "aa05593d714aaa487fd539177dac294a1e610919f396103ae01e5413cfc96ae1"
       def install
         bin.install "baton-torq"
       end
