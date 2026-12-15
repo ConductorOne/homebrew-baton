@@ -5,20 +5,20 @@
 class BatonPrivx < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.2.0/baton-privx-v0.2.0-darwin-amd64.zip"
-      sha256 "257b1ffb28b8e769cf6d353ff26f82c2e374a0436812f7f4085ce0f88cdac73b"
+      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.3.0/baton-privx-v0.3.0-darwin-amd64.zip"
+      sha256 "f106168cc89d6eb02835d8e704cbbdffe02a40b65b5dd385bb980e73fa08ba97"
 
       def install
         bin.install "baton-privx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.2.0/baton-privx-v0.2.0-darwin-arm64.zip"
-      sha256 "829101ab256021bb3aa5b82d07b4fdb47ed948e96b9e68c2775b177aae6301c7"
+      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.3.0/baton-privx-v0.3.0-darwin-arm64.zip"
+      sha256 "772351700230ff5d6b285573f04b2befe53c58765f66c59a6d7ca53dd1226815"
 
       def install
         bin.install "baton-privx"
@@ -28,15 +28,15 @@ class BatonPrivx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.2.0/baton-privx-v0.2.0-linux-amd64.tar.gz"
-      sha256 "8d8f2351e1b3e684fed480e313f58fa64f9b60724e27671f835b7f940d73c039"
+      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.3.0/baton-privx-v0.3.0-linux-amd64.tar.gz"
+      sha256 "479236e79316cb6e0b2a4243de2c3bed482182d4f8677731f20659e3e5b92c30"
       def install
         bin.install "baton-privx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.2.0/baton-privx-v0.2.0-linux-arm64.tar.gz"
-      sha256 "0c51c7e1831ef117ef7ccae89003d04644ec92738459c73697d0acd61b14c85f"
+      url "https://github.com/ConductorOne/baton-privx/releases/download/v0.3.0/baton-privx-v0.3.0-linux-arm64.tar.gz"
+      sha256 "24de9e1739bdb459ca4cd88ca632a42f8bc0146213c5aa82f39781619de273fb"
       def install
         bin.install "baton-privx"
       end
