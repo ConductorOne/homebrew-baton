@@ -5,20 +5,20 @@
 class BatonDuo < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.2.0/baton-duo-v0.2.0-darwin-amd64.zip"
-      sha256 "81e1fb4673b1b192751553ee934cfcf5c94935a820a4a34eb22fdfeea6d79df1"
+      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.3.0/baton-duo-v0.3.0-darwin-amd64.zip"
+      sha256 "94d3a5ca73bce1e88462575d5c8ca7d0f6942b84ec773fa811bcd07e6426578b"
 
       def install
         bin.install "baton-duo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.2.0/baton-duo-v0.2.0-darwin-arm64.zip"
-      sha256 "c10f14cc2dea258bc854ba5b0a7563868c8a4fc2b4244caaf5d591dd87c875c0"
+      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.3.0/baton-duo-v0.3.0-darwin-arm64.zip"
+      sha256 "1d56b038cf7e8e699a1d86dc1eb12f1051a2c53fb3a16e3742d9434a59cb79b8"
 
       def install
         bin.install "baton-duo"
@@ -28,15 +28,15 @@ class BatonDuo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.2.0/baton-duo-v0.2.0-linux-amd64.tar.gz"
-      sha256 "aeb47bf7688233412c6f176a9f9a236ce8a8398f92f31b37a4d9a05c5cffcf67"
+      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.3.0/baton-duo-v0.3.0-linux-amd64.tar.gz"
+      sha256 "45679a649f99c9275dbb0ed2bfb2c5c218670c56e48a934fb3a29cf8a556f14a"
       def install
         bin.install "baton-duo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.2.0/baton-duo-v0.2.0-linux-arm64.tar.gz"
-      sha256 "23dd7eeceff6e36fb94a45334f66fcb99222fcec04d8ace2d5314a5d200d936a"
+      url "https://github.com/ConductorOne/baton-duo/releases/download/v0.3.0/baton-duo-v0.3.0-linux-arm64.tar.gz"
+      sha256 "bdd200ac9a2c218e50575e86ea318abbaca5a364dbe51da36ba596f44a5ff618"
       def install
         bin.install "baton-duo"
       end
