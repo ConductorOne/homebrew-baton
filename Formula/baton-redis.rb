@@ -5,20 +5,20 @@
 class BatonRedis < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.2.0/baton-redis-v0.2.0-darwin-amd64.zip"
-      sha256 "2dda74e2d8325c9f8404cb00331c4070837660df54b2fe8c6c4899d022f00844"
+      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.3.0/baton-redis-v0.3.0-darwin-amd64.zip"
+      sha256 "e4f84f58ae7cb2a2874e138276d81fa6d260380754526e50dd358991e84fedaa"
 
       def install
         bin.install "baton-redis"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.2.0/baton-redis-v0.2.0-darwin-arm64.zip"
-      sha256 "e2fb67283c221fd92d3fa71e6d7085b06beabf15c969625d68545c1399005823"
+      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.3.0/baton-redis-v0.3.0-darwin-arm64.zip"
+      sha256 "dfbb9808fcbe0eba1f653e7bcc59d692ee92d7c39c9e93820ecf850037d4babb"
 
       def install
         bin.install "baton-redis"
@@ -28,15 +28,15 @@ class BatonRedis < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.2.0/baton-redis-v0.2.0-linux-amd64.tar.gz"
-      sha256 "25f7e17203b0a356ee18cee7022b61f2c6b5fc9eda46d27ad1b5fbbe2587558e"
+      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.3.0/baton-redis-v0.3.0-linux-amd64.tar.gz"
+      sha256 "14a5c29f5970ca4b18233479ba2dd0d7a5ca3af675fd675cc18ba0ce9f39a8c2"
       def install
         bin.install "baton-redis"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.2.0/baton-redis-v0.2.0-linux-arm64.tar.gz"
-      sha256 "f900adda9b21ac3e391b4d1ad635618111bacaa28e4ddca7a70a8c3155d867b0"
+      url "https://github.com/ConductorOne/baton-redis/releases/download/v0.3.0/baton-redis-v0.3.0-linux-arm64.tar.gz"
+      sha256 "116e6dec8c63fa84e741297224a1e9fa0109cc79fc72ea1e5f21365ea5fd1e50"
       def install
         bin.install "baton-redis"
       end
