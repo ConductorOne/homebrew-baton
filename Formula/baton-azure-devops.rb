@@ -5,20 +5,20 @@
 class BatonAzureDevops < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.1"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.4.1/baton-azure-devops-v0.4.1-darwin-amd64.zip"
-      sha256 "0ddcd1b118e647358072d0103ff0442907f37285be6ebf2afcc39b3383055fb7"
+      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.5.0/baton-azure-devops-v0.5.0-darwin-amd64.zip"
+      sha256 "84cb4867f8837535fbed9188f9c615ce1ffd24da265802c800e7038d48c12a4d"
 
       def install
         bin.install "baton-azure-devops"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.4.1/baton-azure-devops-v0.4.1-darwin-arm64.zip"
-      sha256 "1320fd4f1f0f17151f69f1224e9efc3139854a01c2827f212a4d4fd7a777be90"
+      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.5.0/baton-azure-devops-v0.5.0-darwin-arm64.zip"
+      sha256 "aad8057013864115af5c849f79578c0de562f154ce5ea775d8e9b6156ed65f72"
 
       def install
         bin.install "baton-azure-devops"
@@ -28,15 +28,15 @@ class BatonAzureDevops < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.4.1/baton-azure-devops-v0.4.1-linux-amd64.tar.gz"
-      sha256 "b1f5e52c58d9e51d6bca0b1753c50d1019826f933b60fa8ed6d7ed7acfd353ea"
+      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.5.0/baton-azure-devops-v0.5.0-linux-amd64.tar.gz"
+      sha256 "05a233b12692a293f0d134a68c1dbc48053d7ef93e9c869f8e924201240d0e61"
       def install
         bin.install "baton-azure-devops"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.4.1/baton-azure-devops-v0.4.1-linux-arm64.tar.gz"
-      sha256 "d7cd0fbbeaa3a92046939c3b4973e367b4686e3dcac8f024b245486ba08110c2"
+      url "https://github.com/ConductorOne/baton-azure-devops/releases/download/v0.5.0/baton-azure-devops-v0.5.0-linux-arm64.tar.gz"
+      sha256 "5443dd51da2ec99749d9187ea685e1ee94ff7c96ad88f8932874e81e764f5aa9"
       def install
         bin.install "baton-azure-devops"
       end
