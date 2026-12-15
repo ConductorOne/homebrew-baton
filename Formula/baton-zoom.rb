@@ -5,20 +5,20 @@
 class BatonZoom < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.4/baton-zoom-v0.5.4-darwin-amd64.zip"
-      sha256 "3e3c6c81877d3495e569085d57c7879427bb46061890d46ff977f335145b0058"
+      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.5/baton-zoom-v0.5.5-darwin-amd64.zip"
+      sha256 "17ab624628e37990a19488792074a89e9d65676198278e8118e9e3d14714dd82"
 
       def install
         bin.install "baton-zoom"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.4/baton-zoom-v0.5.4-darwin-arm64.zip"
-      sha256 "80aba267e0d382b5ac68b555ab4dc0359761e2f7cc01471253b75864077c102e"
+      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.5/baton-zoom-v0.5.5-darwin-arm64.zip"
+      sha256 "0144fe909a9c75abf3ee28d0cd83049e655fd2cd461f12588111bbec4d98621f"
 
       def install
         bin.install "baton-zoom"
@@ -28,15 +28,15 @@ class BatonZoom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.4/baton-zoom-v0.5.4-linux-amd64.tar.gz"
-      sha256 "64b85ca62c602721b9d9c9c8587409b134fbf2ecc4cee55dcee485d73086a48c"
+      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.5/baton-zoom-v0.5.5-linux-amd64.tar.gz"
+      sha256 "ce9861b81ae9d5557e88573221b3aedf73522c3c83a8fb73fab9d9f04392d0f6"
       def install
         bin.install "baton-zoom"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.4/baton-zoom-v0.5.4-linux-arm64.tar.gz"
-      sha256 "9cbc1e4b6441fc4fcb0f9c8f035b812d2ff43d2f5674979c73ff8936bb2394f9"
+      url "https://github.com/ConductorOne/baton-zoom/releases/download/v0.5.5/baton-zoom-v0.5.5-linux-arm64.tar.gz"
+      sha256 "488f271529c50e0d7aadf75dd68d2817e9dcccf50c4b4aea186b8772f723d178"
       def install
         bin.install "baton-zoom"
       end
