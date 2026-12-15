@@ -5,20 +5,20 @@
 class BatonOkta < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.7.1"
+  version "0.7.2-test-pr-241"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.1/baton-okta-v0.7.1-darwin-amd64.zip"
-      sha256 "10a5e5e3721ceab884eb7378fa429c1c7c6213def0751154125c70db6918b311"
+      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.2-test-pr-241/baton-okta-v0.7.2-test-pr-241-darwin-amd64.zip"
+      sha256 "1ac8da9a05e1ccdefa0c2c8705d6dead6c3b901a3306b40ff776ef1aa6edf785"
 
       def install
         bin.install "baton-okta"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.1/baton-okta-v0.7.1-darwin-arm64.zip"
-      sha256 "7bb887b542b9c044ba1585c177aaec11507ef0a52c227cc96d656db81721b995"
+      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.2-test-pr-241/baton-okta-v0.7.2-test-pr-241-darwin-arm64.zip"
+      sha256 "043eb3dc3ef93b54223a65180b7222f2c0391305ef71625a7444d1cc40a28601"
 
       def install
         bin.install "baton-okta"
@@ -28,15 +28,15 @@ class BatonOkta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.1/baton-okta-v0.7.1-linux-amd64.tar.gz"
-      sha256 "f6bc192b80b22e9d4e07372049bd58ad8153322d7b53c2178af8649257a36363"
+      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.2-test-pr-241/baton-okta-v0.7.2-test-pr-241-linux-amd64.tar.gz"
+      sha256 "b09c52f8d0f0d2e764523272d7f475c87d96723979837596cdc353a8eab0f1fa"
       def install
         bin.install "baton-okta"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.1/baton-okta-v0.7.1-linux-arm64.tar.gz"
-      sha256 "9d1c4eaca58378dcaa25f8aecb059e2e1aa5c7f11f56be7290d9402d5f2b5603"
+      url "https://github.com/ConductorOne/baton-okta/releases/download/v0.7.2-test-pr-241/baton-okta-v0.7.2-test-pr-241-linux-arm64.tar.gz"
+      sha256 "7a7419536209d001d73832deb5c2b46d7f42ba91b71da9bfe1ba1003f1d98dd6"
       def install
         bin.install "baton-okta"
       end
