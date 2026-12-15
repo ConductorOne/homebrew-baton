@@ -5,20 +5,20 @@
 class BatonWizWin < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.2.0/baton-wiz-win-v0.2.0-darwin-amd64.zip"
-      sha256 "bb215a1b452841e8617be3112a43672121650721d757dbefe1e82e1125dcc525"
+      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.3.0/baton-wiz-win-v0.3.0-darwin-amd64.zip"
+      sha256 "ceaca0f23db2e704b7bcc6a16198dd909c6ac174ff9188e951e3ea0061a777b1"
 
       def install
         bin.install "baton-wiz-win"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.2.0/baton-wiz-win-v0.2.0-darwin-arm64.zip"
-      sha256 "e6dbc963b1e78220f408b73d73faa4f570bf61e95f0e8f73086dacca3f1e9414"
+      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.3.0/baton-wiz-win-v0.3.0-darwin-arm64.zip"
+      sha256 "8680b72c7371bd59aa1e0099f3c6e586b0f1de5260521fa8addd4b4dd8046603"
 
       def install
         bin.install "baton-wiz-win"
@@ -28,15 +28,15 @@ class BatonWizWin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.2.0/baton-wiz-win-v0.2.0-linux-amd64.tar.gz"
-      sha256 "a43ad7273a8fc667ecf92053b84b6abbccb1a5278f6d65acca2471a92d86ff56"
+      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.3.0/baton-wiz-win-v0.3.0-linux-amd64.tar.gz"
+      sha256 "76308eab219e2e098c9dd520dc0447c9d0fa72ff257e986e1a2abed854d60694"
       def install
         bin.install "baton-wiz-win"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.2.0/baton-wiz-win-v0.2.0-linux-arm64.tar.gz"
-      sha256 "102ba19b73b824c406427470e9f62b4255be5ba0d6dc32da4b13016c1bfdbdd3"
+      url "https://github.com/ConductorOne/baton-wiz-win/releases/download/v0.3.0/baton-wiz-win-v0.3.0-linux-arm64.tar.gz"
+      sha256 "683e6150eaf89afc7cf3d00541d537d1ab1c8f2644df7c6490b105215f3c6b7c"
       def install
         bin.install "baton-wiz-win"
       end
