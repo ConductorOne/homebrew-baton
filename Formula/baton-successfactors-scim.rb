@@ -5,20 +5,20 @@
 class BatonSuccessfactorsScim < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.4.0/baton-successfactors-scim-v0.4.0-darwin-amd64.zip"
-      sha256 "5457d6c5acd865bd601e64d748003bd655d0cb09199e1a44bac7428fab624fb3"
+      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.5.0/baton-successfactors-scim-v0.5.0-darwin-amd64.zip"
+      sha256 "6daaa45207d9a06747c14d5c3fc5a74bac8f996692eba397d02aff10df6e3e8f"
 
       def install
         bin.install "baton-successfactors-scim"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.4.0/baton-successfactors-scim-v0.4.0-darwin-arm64.zip"
-      sha256 "9a898db1db9c7ed279c12c3b36a7258152d175e162f5fea3aac32311c464004b"
+      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.5.0/baton-successfactors-scim-v0.5.0-darwin-arm64.zip"
+      sha256 "424c16a63b14fe000087693337e5d1adf234ed4205e7c0605b34a255f69a49b8"
 
       def install
         bin.install "baton-successfactors-scim"
@@ -28,15 +28,15 @@ class BatonSuccessfactorsScim < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.4.0/baton-successfactors-scim-v0.4.0-linux-amd64.tar.gz"
-      sha256 "1f97e2b64d7509270708b1edb64b0049beca791eb5e00800808cc0d46cea92d6"
+      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.5.0/baton-successfactors-scim-v0.5.0-linux-amd64.tar.gz"
+      sha256 "fb4930077f068fcf1505e046b03f5a3ef76c34493f986f6be484dc888e7adb91"
       def install
         bin.install "baton-successfactors-scim"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.4.0/baton-successfactors-scim-v0.4.0-linux-arm64.tar.gz"
-      sha256 "9f3bd43fbc1524a463b5602ec75188eacc8d75e66e924a8b120ac57dbf82f903"
+      url "https://github.com/ConductorOne/baton-successfactors-scim/releases/download/v0.5.0/baton-successfactors-scim-v0.5.0-linux-arm64.tar.gz"
+      sha256 "6e14ca1cdafb7f76e328702ae8e3da94d1341f7683ea9bfd7db0751e81bbd019"
       def install
         bin.install "baton-successfactors-scim"
       end
