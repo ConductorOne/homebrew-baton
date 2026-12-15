@@ -5,20 +5,20 @@
 class BatonWorkdayWql < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.5.0/baton-workday-wql-v0.5.0-darwin-amd64.zip"
-      sha256 "0381271b90133595a60110f45928b0286a29203a780d0813d1e3efa7bcbad7fd"
+      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.6.0/baton-workday-wql-v0.6.0-darwin-amd64.zip"
+      sha256 "b3c4bfa14f858e8252f3df513d4c343ad40d1d98820862aefb343b93fe69a000"
 
       def install
         bin.install "baton-workday-wql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.5.0/baton-workday-wql-v0.5.0-darwin-arm64.zip"
-      sha256 "c03cc051704bc11fe11b46e8d2cfad9f96173a76e478c0157eed40f03672dc3f"
+      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.6.0/baton-workday-wql-v0.6.0-darwin-arm64.zip"
+      sha256 "534229e801c705860e2c8a47024abe007ec7edc86c6f96a54f082918c19d900d"
 
       def install
         bin.install "baton-workday-wql"
@@ -28,15 +28,15 @@ class BatonWorkdayWql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.5.0/baton-workday-wql-v0.5.0-linux-amd64.tar.gz"
-      sha256 "2cd80c19f2850c8f9024ae50e58f2b90ab88030c0ae52afbc0fe77c1d5d3df6d"
+      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.6.0/baton-workday-wql-v0.6.0-linux-amd64.tar.gz"
+      sha256 "91c9cf96047527abcd162a4d8e5f98df3e4f110b623acbe66ba1dca4bf62c3e2"
       def install
         bin.install "baton-workday-wql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.5.0/baton-workday-wql-v0.5.0-linux-arm64.tar.gz"
-      sha256 "553af47b464853337f43074c6747989fc8534e67b55ca7a12923ec41e2181020"
+      url "https://github.com/ConductorOne/baton-workday-wql/releases/download/v0.6.0/baton-workday-wql-v0.6.0-linux-arm64.tar.gz"
+      sha256 "a066504248950a4f31da77665f322d8e0b7b9204449043f9af7ebdfcd59a72aa"
       def install
         bin.install "baton-workday-wql"
       end
