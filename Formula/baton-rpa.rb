@@ -5,20 +5,20 @@
 class BatonRpa < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.0.10"
+  version "0.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.0.10/baton-rpa-v0.0.10-darwin-amd64.zip"
-      sha256 "5608476e1305fdd886142eff942a2350bbc9375045fa6650ac9e079f22433378"
+      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.1.0/baton-rpa-v0.1.0-darwin-amd64.zip"
+      sha256 "bf5cc48d7758478c5742fa9512238c89fd56a4dcfb83cd8bf8d4aa9ca384ff41"
 
       def install
         bin.install "baton-rpa"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.0.10/baton-rpa-v0.0.10-darwin-arm64.zip"
-      sha256 "5d9692bcef0f29e64977fbea71aa8b87b452e752098b680ca9452a744ad7f23c"
+      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.1.0/baton-rpa-v0.1.0-darwin-arm64.zip"
+      sha256 "7bed4524200d358558b026e389f03396c3df20e079d671bf774e3a3ee0a8c401"
 
       def install
         bin.install "baton-rpa"
@@ -28,15 +28,15 @@ class BatonRpa < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.0.10/baton-rpa-v0.0.10-linux-amd64.tar.gz"
-      sha256 "7012faef4698389c6243c453333f956d6e76513b9eed411fc8bfed70854fcecc"
+      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.1.0/baton-rpa-v0.1.0-linux-amd64.tar.gz"
+      sha256 "57dbcaad6934b7b9f7a18c6f9f6f793ba4c0c31981c0ae8b9c0162de311b5b7f"
       def install
         bin.install "baton-rpa"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.0.10/baton-rpa-v0.0.10-linux-arm64.tar.gz"
-      sha256 "7314fa8bf2118633a89482159193f68b2cd83e5ea9897ba2aa7837008071bfa2"
+      url "https://github.com/ConductorOne/baton-rpa/releases/download/v0.1.0/baton-rpa-v0.1.0-linux-arm64.tar.gz"
+      sha256 "bec99bde0fb0f65f83bda3f03cd8fbddd2fa9ced2330bb8dfa17e7ab819f4619"
       def install
         bin.install "baton-rpa"
       end
