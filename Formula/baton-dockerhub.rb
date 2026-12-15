@@ -5,20 +5,20 @@
 class BatonDockerhub < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.2.0/baton-dockerhub-v0.2.0-darwin-amd64.zip"
-      sha256 "4842095203a4b24797ebc4805fc998d6fdfccc123a30e98977343c33ef52891a"
+      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.3.0/baton-dockerhub-v0.3.0-darwin-amd64.zip"
+      sha256 "02662b526f1098f6d3eeda8286f2d5a6b33a334553dfe27a775962fcfa87b987"
 
       def install
         bin.install "baton-dockerhub"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.2.0/baton-dockerhub-v0.2.0-darwin-arm64.zip"
-      sha256 "3a7e1657eb33dc8424eacb627bc00de7aac7949a490f4031b95783ab7f07168d"
+      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.3.0/baton-dockerhub-v0.3.0-darwin-arm64.zip"
+      sha256 "77c0c39f97ccaf236a3a0887621e05a9ec152c2f1215edbb326d8104de421fe6"
 
       def install
         bin.install "baton-dockerhub"
@@ -28,15 +28,15 @@ class BatonDockerhub < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.2.0/baton-dockerhub-v0.2.0-linux-amd64.tar.gz"
-      sha256 "fd4720ff4a83538f341644b1d2559eca75903a091de2b867c7515cab15428187"
+      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.3.0/baton-dockerhub-v0.3.0-linux-amd64.tar.gz"
+      sha256 "17352fd4fabfcb727433666476c061943b700f3bd3acbda0147d1830c1100e66"
       def install
         bin.install "baton-dockerhub"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.2.0/baton-dockerhub-v0.2.0-linux-arm64.tar.gz"
-      sha256 "63c9b998958442e8985436c9c8e54df9a6821d53927e64b5997caad1c305243e"
+      url "https://github.com/ConductorOne/baton-dockerhub/releases/download/v0.3.0/baton-dockerhub-v0.3.0-linux-arm64.tar.gz"
+      sha256 "1e020d2e1d563d47e69c846becc6711afec1e72bbb26731fe9c1e601bdfbf644"
       def install
         bin.install "baton-dockerhub"
       end
