@@ -5,20 +5,20 @@
 class BatonBlackline < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.5.0/baton-blackline-v0.5.0-darwin-amd64.zip"
-      sha256 "4d99b1299c2136da39ddf511fa607c5244a3933504b953c5545bec948aada459"
+      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.6.0/baton-blackline-v0.6.0-darwin-amd64.zip"
+      sha256 "23e3dcca358ce86460cdf260c2b7dc10658dfea0696e956a69b0651a2432763c"
 
       def install
         bin.install "baton-blackline"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.5.0/baton-blackline-v0.5.0-darwin-arm64.zip"
-      sha256 "036fc704844bda937822e14dcef73b56b6179a4c836aab307721f4e344f44b8e"
+      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.6.0/baton-blackline-v0.6.0-darwin-arm64.zip"
+      sha256 "387b6864c05ef36d1d38e40ee9fc56c79da847293c936a77808c2518e9889174"
 
       def install
         bin.install "baton-blackline"
@@ -28,15 +28,15 @@ class BatonBlackline < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.5.0/baton-blackline-v0.5.0-linux-amd64.tar.gz"
-      sha256 "7cda2484afe4fcf96c5b662b49395698c19526028bec2d87a61ea659551dbebd"
+      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.6.0/baton-blackline-v0.6.0-linux-amd64.tar.gz"
+      sha256 "fc25f8d61b29d8349480cbdcf04127b4595190e14260267bac98e4b22a9a461c"
       def install
         bin.install "baton-blackline"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.5.0/baton-blackline-v0.5.0-linux-arm64.tar.gz"
-      sha256 "6e9c75f63203739a3cf6f1567e1064e2132ac1bcf81ce516f9359e7b9930dc73"
+      url "https://github.com/ConductorOne/baton-blackline/releases/download/v0.6.0/baton-blackline-v0.6.0-linux-arm64.tar.gz"
+      sha256 "66331b16e67d887e4d18914d990f3b32dd8722da44776f0fb5833811ed15fcf9"
       def install
         bin.install "baton-blackline"
       end
