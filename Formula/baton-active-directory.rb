@@ -5,20 +5,20 @@
 class BatonActiveDirectory < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.6.1"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.6.1/baton-active-directory-v0.6.1-darwin-amd64.zip"
-      sha256 "162e59f96cb682676dd459e52f0dadd9d9edb6c6a3f70eaafcfd80a2da46a53d"
+      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.7.0/baton-active-directory-v0.7.0-darwin-amd64.zip"
+      sha256 "24de1a8659652a7f288d7c96ae2087545f0020cb16bb3a9031ded7018954c906"
 
       def install
         bin.install "baton-active-directory"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.6.1/baton-active-directory-v0.6.1-darwin-arm64.zip"
-      sha256 "bcc557e3467989bbb6bdfe78ab69dc18c0d7f792c585782c168cec5b188a159a"
+      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.7.0/baton-active-directory-v0.7.0-darwin-arm64.zip"
+      sha256 "b4120b0594dd1638e2b8d9f499bb9ec927ae73e594257e8208108c2932d63f38"
 
       def install
         bin.install "baton-active-directory"
@@ -28,15 +28,15 @@ class BatonActiveDirectory < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.6.1/baton-active-directory-v0.6.1-linux-amd64.tar.gz"
-      sha256 "53a0a82959850bfaab648e95f8be8ca424764ae231014c799ed02df73d8fa15f"
+      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.7.0/baton-active-directory-v0.7.0-linux-amd64.tar.gz"
+      sha256 "c4947cf63f6b153881e7a844a18b72cd0428247b49be9c372d73bf2ff1bfe7e4"
       def install
         bin.install "baton-active-directory"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.6.1/baton-active-directory-v0.6.1-linux-arm64.tar.gz"
-      sha256 "42dc5601c967e4f23ba2e0b7a482935ca544f2aca22545d055409e5ae7f80801"
+      url "https://github.com/ConductorOne/baton-active-directory/releases/download/v0.7.0/baton-active-directory-v0.7.0-linux-arm64.tar.gz"
+      sha256 "d52caf935299d9818a4ad5598241dacc6e6432c99001a5776fbd333aaafae33a"
       def install
         bin.install "baton-active-directory"
       end
