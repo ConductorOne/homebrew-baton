@@ -5,20 +5,20 @@
 class BatonTerraformCloud < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.3.0/baton-terraform-cloud-v0.3.0-darwin-amd64.zip"
-      sha256 "9626c4f3c07611e272a8b57db719526cfcf4885d488e697ecceda6bce2d68549"
+      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.4.0/baton-terraform-cloud-v0.4.0-darwin-amd64.zip"
+      sha256 "6cdb5278f25a4ade5b35edc0d1ad7afeb9b1f1ceb88b1571540e284b7e69707b"
 
       def install
         bin.install "baton-terraform-cloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.3.0/baton-terraform-cloud-v0.3.0-darwin-arm64.zip"
-      sha256 "c693da10210b371316f714448d352badef73afe50314ca89aa37ab9a0a104e02"
+      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.4.0/baton-terraform-cloud-v0.4.0-darwin-arm64.zip"
+      sha256 "1315dde1af0e4f60c900d85ee70673c95cf477353165c6ff56e27315d5c1e6be"
 
       def install
         bin.install "baton-terraform-cloud"
@@ -28,15 +28,15 @@ class BatonTerraformCloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.3.0/baton-terraform-cloud-v0.3.0-linux-amd64.tar.gz"
-      sha256 "4b67ddc4f2b58c0aac233c1c5b5de20421b814bae0b2cad65fa44ece95ad4546"
+      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.4.0/baton-terraform-cloud-v0.4.0-linux-amd64.tar.gz"
+      sha256 "f8377cea5402a61fd3f7e2c3ab20a1742d30ead2dc40f04fdd805c4b8c59d295"
       def install
         bin.install "baton-terraform-cloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.3.0/baton-terraform-cloud-v0.3.0-linux-arm64.tar.gz"
-      sha256 "58b1ae2531a0963919dd2b94bdd15d33c6e2c57a9d22f0e3affc0c169d688140"
+      url "https://github.com/ConductorOne/baton-terraform-cloud/releases/download/v0.4.0/baton-terraform-cloud-v0.4.0-linux-arm64.tar.gz"
+      sha256 "fda5e39d957e708fe92ffc7420d26ddd4872027416556f63fe3ef0af05178941"
       def install
         bin.install "baton-terraform-cloud"
       end
