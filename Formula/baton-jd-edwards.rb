@@ -5,20 +5,20 @@
 class BatonJdEdwards < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.2.0/baton-jd-edwards-v0.2.0-darwin-amd64.zip"
-      sha256 "f36845ebdfb5ab24849963593be18504fed6d4b9dadefeba7192393adfa7456d"
+      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.3.0/baton-jd-edwards-v0.3.0-darwin-amd64.zip"
+      sha256 "0658114859562982f8f3badbe286d16e1d6a611b8b119c308e45d33bc5a82896"
 
       def install
         bin.install "baton-jd-edwards"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.2.0/baton-jd-edwards-v0.2.0-darwin-arm64.zip"
-      sha256 "aeecc467e733e533464d6e7be323b27f4b37ae82deba92e7fd6ee208bf875b02"
+      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.3.0/baton-jd-edwards-v0.3.0-darwin-arm64.zip"
+      sha256 "c7921c3bc6faf882ee5acd7143b0f7b9a6f2f7fc3d53c212f75f3de35daab570"
 
       def install
         bin.install "baton-jd-edwards"
@@ -28,15 +28,15 @@ class BatonJdEdwards < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.2.0/baton-jd-edwards-v0.2.0-linux-amd64.tar.gz"
-      sha256 "9e8cc44968be0892b59b3ae57aaf6ea1b258cc11a2fe7d26ac496c847d2ad292"
+      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.3.0/baton-jd-edwards-v0.3.0-linux-amd64.tar.gz"
+      sha256 "eb2345220cdf63ec45bd5698ef7652d320ca0fef0ea90882e2160930ba7633f7"
       def install
         bin.install "baton-jd-edwards"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.2.0/baton-jd-edwards-v0.2.0-linux-arm64.tar.gz"
-      sha256 "b7fdf26584a843837902821c8af162e20d4df45d8d4a1aaab6cf7c6a536f1f51"
+      url "https://github.com/ConductorOne/baton-jd-edwards/releases/download/v0.3.0/baton-jd-edwards-v0.3.0-linux-arm64.tar.gz"
+      sha256 "7c8b2b97ad71aa7c00ba09fd513d06e5a9d17c44e4815fc04c273b45c74219e2"
       def install
         bin.install "baton-jd-edwards"
       end
