@@ -5,20 +5,20 @@
 class PlaidLint < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "1.0.0-rc.26"
+  version "1.0.0-rc.27"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.26/plaid-lint-v1.0.0-rc.26-darwin-amd64.zip"
-      sha256 "47834c966f8f02246d51226249bfeaf6b2746ca5b5ab3a5a09d81ba32f99416e"
+      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.27/plaid-lint-v1.0.0-rc.27-darwin-amd64.zip"
+      sha256 "e264269e534e436189f5bae943c2269a4e01ce7195cc8a553646c66d0649d206"
 
       def install
         bin.install "plaid-lint"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.26/plaid-lint-v1.0.0-rc.26-darwin-arm64.zip"
-      sha256 "918c788002b6d52d962b9f7ea3d6153d5617b94e8fb193de0e734fa3dc223db8"
+      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.27/plaid-lint-v1.0.0-rc.27-darwin-arm64.zip"
+      sha256 "06ae4d7d5d13936ff973cf7ac61928e4e5fb77e13ed583a018e84fc686e48579"
 
       def install
         bin.install "plaid-lint"
@@ -27,24 +27,18 @@ class PlaidLint < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.26/plaid-lint-v1.0.0-rc.26-linux-amd64.tar.gz"
-        sha256 "598d2c2bec172e709c4d75d394b03fc30d42b7247fa43c532eb70fdaf4eb7523"
-
-        def install
-          bin.install "plaid-lint"
-        end
+    if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
+      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.27/plaid-lint-v1.0.0-rc.27-linux-amd64.tar.gz"
+      sha256 "0aef5fe6536cdac6aaee244531d97b01861430495c3477a3d0c02b9fbab6cb52"
+      def install
+        bin.install "plaid-lint"
       end
     end
-    if Hardware::CPU.arm?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.26/plaid-lint-v1.0.0-rc.26-linux-arm64.tar.gz"
-        sha256 "83eebfe675868c24134783b95a13c13084975943c73791019f8da2e4718f3c50"
-
-        def install
-          bin.install "plaid-lint"
-        end
+    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
+      url "https://github.com/ConductorOne/plaid-lint/releases/download/v1.0.0-rc.27/plaid-lint-v1.0.0-rc.27-linux-arm64.tar.gz"
+      sha256 "67fc94049775455094031e140934a5d6c5b9a0a397612c686bfc02fb79146654"
+      def install
+        bin.install "plaid-lint"
       end
     end
   end
