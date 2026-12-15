@@ -5,20 +5,20 @@
 class BatonSentinelOne < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.2.0/baton-sentinel-one-v0.2.0-darwin-amd64.zip"
-      sha256 "778dac3090b3296ba316cfd2f3405cd4d78f328a63a3b285155b499b6134d183"
+      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.3.0/baton-sentinel-one-v0.3.0-darwin-amd64.zip"
+      sha256 "6d6d907ab6ac3e6b1c43bbf51be975cf5d58844fa4992d6adcddd102f01ee400"
 
       def install
         bin.install "baton-sentinel-one"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.2.0/baton-sentinel-one-v0.2.0-darwin-arm64.zip"
-      sha256 "24ced0128ba8166505216d1840244cd8951a986a43599a2df6f57db465f26614"
+      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.3.0/baton-sentinel-one-v0.3.0-darwin-arm64.zip"
+      sha256 "108943050fc85bd15b4311b942e217b01672c9fe3c321f84ae51446cd925d469"
 
       def install
         bin.install "baton-sentinel-one"
@@ -28,15 +28,15 @@ class BatonSentinelOne < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.2.0/baton-sentinel-one-v0.2.0-linux-amd64.tar.gz"
-      sha256 "4f9740d333290cf18f60871cc78f1454d540d110f297aa459cb4eede31df3504"
+      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.3.0/baton-sentinel-one-v0.3.0-linux-amd64.tar.gz"
+      sha256 "f003b932f2f9254c3266b8b4d30f68c0d07357d08e31b14804ecbca000232409"
       def install
         bin.install "baton-sentinel-one"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.2.0/baton-sentinel-one-v0.2.0-linux-arm64.tar.gz"
-      sha256 "552cc4500d7c4f48145b1fdf2d9ea8b740a3d9343fc7cb40cc259e75d128bbc7"
+      url "https://github.com/ConductorOne/baton-sentinel-one/releases/download/v0.3.0/baton-sentinel-one-v0.3.0-linux-arm64.tar.gz"
+      sha256 "946ea6068da2719cf3a010faa92c9ae89faa031ea75b4cd10a7fd11535da9e8d"
       def install
         bin.install "baton-sentinel-one"
       end
