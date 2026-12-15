@@ -5,20 +5,20 @@
 class BatonSeismic < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.2.0/baton-seismic-v0.2.0-darwin-amd64.zip"
-      sha256 "f4a6ef0841c28da8e1c10b8ea0e0a1c613c8711f8667a6dbcc53e1b5286340df"
+      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.3.0/baton-seismic-v0.3.0-darwin-amd64.zip"
+      sha256 "cea84f18d8837b467ff27bfa6ecef67dabb1723f5dd5d9286eca1cbfe731581f"
 
       def install
         bin.install "baton-seismic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.2.0/baton-seismic-v0.2.0-darwin-arm64.zip"
-      sha256 "ffa27c14fa8b83003a4e04f9e3769b4df35e7b4bb1c51d8bcc2a93d7bd143a34"
+      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.3.0/baton-seismic-v0.3.0-darwin-arm64.zip"
+      sha256 "0121c56955d7bf3c1607341924d61580500331733d6a50b312ff67bfbdfb200e"
 
       def install
         bin.install "baton-seismic"
@@ -28,15 +28,15 @@ class BatonSeismic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.2.0/baton-seismic-v0.2.0-linux-amd64.tar.gz"
-      sha256 "c00e83ed98590c7d09cafdd95bbca961d4518ea1a0d5e3eecc1030ea23113cdb"
+      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.3.0/baton-seismic-v0.3.0-linux-amd64.tar.gz"
+      sha256 "207d70270776abceaaa016830a0497cf22707128e13f88e64c56ab549e292f23"
       def install
         bin.install "baton-seismic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.2.0/baton-seismic-v0.2.0-linux-arm64.tar.gz"
-      sha256 "70e4f46e23e735d79d1b8ab95341d7c50e50bfa0c842d6975a22d6a9bbee70f4"
+      url "https://github.com/ConductorOne/baton-seismic/releases/download/v0.3.0/baton-seismic-v0.3.0-linux-arm64.tar.gz"
+      sha256 "ac249e8fc46c1b6b2930f9a1f2d296feaff3f27f33a0c8d773b7cb46b1228511"
       def install
         bin.install "baton-seismic"
       end
