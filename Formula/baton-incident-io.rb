@@ -5,20 +5,20 @@
 class BatonIncidentIo < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.4.0/baton-incident-io-v0.4.0-darwin-amd64.zip"
-      sha256 "8b6de403b118c2bb88b47f7e9c054fbcf8860e4cfea8a75f138aec16decc31a8"
+      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.5.0/baton-incident-io-v0.5.0-darwin-amd64.zip"
+      sha256 "8e8d541eecc584e88e697346e9dcf2c5f398e03b92a7917881d8b87e5880187d"
 
       def install
         bin.install "baton-incident-io"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.4.0/baton-incident-io-v0.4.0-darwin-arm64.zip"
-      sha256 "eec7ab510ef887af8fad496d5f5bf6e4152dc93417b872a9502fe73d91e1060c"
+      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.5.0/baton-incident-io-v0.5.0-darwin-arm64.zip"
+      sha256 "6b44b19255b4830bcb153207b101f4680203412cbb5084e3571b3569f880e23e"
 
       def install
         bin.install "baton-incident-io"
@@ -28,15 +28,15 @@ class BatonIncidentIo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.4.0/baton-incident-io-v0.4.0-linux-amd64.tar.gz"
-      sha256 "ff94121324a65d4f412f212425d34c7770ebb1fe648c16f9be3607f2b4e4b294"
+      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.5.0/baton-incident-io-v0.5.0-linux-amd64.tar.gz"
+      sha256 "fb856d1e7e100ab923dfe3a898b33f3ba4867d414f2df2b04b62c69e051e18b5"
       def install
         bin.install "baton-incident-io"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.4.0/baton-incident-io-v0.4.0-linux-arm64.tar.gz"
-      sha256 "a2354d2fe1e466d0955821877bd92a954279da68fb4b207fafe098bfdd903183"
+      url "https://github.com/ConductorOne/baton-incident-io/releases/download/v0.5.0/baton-incident-io-v0.5.0-linux-arm64.tar.gz"
+      sha256 "219554c4e18106c0b85b8914731855156bc9d2457ca814bfe49e536f604acd1b"
       def install
         bin.install "baton-incident-io"
       end
