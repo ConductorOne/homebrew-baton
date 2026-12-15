@@ -5,20 +5,20 @@
 class BatonCloudflareZeroTrust < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.2"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.3.2/baton-cloudflare-zero-trust-v0.3.2-darwin-amd64.zip"
-      sha256 "cadf14107068cf52892cf9a2e9285bd93ded0908919683ec91885998f28377e7"
+      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.4.0/baton-cloudflare-zero-trust-v0.4.0-darwin-amd64.zip"
+      sha256 "6f8d315d864592f683ee828315fef77e5d0e7d28705196fe5f96d9a9e4b81bf5"
 
       def install
         bin.install "baton-cloudflare-zero-trust"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.3.2/baton-cloudflare-zero-trust-v0.3.2-darwin-arm64.zip"
-      sha256 "f0991e1d81c16c6fa66f51d40bf679f7308889126e91d6e892e0d9f231a86232"
+      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.4.0/baton-cloudflare-zero-trust-v0.4.0-darwin-arm64.zip"
+      sha256 "71d19490cc7f09b325ede627cd605b57d640f130dcff2779c406178e193894d9"
 
       def install
         bin.install "baton-cloudflare-zero-trust"
@@ -28,15 +28,15 @@ class BatonCloudflareZeroTrust < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.3.2/baton-cloudflare-zero-trust-v0.3.2-linux-amd64.tar.gz"
-      sha256 "a3ba54f74f6e70ff4c832ef5f6f6c3707aeaed258cb7aed224de2958830c4d9b"
+      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.4.0/baton-cloudflare-zero-trust-v0.4.0-linux-amd64.tar.gz"
+      sha256 "dd71e020c7ddd2c72ac9bf2eed0e6a910221dcfbdad942f1262da792274a90b0"
       def install
         bin.install "baton-cloudflare-zero-trust"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.3.2/baton-cloudflare-zero-trust-v0.3.2-linux-arm64.tar.gz"
-      sha256 "6348a8ce1c0f9582982af03a9f962681f726abcff9ec41e14a804034c1455abc"
+      url "https://github.com/ConductorOne/baton-cloudflare-zero-trust/releases/download/v0.4.0/baton-cloudflare-zero-trust-v0.4.0-linux-arm64.tar.gz"
+      sha256 "6e017c059085113d646684dc98fb2f79915134997c63e87aab883728b65a8649"
       def install
         bin.install "baton-cloudflare-zero-trust"
       end
