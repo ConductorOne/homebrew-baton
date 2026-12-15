@@ -5,20 +5,20 @@
 class BatonPanorama < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.2.0/baton-panorama-v0.2.0-darwin-amd64.zip"
-      sha256 "36b1fb7aeeaae6a82c5577332c9eea0188655483accf1b3b9120c7c2cabe8b13"
+      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.3.0/baton-panorama-v0.3.0-darwin-amd64.zip"
+      sha256 "5b5e638c45a6e0a58652f7e0cea748c0cf562201cf9890c8a77d143c9643ea24"
 
       def install
         bin.install "baton-panorama"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.2.0/baton-panorama-v0.2.0-darwin-arm64.zip"
-      sha256 "88ee758eb1718b523b5bdf213482e1316d49c66d4f6df42b1305028e50b5fa0a"
+      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.3.0/baton-panorama-v0.3.0-darwin-arm64.zip"
+      sha256 "c5a74805d72dcffbe894e2538fc9b27f2eaa0a30efecada2c072b239bc92c838"
 
       def install
         bin.install "baton-panorama"
@@ -28,15 +28,15 @@ class BatonPanorama < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.2.0/baton-panorama-v0.2.0-linux-amd64.tar.gz"
-      sha256 "605870e3afc7fe7993ab36be22daa88f2b1b4bb47a4c22d144cf04bc35d6a53a"
+      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.3.0/baton-panorama-v0.3.0-linux-amd64.tar.gz"
+      sha256 "d2b985140881e9b3a51fa4c5f01dd2239de808adbed20ae38bcf2fdbad6c224e"
       def install
         bin.install "baton-panorama"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.2.0/baton-panorama-v0.2.0-linux-arm64.tar.gz"
-      sha256 "24315a94efccf4af35419d990b9d11fb3dbdf0655061fa744449b28c6fb75ff5"
+      url "https://github.com/ConductorOne/baton-panorama/releases/download/v0.3.0/baton-panorama-v0.3.0-linux-arm64.tar.gz"
+      sha256 "be56b11429f649b60232ee22fcaa062e1218f3ef06720e06b0340a6d0b22c95e"
       def install
         bin.install "baton-panorama"
       end
