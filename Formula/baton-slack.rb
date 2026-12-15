@@ -5,20 +5,20 @@
 class BatonSlack < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.3.0/baton-slack-v0.3.0-darwin-amd64.zip"
-      sha256 "6357652b3ee57ad269dca69d8d17277b798d12b40713824bebabccb43af39b73"
+      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.4.0/baton-slack-v0.4.0-darwin-amd64.zip"
+      sha256 "5e84c77af6674e5b0c19eb384919d37eef69e13bfbca9d7d4bb6a6b916fd5d3f"
 
       def install
         bin.install "baton-slack"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.3.0/baton-slack-v0.3.0-darwin-arm64.zip"
-      sha256 "236a0a467d6860a70a8130ef6cacb5bf84d9d2232338cb91f0fd6860e948739f"
+      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.4.0/baton-slack-v0.4.0-darwin-arm64.zip"
+      sha256 "3e10bf6cf55276f1a6a192bf9ec98f861ba4230e8a5735b40a5073a0dc60a1d4"
 
       def install
         bin.install "baton-slack"
@@ -28,15 +28,15 @@ class BatonSlack < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.3.0/baton-slack-v0.3.0-linux-amd64.tar.gz"
-      sha256 "25a5b09578de0b9b81c4de81793a8fe883596bc26e3897fff9f690da6a1fd4f8"
+      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.4.0/baton-slack-v0.4.0-linux-amd64.tar.gz"
+      sha256 "e78922e028492f7e3fd01f352bb22110f0610a67ad0bde93f303fa17c4f4551b"
       def install
         bin.install "baton-slack"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.3.0/baton-slack-v0.3.0-linux-arm64.tar.gz"
-      sha256 "c10ccc8a0c47ade5ca4d92d60d12fd7d178741918b094de5ac06103a2fb37ae0"
+      url "https://github.com/ConductorOne/baton-slack/releases/download/v0.4.0/baton-slack-v0.4.0-linux-arm64.tar.gz"
+      sha256 "4639af2195af2c58a4a120eb101835f9bc13d65c510814a1b1ee8c9099101c58"
       def install
         bin.install "baton-slack"
       end
