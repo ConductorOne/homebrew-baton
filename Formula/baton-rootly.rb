@@ -5,20 +5,20 @@
 class BatonRootly < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.4.0/baton-rootly-v0.4.0-darwin-amd64.zip"
-      sha256 "08804b658d6bdf39598b1039269120d2787bccce9c3e0f9da6bd08ed5d3b8117"
+      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.5.0/baton-rootly-v0.5.0-darwin-amd64.zip"
+      sha256 "9b7c2d225d60f61a3df27f38497079ba5fa3034b98abf95a50033c2d6669e14f"
 
       def install
         bin.install "baton-rootly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.4.0/baton-rootly-v0.4.0-darwin-arm64.zip"
-      sha256 "b841c7955108b3c6792a0e5b7a5527cb9ab9a68233e0e67f644aa0ff67283cb1"
+      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.5.0/baton-rootly-v0.5.0-darwin-arm64.zip"
+      sha256 "1ce481b52061dbdae9c805e860e2cab0d68d410917bbb648ecc4bc643bd328fb"
 
       def install
         bin.install "baton-rootly"
@@ -28,15 +28,15 @@ class BatonRootly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.4.0/baton-rootly-v0.4.0-linux-amd64.tar.gz"
-      sha256 "4f881638f5a697a7e4342a01b911bdf9fde3de98191a5ad2be99f90aeac3d617"
+      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.5.0/baton-rootly-v0.5.0-linux-amd64.tar.gz"
+      sha256 "4fda9f437652b6bafdea04209e28c9c8c32a6db9128cf484b77979a02e6f94e5"
       def install
         bin.install "baton-rootly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.4.0/baton-rootly-v0.4.0-linux-arm64.tar.gz"
-      sha256 "b77e8bf885a5981f9511bdfbc8839575722dcfe12ccf054d89395c6f98cf6227"
+      url "https://github.com/ConductorOne/baton-rootly/releases/download/v0.5.0/baton-rootly-v0.5.0-linux-arm64.tar.gz"
+      sha256 "018ab2e0a22bf8a127478c32022a61cdc1055b9539c0f46d45d90234521aa662"
       def install
         bin.install "baton-rootly"
       end
