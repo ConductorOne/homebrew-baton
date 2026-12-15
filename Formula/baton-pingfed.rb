@@ -5,20 +5,20 @@
 class BatonPingfed < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.3.0/baton-pingfed-v0.3.0-darwin-amd64.zip"
-      sha256 "7e20c7019268538f4b14d240e52e6480e510eb2ea5e55a05442a010ae574127a"
+      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.4.0/baton-pingfed-v0.4.0-darwin-amd64.zip"
+      sha256 "7ab965edd61c3d040c3f87889d8a1c2fa9b2a581bb397bcf1166ddd7c2f83c60"
 
       def install
         bin.install "baton-pingfed"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.3.0/baton-pingfed-v0.3.0-darwin-arm64.zip"
-      sha256 "e86fafdf83a02bfe0c68958ef38c0d0add13f1c9a86d8e1d07e812455efdd983"
+      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.4.0/baton-pingfed-v0.4.0-darwin-arm64.zip"
+      sha256 "8248549843eee4a1bb91f480592b32114de6267c9e000de52a7da02b9aba547b"
 
       def install
         bin.install "baton-pingfed"
@@ -28,15 +28,15 @@ class BatonPingfed < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.3.0/baton-pingfed-v0.3.0-linux-amd64.tar.gz"
-      sha256 "ef80ff6cd6f1bc3976e5f35464e65ac9c94b49bc4c2b745eed9608fda0c804e9"
+      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.4.0/baton-pingfed-v0.4.0-linux-amd64.tar.gz"
+      sha256 "8cf7f40474f71b18fb066ade6fdd4956c9b9fee23270ecb23b8624d6ebb29051"
       def install
         bin.install "baton-pingfed"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.3.0/baton-pingfed-v0.3.0-linux-arm64.tar.gz"
-      sha256 "e0169e58ddc102106d8b922a95f1e361526ab71a7fab90a5bd1f12b823b42ad5"
+      url "https://github.com/ConductorOne/baton-pingfed/releases/download/v0.4.0/baton-pingfed-v0.4.0-linux-arm64.tar.gz"
+      sha256 "a6ad1a40ae12ac3e5658b51c5301cce7a0a5bc77de653d827e0b4bbcd49e7e79"
       def install
         bin.install "baton-pingfed"
       end
