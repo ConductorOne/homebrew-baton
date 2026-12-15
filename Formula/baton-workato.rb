@@ -5,20 +5,20 @@
 class BatonWorkato < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.5.0/baton-workato-v0.5.0-darwin-amd64.zip"
-      sha256 "2df94132281c28926258b331d199a3fe8b8c9fe7da3ee79905e2ffe4c8009e51"
+      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.6.0/baton-workato-v0.6.0-darwin-amd64.zip"
+      sha256 "6fe2d12d870b13ec59e4a9654272fd609e1a8b230365d48a9a1adadbfd69181c"
 
       def install
         bin.install "baton-workato"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.5.0/baton-workato-v0.5.0-darwin-arm64.zip"
-      sha256 "248df83bc46bb2a3dde2ea0b1b322a1cd6c1ebd98fd7404fd88a75f02e8e0c84"
+      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.6.0/baton-workato-v0.6.0-darwin-arm64.zip"
+      sha256 "16658c352d55f424c147d82aaf1d83ab9529dfc988a76a00a248a6a3960af52b"
 
       def install
         bin.install "baton-workato"
@@ -28,15 +28,15 @@ class BatonWorkato < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.5.0/baton-workato-v0.5.0-linux-amd64.tar.gz"
-      sha256 "4692797f2b4cbf38b6507440d313a368a07a2451fd32b08934946fd13b0b91f9"
+      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.6.0/baton-workato-v0.6.0-linux-amd64.tar.gz"
+      sha256 "9e7181081adbc662586a5d7c984be44a524ec65b9c6675247225ee301c37c69b"
       def install
         bin.install "baton-workato"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.5.0/baton-workato-v0.5.0-linux-arm64.tar.gz"
-      sha256 "58f4a423cf6de887459f9dda1b07afa83ed434d0eb661139085fc95c01a6dfa6"
+      url "https://github.com/ConductorOne/baton-workato/releases/download/v0.6.0/baton-workato-v0.6.0-linux-arm64.tar.gz"
+      sha256 "1acb9e07fdb7adca54d14641d196720b018bce50c29e4cc735330d76ea010991"
       def install
         bin.install "baton-workato"
       end
