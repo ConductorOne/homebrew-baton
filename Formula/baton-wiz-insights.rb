@@ -5,20 +5,20 @@
 class BatonWizInsights < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.2.0/baton-wiz-insights-v0.2.0-darwin-amd64.zip"
-      sha256 "9633f3278ac8a164149dfae784256f5490c8a874dd8bfc18356b3b5e1795cbb4"
+      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.3.0/baton-wiz-insights-v0.3.0-darwin-amd64.zip"
+      sha256 "fbdaa3348c0c93075f8b543281e18526cf78a64efd9d690db551223e5c1ed3ee"
 
       def install
         bin.install "baton-wiz-insights"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.2.0/baton-wiz-insights-v0.2.0-darwin-arm64.zip"
-      sha256 "aac98835e8487269437fd3655c8a295a6254828a20a11a170307e412ff32be0d"
+      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.3.0/baton-wiz-insights-v0.3.0-darwin-arm64.zip"
+      sha256 "795f22c261fd475cdbba118bbaa8896d8bacc96cee2733854ede940ebbee3589"
 
       def install
         bin.install "baton-wiz-insights"
@@ -28,15 +28,15 @@ class BatonWizInsights < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.2.0/baton-wiz-insights-v0.2.0-linux-amd64.tar.gz"
-      sha256 "addc0ea7f07e771e876be9e63f3ed3f61e2fb3eb4826db40b3b0f3a47e8c5194"
+      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.3.0/baton-wiz-insights-v0.3.0-linux-amd64.tar.gz"
+      sha256 "0a30191059840777952bab9919025de21e7f0e1ab2e428ab2e91199caa25c0fa"
       def install
         bin.install "baton-wiz-insights"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.2.0/baton-wiz-insights-v0.2.0-linux-arm64.tar.gz"
-      sha256 "a134cf7d505256e61b485a348f24adec864248d991a86d583f95d07c44945507"
+      url "https://github.com/ConductorOne/baton-wiz-insights/releases/download/v0.3.0/baton-wiz-insights-v0.3.0-linux-arm64.tar.gz"
+      sha256 "46a45829f4a9197e0f916331f4c5feb581e06ecf3bc682837b4eb6526ad90075"
       def install
         bin.install "baton-wiz-insights"
       end
