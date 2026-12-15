@@ -5,20 +5,20 @@
 class BatonCharthop < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.1.0/baton-charthop-v0.1.0-darwin-amd64.zip"
-      sha256 "88d29c908e28cc53861ac9d733434d95650ed18a6928402971b738367763dc81"
+      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.2.0/baton-charthop-v0.2.0-darwin-amd64.zip"
+      sha256 "a489569e022b8b74a5e29369a8dc2685dca3de985bd2d8d8390aebee45a0b195"
 
       def install
         bin.install "baton-charthop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.1.0/baton-charthop-v0.1.0-darwin-arm64.zip"
-      sha256 "e4aa4e2d94afd03680f97e443f1f36a66f7295db62aea0fc7002bbf23d51aed9"
+      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.2.0/baton-charthop-v0.2.0-darwin-arm64.zip"
+      sha256 "0cd205f2cb56ab74b69999a3335b34fe05dbc8690e49f19355a42ac38445326a"
 
       def install
         bin.install "baton-charthop"
@@ -28,15 +28,15 @@ class BatonCharthop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.1.0/baton-charthop-v0.1.0-linux-amd64.tar.gz"
-      sha256 "8b40d0163114ce460e6785482edecd99a9a4596ad381d2587655ac6b5b39dbd5"
+      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.2.0/baton-charthop-v0.2.0-linux-amd64.tar.gz"
+      sha256 "9f30096764e67c246c928ab7cc9d9bc95adecd0e4b2978e790b499d6f8fede06"
       def install
         bin.install "baton-charthop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.1.0/baton-charthop-v0.1.0-linux-arm64.tar.gz"
-      sha256 "8832a9ffcac453d9df3cbe51117b89a3b59dbd2e13716cc0e895fd63b5896866"
+      url "https://github.com/ConductorOne/baton-charthop/releases/download/v0.2.0/baton-charthop-v0.2.0-linux-arm64.tar.gz"
+      sha256 "653c14bbd09021baad36e2b70d2e30e9b6741d251477130f4595139623f127af"
       def install
         bin.install "baton-charthop"
       end
