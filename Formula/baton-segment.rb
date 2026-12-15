@@ -5,20 +5,20 @@
 class BatonSegment < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.4.0/baton-segment-v0.4.0-darwin-amd64.zip"
-      sha256 "930efa25a30898a93c0f8016a3bffa297dbb96fb741b197edd26ecbed89b3eda"
+      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.5.0/baton-segment-v0.5.0-darwin-amd64.zip"
+      sha256 "7319d650b9f46d780900a70202d1e44b3e7defa305d58fa408c64d42b80f6c41"
 
       def install
         bin.install "baton-segment"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.4.0/baton-segment-v0.4.0-darwin-arm64.zip"
-      sha256 "db7ff06862a43b20dd0a33c414b2130a96185ac8578f29e7b6da904b193dfeca"
+      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.5.0/baton-segment-v0.5.0-darwin-arm64.zip"
+      sha256 "85207e59f2671d289ecf764baee13768901855b703a3dad852a00108bf224b98"
 
       def install
         bin.install "baton-segment"
@@ -28,15 +28,15 @@ class BatonSegment < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.4.0/baton-segment-v0.4.0-linux-amd64.tar.gz"
-      sha256 "45312ba06fb857506e4647a072043f5db951a33ef98cb164fe517fe87379e5ea"
+      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.5.0/baton-segment-v0.5.0-linux-amd64.tar.gz"
+      sha256 "f51464341de4a33aeef9f26c5e45b335ee291fbc19d58c73ce0fd106adaa3e7d"
       def install
         bin.install "baton-segment"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.4.0/baton-segment-v0.4.0-linux-arm64.tar.gz"
-      sha256 "3e8ef54efceff700d7a7563d2f1b0d1834341cb2e48cefef75220d253f9e8960"
+      url "https://github.com/ConductorOne/baton-segment/releases/download/v0.5.0/baton-segment-v0.5.0-linux-arm64.tar.gz"
+      sha256 "f4336948d964961a539232aa0aa6f88fd2eb45980dad393a7e3640272587fca2"
       def install
         bin.install "baton-segment"
       end
