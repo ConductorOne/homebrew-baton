@@ -5,20 +5,20 @@
 class BatonOktaCiamWorkforce < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.4.0/baton-okta-ciam-workforce-v0.4.0-darwin-amd64.zip"
-      sha256 "21e396734b8d9339464002e9143d8a79bc38f938fff403cc2f7e7a6becb096ff"
+      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.5.0/baton-okta-ciam-workforce-v0.5.0-darwin-amd64.zip"
+      sha256 "43bd6d124112e2fc5095ec7aac6295e6632b3aa4d36f4ec80d0e6508d84eb15b"
 
       def install
         bin.install "baton-okta-ciam-workforce"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.4.0/baton-okta-ciam-workforce-v0.4.0-darwin-arm64.zip"
-      sha256 "fcbb2627a230861417bb909ffa4863c511220831f42f85148469ba0cade91263"
+      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.5.0/baton-okta-ciam-workforce-v0.5.0-darwin-arm64.zip"
+      sha256 "201cd1061bf5759f37abb185498f7236b6c54e33d2e7b52ec0fc33e00bf2d272"
 
       def install
         bin.install "baton-okta-ciam-workforce"
@@ -28,15 +28,15 @@ class BatonOktaCiamWorkforce < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.4.0/baton-okta-ciam-workforce-v0.4.0-linux-amd64.tar.gz"
-      sha256 "998b082cdf4b30aab9f3ede686628063e40b6deb46bf2b19bad5834bfc9317cd"
+      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.5.0/baton-okta-ciam-workforce-v0.5.0-linux-amd64.tar.gz"
+      sha256 "e69b52368ff049fafbc884883f7ef9245ac03b44b9615468370672e26ee5dd66"
       def install
         bin.install "baton-okta-ciam-workforce"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.4.0/baton-okta-ciam-workforce-v0.4.0-linux-arm64.tar.gz"
-      sha256 "99ec67824916d012a7b21d3f646b9666d6758ec700f6a73d0712ccb01732a6a5"
+      url "https://github.com/ConductorOne/baton-okta-ciam-workforce/releases/download/v0.5.0/baton-okta-ciam-workforce-v0.5.0-linux-arm64.tar.gz"
+      sha256 "81af82a589b59cd400f3c1f098741816d30bd18cfbcb1b001abcc8c6101cd23e"
       def install
         bin.install "baton-okta-ciam-workforce"
       end
