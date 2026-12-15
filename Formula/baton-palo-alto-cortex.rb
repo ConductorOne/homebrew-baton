@@ -5,20 +5,20 @@
 class BatonPaloAltoCortex < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.2.0/baton-palo-alto-cortex-v0.2.0-darwin-amd64.zip"
-      sha256 "68f39267a70c023e633383ab3de2421c4b14d43a85131feee890de9b5f77cc69"
+      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.3.0/baton-palo-alto-cortex-v0.3.0-darwin-amd64.zip"
+      sha256 "20785cbb9dd2a426e386a54990366348c1ea5330a103a53aeeeee0a2951dd127"
 
       def install
         bin.install "baton-palo-alto-cortex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.2.0/baton-palo-alto-cortex-v0.2.0-darwin-arm64.zip"
-      sha256 "9ce2ecbffbbdfd837d3906cf122f1c03edc04f9003f9e5dc9924979c46ce0993"
+      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.3.0/baton-palo-alto-cortex-v0.3.0-darwin-arm64.zip"
+      sha256 "eb326e7e460ed45a67d013191683485bb2208e3aa4a132d53168b53ff8bd5cd4"
 
       def install
         bin.install "baton-palo-alto-cortex"
@@ -28,15 +28,15 @@ class BatonPaloAltoCortex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.2.0/baton-palo-alto-cortex-v0.2.0-linux-amd64.tar.gz"
-      sha256 "e00a3422ff190e74339321a68224917616c227ce25b9ba2e538333e1049f89e1"
+      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.3.0/baton-palo-alto-cortex-v0.3.0-linux-amd64.tar.gz"
+      sha256 "d5832169d9725df9dd3c74225777cf90266057b1a3ce61fdc7e559ea70c3693c"
       def install
         bin.install "baton-palo-alto-cortex"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.2.0/baton-palo-alto-cortex-v0.2.0-linux-arm64.tar.gz"
-      sha256 "da8a3034e635c3df50b4e7fb98add6b2d35405531a771344e5df9ab31ac2f892"
+      url "https://github.com/ConductorOne/baton-palo-alto-cortex/releases/download/v0.3.0/baton-palo-alto-cortex-v0.3.0-linux-arm64.tar.gz"
+      sha256 "0f382b73dde1836cb736143e504e3b953c99253a3f7759e9b315d994558d547f"
       def install
         bin.install "baton-palo-alto-cortex"
       end
