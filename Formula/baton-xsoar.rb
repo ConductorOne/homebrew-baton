@@ -5,20 +5,20 @@
 class BatonXsoar < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.2.0/baton-xsoar-v0.2.0-darwin-amd64.zip"
-      sha256 "ef14b2d0e23f2ff752dc62fc932e8882a243022de4175dadd4a8a225dda34023"
+      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.3.0/baton-xsoar-v0.3.0-darwin-amd64.zip"
+      sha256 "05f3d6ad5a9280ab5849c1c64ccb4445fcdabfe02ebf0ce27898e74fd225318a"
 
       def install
         bin.install "baton-xsoar"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.2.0/baton-xsoar-v0.2.0-darwin-arm64.zip"
-      sha256 "f26b49bbcba12c37e4bd8323d919b381e849ceb54186cd655ca9b9383c7210e4"
+      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.3.0/baton-xsoar-v0.3.0-darwin-arm64.zip"
+      sha256 "6df2b09477f6185ac7d8b1165d131befd370314b2f46444e570ba4415b04e0e9"
 
       def install
         bin.install "baton-xsoar"
@@ -28,15 +28,15 @@ class BatonXsoar < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.2.0/baton-xsoar-v0.2.0-linux-amd64.tar.gz"
-      sha256 "fe06c2ce89a3548770c19c41ab7a6fa57786ce7cf79bea1e1d869afae8c00647"
+      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.3.0/baton-xsoar-v0.3.0-linux-amd64.tar.gz"
+      sha256 "df4d29f9c908e0131402c148a33e7132767241ca3fa69ce271e9cd799ddd7dbb"
       def install
         bin.install "baton-xsoar"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.2.0/baton-xsoar-v0.2.0-linux-arm64.tar.gz"
-      sha256 "9e494918eb569a01f1e9f46b92f2bb824da8f8499dfb985c350cb4a4a13ea1c1"
+      url "https://github.com/ConductorOne/baton-xsoar/releases/download/v0.3.0/baton-xsoar-v0.3.0-linux-arm64.tar.gz"
+      sha256 "551e936ccfd8f9bae68bb1340062dac7b6248295a05ceb6e4dab1779eafa98de"
       def install
         bin.install "baton-xsoar"
       end
