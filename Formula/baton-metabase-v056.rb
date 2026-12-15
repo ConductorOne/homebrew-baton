@@ -5,20 +5,20 @@
 class BatonMetabaseV056 < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.2.0/baton-metabase-v056-v0.2.0-darwin-amd64.zip"
-      sha256 "e8dbc7c101eb75b54b20bfbb855f09b998ae1e04f060e155565884e0512bf3b5"
+      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.3.0/baton-metabase-v056-v0.3.0-darwin-amd64.zip"
+      sha256 "863e82ca555cbf3260f903c62b237a5a219e9502874263f52d1c8e4ed13d7630"
 
       def install
         bin.install "baton-metabase-v056"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.2.0/baton-metabase-v056-v0.2.0-darwin-arm64.zip"
-      sha256 "d25138fef0ad6d463d0678639c7c26684028f89456ca39868f5d31971ea956a9"
+      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.3.0/baton-metabase-v056-v0.3.0-darwin-arm64.zip"
+      sha256 "4fcefcd84e05b07809e593476b4d9792d3ae3f88c98b58cf884a69ac454efb46"
 
       def install
         bin.install "baton-metabase-v056"
@@ -28,15 +28,15 @@ class BatonMetabaseV056 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.2.0/baton-metabase-v056-v0.2.0-linux-amd64.tar.gz"
-      sha256 "ad71e07b3192a444c1b2e99044f1343904af762d8a516a9df7106d5bb3152936"
+      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.3.0/baton-metabase-v056-v0.3.0-linux-amd64.tar.gz"
+      sha256 "4f3fde176369dc36c39022e663de3f21aa35a8ec34e95bc9aa310ab094592087"
       def install
         bin.install "baton-metabase-v056"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.2.0/baton-metabase-v056-v0.2.0-linux-arm64.tar.gz"
-      sha256 "bd887b2dcdf922fb093cbd36025f95e1360b0dbe9ee80f3493a56a39e904dc6f"
+      url "https://github.com/ConductorOne/baton-metabase-v056/releases/download/v0.3.0/baton-metabase-v056-v0.3.0-linux-arm64.tar.gz"
+      sha256 "141c95caf74a8fed731f652339298a441f06ebd9061bd1125d594463f192a4ef"
       def install
         bin.install "baton-metabase-v056"
       end
