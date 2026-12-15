@@ -5,20 +5,20 @@
 class BatonAvalara < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.1.0/baton-avalara-v0.1.0-darwin-amd64.zip"
-      sha256 "b33b5ed58c0acd4aba3942c54b018ccc994474bfe50c2a1ca1b8d0231c41262a"
+      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.2.0/baton-avalara-v0.2.0-darwin-amd64.zip"
+      sha256 "047c87063336e08a0c6fb9c61745b79bf840dc3fafc6d66edcf6cd870e1afe80"
 
       def install
         bin.install "baton-avalara"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.1.0/baton-avalara-v0.1.0-darwin-arm64.zip"
-      sha256 "09ab193cb375c6a046ef7fd1bf0af328c9a498eecfce316cb3dd351940f620d4"
+      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.2.0/baton-avalara-v0.2.0-darwin-arm64.zip"
+      sha256 "d9eb4b4864fccecebc4f7e2dc09d2d2cca06e9ffef8fc205fa2c038a99229c6e"
 
       def install
         bin.install "baton-avalara"
@@ -28,15 +28,15 @@ class BatonAvalara < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.1.0/baton-avalara-v0.1.0-linux-amd64.tar.gz"
-      sha256 "52e43024f9f8742d9a36b570e017a2b7ee729239af02830f3c9b72e11a218ad0"
+      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.2.0/baton-avalara-v0.2.0-linux-amd64.tar.gz"
+      sha256 "33c898af547780dd0c4fe4776f8407e725f59eddca9b689b0acec608f50e970d"
       def install
         bin.install "baton-avalara"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.1.0/baton-avalara-v0.1.0-linux-arm64.tar.gz"
-      sha256 "c0a3453f65d3f923e6855a376733255e609c218c787e3a5e670fb61fdf992b9f"
+      url "https://github.com/ConductorOne/baton-avalara/releases/download/v0.2.0/baton-avalara-v0.2.0-linux-arm64.tar.gz"
+      sha256 "1b411f30b99f45832b9ce358ed53d931d1bedfcf3e8ab5d1bd62f85d4fa59293"
       def install
         bin.install "baton-avalara"
       end
