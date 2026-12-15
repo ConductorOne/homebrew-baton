@@ -5,20 +5,20 @@
 class BatonDeel < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.2.0/baton-deel-v0.2.0-darwin-amd64.zip"
-      sha256 "d8f98c40122b89eb0cf53731a11348e1f369d81ae5701e8d2f60b72ba1c0e62a"
+      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.3.0/baton-deel-v0.3.0-darwin-amd64.zip"
+      sha256 "2d988d6021df6f9a812fe0b9ba7855e0ca1552983a07d3092ff4bb869f32f245"
 
       def install
         bin.install "baton-deel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.2.0/baton-deel-v0.2.0-darwin-arm64.zip"
-      sha256 "a908fec43f0b849902723bf4ac65638cbc48b9554b9d6fa3e558b7b2fd6239cc"
+      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.3.0/baton-deel-v0.3.0-darwin-arm64.zip"
+      sha256 "6e40b6fc6bbe29d5a28663ef162dbcb1f81d081bc7cb4f5825df4771212f92f5"
 
       def install
         bin.install "baton-deel"
@@ -28,15 +28,15 @@ class BatonDeel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.2.0/baton-deel-v0.2.0-linux-amd64.tar.gz"
-      sha256 "2d344f5c2c905e4c832d6030ac59f5c99298ef3fa4751de6aae817c7a1158780"
+      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.3.0/baton-deel-v0.3.0-linux-amd64.tar.gz"
+      sha256 "140a79bbd519011c8da009989b3186747596db9783fcf3cb2b46c7e49dcbdabf"
       def install
         bin.install "baton-deel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.2.0/baton-deel-v0.2.0-linux-arm64.tar.gz"
-      sha256 "1c6210c3b19bf097aa67d095987c389ac07be068ac9fc23db510c2ac85fdbe7e"
+      url "https://github.com/ConductorOne/baton-deel/releases/download/v0.3.0/baton-deel-v0.3.0-linux-arm64.tar.gz"
+      sha256 "7e0ab618ff3894dbeaf3252d339a508da17e1c1faaa15c66f7317b6c7ab9b2bc"
       def install
         bin.install "baton-deel"
       end
