@@ -5,20 +5,20 @@
 class BatonRippling < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.2.0/baton-rippling-v0.2.0-darwin-amd64.zip"
-      sha256 "7ea5843fd69a31157fbf404ba63de8b3d125b62161aa5268766d320a28aef477"
+      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.3.0/baton-rippling-v0.3.0-darwin-amd64.zip"
+      sha256 "753853d408d7edc618c49acbb08cd39b78cfd3883bedd7a8cc3cad0fa6c171c4"
 
       def install
         bin.install "baton-rippling"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.2.0/baton-rippling-v0.2.0-darwin-arm64.zip"
-      sha256 "7736c4143c37b5de92e55e5e9a63135dbd9aeb38f1bbf87643841c1014081ef7"
+      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.3.0/baton-rippling-v0.3.0-darwin-arm64.zip"
+      sha256 "a3929ccbb36bed71c611a0c520ece81fc690d95a5f3e0af0662b371e14bda47a"
 
       def install
         bin.install "baton-rippling"
@@ -28,15 +28,15 @@ class BatonRippling < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.2.0/baton-rippling-v0.2.0-linux-amd64.tar.gz"
-      sha256 "782be6625bbb8d7fbe9125ba8fdd59c0964681ba99a32079874b39eee9aa363c"
+      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.3.0/baton-rippling-v0.3.0-linux-amd64.tar.gz"
+      sha256 "38df3dcd25293af567da149782ce09b231fdf4b99b1ddc66f952357334bd3354"
       def install
         bin.install "baton-rippling"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.2.0/baton-rippling-v0.2.0-linux-arm64.tar.gz"
-      sha256 "743ad40b5ab3fb1acb194ccd4085cd409e26087a9ce5503d3d7264b4eee69e3b"
+      url "https://github.com/ConductorOne/baton-rippling/releases/download/v0.3.0/baton-rippling-v0.3.0-linux-arm64.tar.gz"
+      sha256 "5fadfc0a85b09787d74734ee0956eed3949f2dc1e4ced0ee461576276b26d2ca"
       def install
         bin.install "baton-rippling"
       end
