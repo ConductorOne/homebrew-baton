@@ -5,20 +5,20 @@
 class BatonPagerduty < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.3.0/baton-pagerduty-v0.3.0-darwin-amd64.zip"
-      sha256 "eadc861e11583ddbfaf36c3ad10dd8bbe6d5a2c854574779dc51008ba125813d"
+      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.4.0/baton-pagerduty-v0.4.0-darwin-amd64.zip"
+      sha256 "dfc6be6680025a357682d46123954ffb35cc241dfcafd892f84ddd3c8975375b"
 
       def install
         bin.install "baton-pagerduty"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.3.0/baton-pagerduty-v0.3.0-darwin-arm64.zip"
-      sha256 "70356dc7e283f7a5e142fa07e7d413b60977706361df347b5966370ef2ffa152"
+      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.4.0/baton-pagerduty-v0.4.0-darwin-arm64.zip"
+      sha256 "57a120c4d50df1c393d4b1da8b15e77eef0e81d9b6b01a0a7da9d1baaefb3d63"
 
       def install
         bin.install "baton-pagerduty"
@@ -28,15 +28,15 @@ class BatonPagerduty < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.3.0/baton-pagerduty-v0.3.0-linux-amd64.tar.gz"
-      sha256 "5cdd53d6ef87eacf5cfc5aea89beb307f45b5d30ae81f8ebdc149628110ed6d4"
+      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.4.0/baton-pagerduty-v0.4.0-linux-amd64.tar.gz"
+      sha256 "75e3030a2ee2fdd9a3bc5e82bd750a5d4d66f2c83240cafb31c8bcb1cdefa053"
       def install
         bin.install "baton-pagerduty"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.3.0/baton-pagerduty-v0.3.0-linux-arm64.tar.gz"
-      sha256 "44ec3079dcf23cf901bda869e19a8fce97e4c99f3538cc52e6b2c78d893ad3bd"
+      url "https://github.com/ConductorOne/baton-pagerduty/releases/download/v0.4.0/baton-pagerduty-v0.4.0-linux-arm64.tar.gz"
+      sha256 "2f4a6141b293d35a6a1b0eece38a58d8feecf88ce54a4fdcb55bd0de6116eb3b"
       def install
         bin.install "baton-pagerduty"
       end
