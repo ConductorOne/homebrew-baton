@@ -5,20 +5,20 @@
 class BatonAirtable < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.2.0/baton-airtable-v0.2.0-darwin-amd64.zip"
-      sha256 "4d0187c734c8fe1ebaa13b99266949bdb5aee7361fe38260f735a1ff60f0edc7"
+      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.3.0/baton-airtable-v0.3.0-darwin-amd64.zip"
+      sha256 "ec2d614ca09cc58b75006e11006d4743d5698f58e59707019a9f0163e57fadc0"
 
       def install
         bin.install "baton-airtable"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.2.0/baton-airtable-v0.2.0-darwin-arm64.zip"
-      sha256 "fc5fc01ee55d4b07b09dcf1ae7c271beb2822443373d94f9da511513ed6ad819"
+      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.3.0/baton-airtable-v0.3.0-darwin-arm64.zip"
+      sha256 "715d374f0c2b9ab576cddf51d71ee0b74f8b08606cd22ffccfba99fee6cd6a05"
 
       def install
         bin.install "baton-airtable"
@@ -28,15 +28,15 @@ class BatonAirtable < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.2.0/baton-airtable-v0.2.0-linux-amd64.tar.gz"
-      sha256 "e05791e4d87175539d6c1cd5345a32097d7149fd1cd31980457633fb05401770"
+      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.3.0/baton-airtable-v0.3.0-linux-amd64.tar.gz"
+      sha256 "e02b6bfa42850f5a60821d6d98a8a7142cd3235fa56cf0e85e6fb8e9239983c2"
       def install
         bin.install "baton-airtable"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.2.0/baton-airtable-v0.2.0-linux-arm64.tar.gz"
-      sha256 "c8984b29cd58b845168abef51475987e28050db1e229696aa11581a43a542525"
+      url "https://github.com/ConductorOne/baton-airtable/releases/download/v0.3.0/baton-airtable-v0.3.0-linux-arm64.tar.gz"
+      sha256 "09edcb8d3d303e7725a0960db775ec5409c7015e4899539fdfc8725321304fcf"
       def install
         bin.install "baton-airtable"
       end
