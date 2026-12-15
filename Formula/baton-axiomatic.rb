@@ -5,20 +5,20 @@
 class BatonAxiomatic < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.4.3"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.4.3/baton-axiomatic-v0.4.3-darwin-amd64.zip"
-      sha256 "c9a180b0e5c0cf5e0438381dd894227f5a538af92222f652bd33131aba338d43"
+      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.5.0/baton-axiomatic-v0.5.0-darwin-amd64.zip"
+      sha256 "015c539246bce74dd62707e2b5b6f4b15b93757a2ae496b268fd6ae35e168907"
 
       def install
         bin.install "baton-axiomatic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.4.3/baton-axiomatic-v0.4.3-darwin-arm64.zip"
-      sha256 "0a3f03c75c4ddc1859c630113f77f4b71dbbece2faeff3c56c1db6197f41781f"
+      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.5.0/baton-axiomatic-v0.5.0-darwin-arm64.zip"
+      sha256 "b3f72f256c1cbbdb12a87fdd4bd51f05f00040fef0e4c7bf20fb622cee804580"
 
       def install
         bin.install "baton-axiomatic"
@@ -28,15 +28,15 @@ class BatonAxiomatic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.4.3/baton-axiomatic-v0.4.3-linux-amd64.tar.gz"
-      sha256 "33941d34fbdad68e5c4a7199dabb43f109f8fb44fe4497887516f7a266b89b4b"
+      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.5.0/baton-axiomatic-v0.5.0-linux-amd64.tar.gz"
+      sha256 "c6541517eeeb4f5f527fb7204862741361508725fd5c6c9594a8bb961852628d"
       def install
         bin.install "baton-axiomatic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.4.3/baton-axiomatic-v0.4.3-linux-arm64.tar.gz"
-      sha256 "ba9caa125ca93e146d4ed3ddd4b9dcaf723e2c54eac31aa3e98e82f8e9478fbc"
+      url "https://github.com/ConductorOne/baton-axiomatic/releases/download/v0.5.0/baton-axiomatic-v0.5.0-linux-arm64.tar.gz"
+      sha256 "1abe2b828772f78a965c88253081326e54c4a84a0ee2069f3f4af5565e139f03"
       def install
         bin.install "baton-axiomatic"
       end
