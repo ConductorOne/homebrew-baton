@@ -5,20 +5,20 @@
 class BatonEncompass < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.3"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.2.3/baton-encompass-v0.2.3-darwin-amd64.zip"
-      sha256 "fbd91379a321881edff7ecec072a122826a76012e7236649afd35044050cef19"
+      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.3.0/baton-encompass-v0.3.0-darwin-amd64.zip"
+      sha256 "4707baac88e181c2cb3f8a485631cb7c46a2bee4326fe579166ecec6ace262ce"
 
       def install
         bin.install "baton-encompass"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.2.3/baton-encompass-v0.2.3-darwin-arm64.zip"
-      sha256 "8fcce09d39e9214fc79beff66fde44726470ac91ee57312ff053f86be09eec14"
+      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.3.0/baton-encompass-v0.3.0-darwin-arm64.zip"
+      sha256 "0dd8584fdf160a1cdaf9b1dad2ca2b4d93826cf10048f6d97234909bd9d40c65"
 
       def install
         bin.install "baton-encompass"
@@ -28,15 +28,15 @@ class BatonEncompass < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.2.3/baton-encompass-v0.2.3-linux-amd64.tar.gz"
-      sha256 "a976e1300f943c5a4b5a4f1b4633f1e30071362e4eeb9f08e00eca36c6894aa4"
+      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.3.0/baton-encompass-v0.3.0-linux-amd64.tar.gz"
+      sha256 "6bcac50131c5bb8a2d07e43604601e2eefebceb4f240400c224d73ee7878f639"
       def install
         bin.install "baton-encompass"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.2.3/baton-encompass-v0.2.3-linux-arm64.tar.gz"
-      sha256 "adc021801886f3cdfcfbdb1c02f55bf5d98ccbf7788f7761afc4a7be1bfdea07"
+      url "https://github.com/ConductorOne/baton-encompass/releases/download/v0.3.0/baton-encompass-v0.3.0-linux-arm64.tar.gz"
+      sha256 "4280b1a1f7b098e2bc73b666cd0244a40c3ad006f862208e7d5e162b8acc2439"
       def install
         bin.install "baton-encompass"
       end
