@@ -5,20 +5,20 @@
 class BatonConfluenceDatacenter < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.2.0/baton-confluence-datacenter-v0.2.0-darwin-amd64.zip"
-      sha256 "ce58aa7d8d52c16fa6a43652c0dc23add98b634aa35e97aaab4424be0c105171"
+      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.3.0/baton-confluence-datacenter-v0.3.0-darwin-amd64.zip"
+      sha256 "a2b7788bcbf0622be9ff34855a3a0f1c27141a475fe6c9e3dac1f10779b792bf"
 
       def install
         bin.install "baton-confluence-datacenter"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.2.0/baton-confluence-datacenter-v0.2.0-darwin-arm64.zip"
-      sha256 "81da62ba8cfa7f30e162ab5c2a2143964ae880ecb2c56f776176f129f6336899"
+      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.3.0/baton-confluence-datacenter-v0.3.0-darwin-arm64.zip"
+      sha256 "753ef44abd27acaf1f62d3813520d1e837098ef55a544d7e807b9e0ed253a8d1"
 
       def install
         bin.install "baton-confluence-datacenter"
@@ -28,15 +28,15 @@ class BatonConfluenceDatacenter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.2.0/baton-confluence-datacenter-v0.2.0-linux-amd64.tar.gz"
-      sha256 "4e9519b99d38677582504fbe53f97bc8ca35ecb468a580f85b58ee61fa72fddc"
+      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.3.0/baton-confluence-datacenter-v0.3.0-linux-amd64.tar.gz"
+      sha256 "d3e26548bc2c06f32944a14a357faf970f2c67b8a6484ed62c99f6c4b3190bf2"
       def install
         bin.install "baton-confluence-datacenter"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.2.0/baton-confluence-datacenter-v0.2.0-linux-arm64.tar.gz"
-      sha256 "7a5b7cb190313f28f645399b6bfcb9e1f533e6b1168933399e9900b6728e707a"
+      url "https://github.com/ConductorOne/baton-confluence-datacenter/releases/download/v0.3.0/baton-confluence-datacenter-v0.3.0-linux-arm64.tar.gz"
+      sha256 "d9192d02addc95feecab061d116781dbe491ce54dd22f8cc220408a889b4b948"
       def install
         bin.install "baton-confluence-datacenter"
       end
