@@ -5,20 +5,20 @@
 class BatonBamboohr < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.2.0/baton-bamboohr-v0.2.0-darwin-amd64.zip"
-      sha256 "7457cf2da2128ebee8eb833a96e5ede6c4dd9ccc0d3b0346148639e13fdac43a"
+      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.3.0/baton-bamboohr-v0.3.0-darwin-amd64.zip"
+      sha256 "6a6df0b7986081fcea52279e543ce2bde6cec848d3d7437217921efa1edc66e9"
 
       def install
         bin.install "baton-bamboohr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.2.0/baton-bamboohr-v0.2.0-darwin-arm64.zip"
-      sha256 "2f3be5bc6a351b474026a06720d1c8401fc94451fe62d25c8075859e8eb1bd6e"
+      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.3.0/baton-bamboohr-v0.3.0-darwin-arm64.zip"
+      sha256 "6fae430d22a6c388f5bbdbf78476f3fb05eb0a82fff6a18ad7af4246f124ec65"
 
       def install
         bin.install "baton-bamboohr"
@@ -28,15 +28,15 @@ class BatonBamboohr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.2.0/baton-bamboohr-v0.2.0-linux-amd64.tar.gz"
-      sha256 "59c77e4abcc4602ae4428e6be50783b1d6851ce7439d609c2dc4cf09115e49a9"
+      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.3.0/baton-bamboohr-v0.3.0-linux-amd64.tar.gz"
+      sha256 "a6f4b5530eb02174cd3eb1f751931f0e307721e0af1cba0c4d3e96f38386addb"
       def install
         bin.install "baton-bamboohr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.2.0/baton-bamboohr-v0.2.0-linux-arm64.tar.gz"
-      sha256 "f8f27e1010af417398b4bc25e2f19507a9576a8471e93925e95c7e713ab0b507"
+      url "https://github.com/ConductorOne/baton-bamboohr/releases/download/v0.3.0/baton-bamboohr-v0.3.0-linux-arm64.tar.gz"
+      sha256 "b29be8ddb1d834d94583c4600f8467a5a1f7a01f360717f671b662108e1f4672"
       def install
         bin.install "baton-bamboohr"
       end
