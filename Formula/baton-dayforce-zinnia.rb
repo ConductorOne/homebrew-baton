@@ -5,20 +5,20 @@
 class BatonDayforceZinnia < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.3.0/baton-dayforce-zinnia-v0.3.0-darwin-amd64.zip"
-      sha256 "49feef5185ba5eb5d1b17020e4268d83951b089ddc3ca3afdd3de3fff97b8444"
+      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.4.0/baton-dayforce-zinnia-v0.4.0-darwin-amd64.zip"
+      sha256 "402be00a5720ca34821a40867fde2727297dcf4b1fc258f94ebf1b061baa3464"
 
       def install
         bin.install "baton-dayforce-zinnia"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.3.0/baton-dayforce-zinnia-v0.3.0-darwin-arm64.zip"
-      sha256 "a7c8711193ca34a5ad3d8f6d5b455999d47a0623959699b57182210e9c61b4b7"
+      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.4.0/baton-dayforce-zinnia-v0.4.0-darwin-arm64.zip"
+      sha256 "e3cdad04cc1e1b19de046934ea574393ce4acf2aaaa6a9866875ab802634fe9f"
 
       def install
         bin.install "baton-dayforce-zinnia"
@@ -28,15 +28,15 @@ class BatonDayforceZinnia < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.3.0/baton-dayforce-zinnia-v0.3.0-linux-amd64.tar.gz"
-      sha256 "e156141550f42b6b817a025786b555b48a9294c13baff4baa863b6c78e476d1d"
+      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.4.0/baton-dayforce-zinnia-v0.4.0-linux-amd64.tar.gz"
+      sha256 "5cd2d6b8f292b191785908b5b9042ada1b92af1ace93e8cf914678400b57ff42"
       def install
         bin.install "baton-dayforce-zinnia"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.3.0/baton-dayforce-zinnia-v0.3.0-linux-arm64.tar.gz"
-      sha256 "ffdefcccd944a3ba2908aa0acab394126fe5b74a3a7cd625c0a0e50399b2cddc"
+      url "https://github.com/ConductorOne/baton-dayforce-zinnia/releases/download/v0.4.0/baton-dayforce-zinnia-v0.4.0-linux-arm64.tar.gz"
+      sha256 "52a713e8fcb5fa87b63742f25d8e69afd71fbd7e68bf5bd464f8b55e17458aa9"
       def install
         bin.install "baton-dayforce-zinnia"
       end
