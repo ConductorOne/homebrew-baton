@@ -5,20 +5,20 @@
 class BatonConcur < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.6.0/baton-concur-v0.6.0-darwin-amd64.zip"
-      sha256 "19fbf468d13e2339b0994a781aa3f465d3659c28cb187936488c7b1da444e4c3"
+      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.7.0/baton-concur-v0.7.0-darwin-amd64.zip"
+      sha256 "538b5520311f3fc1b91549a41400cceadd24e3a2fba12e7f708f344686577aa2"
 
       def install
         bin.install "baton-concur"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.6.0/baton-concur-v0.6.0-darwin-arm64.zip"
-      sha256 "44768770d7651af0899c127ca365d76438d6119cd06e40590567082dcfc3e4f4"
+      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.7.0/baton-concur-v0.7.0-darwin-arm64.zip"
+      sha256 "10512dc7ba67c31a2a0780a08677761f6e28deaa449c47677925681702d11148"
 
       def install
         bin.install "baton-concur"
@@ -28,15 +28,15 @@ class BatonConcur < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.6.0/baton-concur-v0.6.0-linux-amd64.tar.gz"
-      sha256 "c5dd0a4d781f8071c415f49a707d1096ab0ff8bcc7dd40481833aa153d04bb4d"
+      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.7.0/baton-concur-v0.7.0-linux-amd64.tar.gz"
+      sha256 "4b42ae0ab38873eaa548160659f381728aa3193bd8305d124a2a2d4cdfe239a3"
       def install
         bin.install "baton-concur"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.6.0/baton-concur-v0.6.0-linux-arm64.tar.gz"
-      sha256 "4d55f0cb7d2e23a3eecc958d79c552e581ae2d43544b7466019d45c50bbc973b"
+      url "https://github.com/ConductorOne/baton-concur/releases/download/v0.7.0/baton-concur-v0.7.0-linux-arm64.tar.gz"
+      sha256 "25f10e4d61ed2889cc38d8270f8fea1de16a500e49a16bae8d4a659df22f57ac"
       def install
         bin.install "baton-concur"
       end
