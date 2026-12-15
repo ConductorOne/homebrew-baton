@@ -5,20 +5,20 @@
 class BatonBuildkite < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.3.0/baton-buildkite-v0.3.0-darwin-amd64.zip"
-      sha256 "fc4db4bb6912ff847aea582977dcf35679cd1523aeaf8850b6073d36ad185647"
+      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.4.0/baton-buildkite-v0.4.0-darwin-amd64.zip"
+      sha256 "f1d6d10d8ebe71a70047b5c57ce0e5a147163ff5eeeedd4d9bb1daab05c9a5d7"
 
       def install
         bin.install "baton-buildkite"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.3.0/baton-buildkite-v0.3.0-darwin-arm64.zip"
-      sha256 "fc8f7f900275f18d782bd42ec7c67ef886fde7556ffd7062134831bcdc06a002"
+      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.4.0/baton-buildkite-v0.4.0-darwin-arm64.zip"
+      sha256 "759319bbb082071b33bf34b5360204f87fbfdfb7c17c4313265c3932fa073eba"
 
       def install
         bin.install "baton-buildkite"
@@ -28,15 +28,15 @@ class BatonBuildkite < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.3.0/baton-buildkite-v0.3.0-linux-amd64.tar.gz"
-      sha256 "bb48de21aa8be1aa94d77ad4eef85fdc7d0829bcb9629e361b91e8992a2d0a90"
+      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.4.0/baton-buildkite-v0.4.0-linux-amd64.tar.gz"
+      sha256 "5ad7c78aee2da77a4786e0e6b2f77490d4b93c5a546d078ecc99957ed843c198"
       def install
         bin.install "baton-buildkite"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.3.0/baton-buildkite-v0.3.0-linux-arm64.tar.gz"
-      sha256 "fe0df252706bfe5d567a6147039e14fb37deecef1da7be734bfd1ba1c5fafef5"
+      url "https://github.com/ConductorOne/baton-buildkite/releases/download/v0.4.0/baton-buildkite-v0.4.0-linux-arm64.tar.gz"
+      sha256 "09436493a87c80f61e027d1022ef12a7af6d99aa9dfd212f99540272eabb353a"
       def install
         bin.install "baton-buildkite"
       end
