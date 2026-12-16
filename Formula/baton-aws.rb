@@ -5,20 +5,20 @@
 class BatonAws < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.8.2-test"
+  version "0.8.2-test-2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test/baton-aws-v0.8.2-test-darwin-amd64.zip"
-      sha256 "e62bb78db6e94951efbfc9dac05481bad4c9f7e26b89ba559b67037fffe61fb8"
+      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test-2/baton-aws-v0.8.2-test-2-darwin-amd64.zip"
+      sha256 "483b8bc287ddf1666d8cd1b69e59de32e2836f25c7d0ea855f44d597fce5395e"
 
       def install
         bin.install "baton-aws"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test/baton-aws-v0.8.2-test-darwin-arm64.zip"
-      sha256 "35f676d65548d240ccfd2dcdc03ab968ebc5062bd61b74eff847b5b3f4c04c5d"
+      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test-2/baton-aws-v0.8.2-test-2-darwin-arm64.zip"
+      sha256 "6ec0acf2cc164f1e658ea2d61da3310f9848a9c4a568405be4396488447918a5"
 
       def install
         bin.install "baton-aws"
@@ -28,15 +28,15 @@ class BatonAws < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test/baton-aws-v0.8.2-test-linux-amd64.tar.gz"
-      sha256 "d6bb63308793d97f93998d2d93848390dfefd70b60d6e012e72c07a0d4bf07d4"
+      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test-2/baton-aws-v0.8.2-test-2-linux-amd64.tar.gz"
+      sha256 "d0402db4ae743e3f2e74869ee5b9857c32058adb39521592905596766d6011e1"
       def install
         bin.install "baton-aws"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test/baton-aws-v0.8.2-test-linux-arm64.tar.gz"
-      sha256 "54041332a9d33ff558bee5d0351f70fbc657a2925dfa58be3061faaa87977b8a"
+      url "https://github.com/ConductorOne/baton-aws/releases/download/v0.8.2-test-2/baton-aws-v0.8.2-test-2-linux-arm64.tar.gz"
+      sha256 "10a6a02943ad5539bde6c35819805130adb59f8378c350003e159a4c6f49f348"
       def install
         bin.install "baton-aws"
       end
