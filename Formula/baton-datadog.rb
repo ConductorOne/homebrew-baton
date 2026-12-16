@@ -5,20 +5,20 @@
 class BatonDatadog < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.8.0"
+  version "0.8.1-test"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.0/baton-datadog-v0.8.0-darwin-amd64.zip"
-      sha256 "f759f75c823ce3c7563c05f40053adea5e269bd7db32fd83da6e96c7187946df"
+      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.1-test/baton-datadog-v0.8.1-test-darwin-amd64.zip"
+      sha256 "a900b603f2cac3745c4d0684a372390afe7ea9caf8ed0bd16c2df4a810560408"
 
       def install
         bin.install "baton-datadog"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.0/baton-datadog-v0.8.0-darwin-arm64.zip"
-      sha256 "23fdc54fe1e7a7646a908175e1f77295076ad2b6a68ab7977ef46315a15015c9"
+      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.1-test/baton-datadog-v0.8.1-test-darwin-arm64.zip"
+      sha256 "0cb89f2b7247234989ec4b6cc9cfb5ade0293bca054db822fd0906e5d472780b"
 
       def install
         bin.install "baton-datadog"
@@ -28,15 +28,15 @@ class BatonDatadog < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.0/baton-datadog-v0.8.0-linux-amd64.tar.gz"
-      sha256 "3c475a12f9a3af6e65d9e0e821d2ef85d2ffe8d13c1956e526c2a691a8915782"
+      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.1-test/baton-datadog-v0.8.1-test-linux-amd64.tar.gz"
+      sha256 "3c7318742e6b02642fda6d6fb9937467656d8fe8b467cf6add1b591b4b86ff7c"
       def install
         bin.install "baton-datadog"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.0/baton-datadog-v0.8.0-linux-arm64.tar.gz"
-      sha256 "ec988bac5cad46ce64d9ccd4b3e4b8137706b348f239bbcaa04cb2fe1245a098"
+      url "https://github.com/ConductorOne/baton-datadog/releases/download/v0.8.1-test/baton-datadog-v0.8.1-test-linux-arm64.tar.gz"
+      sha256 "c9d2b67d2422407819249336d92a3fdaf61a1f79c5913959afad6c661ebe24e3"
       def install
         bin.install "baton-datadog"
       end
