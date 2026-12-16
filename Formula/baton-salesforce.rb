@@ -5,20 +5,20 @@
 class BatonSalesforce < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.1"
+  version "0.5.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.1/baton-salesforce-v0.5.1-darwin-amd64.zip"
-      sha256 "3662009d9374e416c686a8a95a245e4670ad87cb9e50e28b632257073fccb953"
+      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.2/baton-salesforce-v0.5.2-darwin-amd64.zip"
+      sha256 "7abced7fbe2bcfe2aea5ec6604a2a91857faea0561474239ed9aff7b549bbe3f"
 
       def install
         bin.install "baton-salesforce"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.1/baton-salesforce-v0.5.1-darwin-arm64.zip"
-      sha256 "22d17eb4d80ef99fb1d98c321afc02bd12db23f700af9263712e1fdcef029100"
+      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.2/baton-salesforce-v0.5.2-darwin-arm64.zip"
+      sha256 "39df1756173362d76ff458a41de46ec356516942ae494256b7696bbc3b2996f7"
 
       def install
         bin.install "baton-salesforce"
@@ -28,15 +28,15 @@ class BatonSalesforce < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.1/baton-salesforce-v0.5.1-linux-amd64.tar.gz"
-      sha256 "65e10fcf4ffd588b0f29ee74c6fb230ac078e7136153a8e75f73b2ecae580f79"
+      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.2/baton-salesforce-v0.5.2-linux-amd64.tar.gz"
+      sha256 "8ac08f73c99f9a25c69f2f7ad48e8ef26bcd86314e29503728cb4312cb814956"
       def install
         bin.install "baton-salesforce"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.1/baton-salesforce-v0.5.1-linux-arm64.tar.gz"
-      sha256 "bb06ae5958cb9a5576b24552dc475e636b8562c0804232c9fafb41311d6fafe4"
+      url "https://github.com/ConductorOne/baton-salesforce/releases/download/v0.5.2/baton-salesforce-v0.5.2-linux-arm64.tar.gz"
+      sha256 "8ea254253807938d909f7735ee0654bcf92108866feddd2d22eecb6f95106d7e"
       def install
         bin.install "baton-salesforce"
       end
