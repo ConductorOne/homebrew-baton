@@ -5,20 +5,20 @@
 class BatonManager < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.0.1"
+  version "0.0.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.1/baton-manager-v0.0.1-darwin-amd64.zip"
-      sha256 "4e465ab5a731c10b35ab760c3bdd2a92186e97b3a68953c43b83695d5ec322c9"
+      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.2/baton-manager-v0.0.2-darwin-amd64.zip"
+      sha256 "b312406fb68de69adabf50e6ed4bb134c5e4a64e9d3a7f7d58d3acf3bc902dd5"
 
       def install
         bin.install "baton-manager"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.1/baton-manager-v0.0.1-darwin-arm64.zip"
-      sha256 "09078d0ac1f5d555a1d1431686c03e7b0f24576277773fbf15d7ad3bb176cf37"
+      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.2/baton-manager-v0.0.2-darwin-arm64.zip"
+      sha256 "847ca60e0041b2b4476f126763417e6178f077075fdd035cfcfbbd19426a8c22"
 
       def install
         bin.install "baton-manager"
@@ -28,15 +28,15 @@ class BatonManager < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.1/baton-manager-v0.0.1-linux-amd64.tar.gz"
-      sha256 "c43fb5502945c72d33a2bbf4a652cbe85f5c7b35e9670399a0864af85f33d525"
+      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.2/baton-manager-v0.0.2-linux-amd64.tar.gz"
+      sha256 "06ab69ea62ba61979f58d85608d9738ddc14004ee306131f7346efc18a7d7a80"
       def install
         bin.install "baton-manager"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.1/baton-manager-v0.0.1-linux-arm64.tar.gz"
-      sha256 "5276345883e4e2ec8adddc07a7357e99f95809d110fc8192d12b890671e3338d"
+      url "https://github.com/ConductorOne/baton-manager/releases/download/v0.0.2/baton-manager-v0.0.2-linux-arm64.tar.gz"
+      sha256 "fcb4233ebcd21992c9e53ddb719d0ed2e7a2197fbceaa74db3acee8bbb27c4ba"
       def install
         bin.install "baton-manager"
       end
