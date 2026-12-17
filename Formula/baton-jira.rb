@@ -5,20 +5,20 @@
 class BatonJira < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.5.7"
+  version "0.5.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.7/baton-jira-v0.5.7-darwin-amd64.zip"
-      sha256 "ec6c68ffac50071bf08116e54ac0efb39b341e016a779f3a32d2c222863d86a3"
+      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.8/baton-jira-v0.5.8-darwin-amd64.zip"
+      sha256 "57cbc4f199b8cc4f40e89c89983dd628b5d8dc4931f45f4fe5c9e791b405714a"
 
       def install
         bin.install "baton-jira"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.7/baton-jira-v0.5.7-darwin-arm64.zip"
-      sha256 "8639b0855c9a51b278b4fd60f1c18d2fbfb781686d6c5b667b4fe53374b75a05"
+      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.8/baton-jira-v0.5.8-darwin-arm64.zip"
+      sha256 "6d8f4984f7b93da8ee7f0138745913debbd22ec6d2bf239d65a2f4535f770ec9"
 
       def install
         bin.install "baton-jira"
@@ -28,15 +28,15 @@ class BatonJira < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.7/baton-jira-v0.5.7-linux-amd64.tar.gz"
-      sha256 "7ebe6606d47ccaf4574a2cc3ed403df38daf85241bcb1924c4828ad5af5b02e5"
+      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.8/baton-jira-v0.5.8-linux-amd64.tar.gz"
+      sha256 "92f0ca0efcebb37becc49d8c5d2ca952a3519d2f9667b5ae64e117b49a066da2"
       def install
         bin.install "baton-jira"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.7/baton-jira-v0.5.7-linux-arm64.tar.gz"
-      sha256 "86adc2e198d792b02583bd42a036abc2ad13b02091d2c3fc2316696d59e81d93"
+      url "https://github.com/ConductorOne/baton-jira/releases/download/v0.5.8/baton-jira-v0.5.8-linux-arm64.tar.gz"
+      sha256 "24039b8628e36e25a7f246001de934ff49b9580df80c11c37fa817965a8a116c"
       def install
         bin.install "baton-jira"
       end
