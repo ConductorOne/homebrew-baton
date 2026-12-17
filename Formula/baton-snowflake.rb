@@ -5,20 +5,20 @@
 class BatonSnowflake < Formula
   desc ""
   homepage "https://conductorone.com"
-  version "0.3.6-test-2"
+  version "0.3.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6-test-2/baton-snowflake-v0.3.6-test-2-darwin-amd64.zip"
-      sha256 "8865beedd4d4f02176de9e342060fb42d81cb93d13f5bee4fb567cc0ddb94fd3"
+      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6/baton-snowflake-v0.3.6-darwin-amd64.zip"
+      sha256 "2bdec1bbcc5ae320a0d87c87862e475ec6f68ee608f3eb39e7f8ef28a2cfddcc"
 
       def install
         bin.install "baton-snowflake"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6-test-2/baton-snowflake-v0.3.6-test-2-darwin-arm64.zip"
-      sha256 "04c3626eb52140e4755c3ced2efbe7a415941ab6447e55bfbe99d0693599b40f"
+      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6/baton-snowflake-v0.3.6-darwin-arm64.zip"
+      sha256 "6bc7add0a5e21500a0c072e6521c92c19a19ade0efa6103f03718e332086efdc"
 
       def install
         bin.install "baton-snowflake"
@@ -28,15 +28,15 @@ class BatonSnowflake < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6-test-2/baton-snowflake-v0.3.6-test-2-linux-amd64.tar.gz"
-      sha256 "203e27d5df4f554403db59fc2a8bca99db24671976c97b8c5ddefe345504683c"
+      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6/baton-snowflake-v0.3.6-linux-amd64.tar.gz"
+      sha256 "ffa1c986cfc1afcc995b0a2cbc0bc3b315b7ac90c4e71783409df6d668605f88"
       def install
         bin.install "baton-snowflake"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6-test-2/baton-snowflake-v0.3.6-test-2-linux-arm64.tar.gz"
-      sha256 "7c913f8a17739b5f793339dd3abdac3541e1bb0b39bca648ad6cbf0685fa3e5e"
+      url "https://github.com/ConductorOne/baton-snowflake/releases/download/v0.3.6/baton-snowflake-v0.3.6-linux-arm64.tar.gz"
+      sha256 "f1620a16fa410b5aaa5a02377ffc9e9fea9b5a0d46f500b9ae986c6799772852"
       def install
         bin.install "baton-snowflake"
       end
