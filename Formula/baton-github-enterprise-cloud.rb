@@ -2,27 +2,27 @@
 class BatonGithubEnterpriseCloud < Formula
   desc "ConductorOne baton-github-enterprise-cloud connector"
   homepage "https://conductorone.com"
-  version "0.0.11"
+  version "0.0.12"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.11/baton-github-enterprise-cloud-v0.0.11-darwin-amd64.zip"
-      sha256 "fe3c1592d0395c2c7a89e7cccda8fb9a76c75133296feff5ee6456ea9530c5bd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.12/baton-github-enterprise-cloud-v0.0.12-darwin-amd64.zip"
+      sha256 "12fd7451c853f4d355c1a6dfcc3930b984fd5bcfbfec1411cf462be2e0cb2d6c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.11/baton-github-enterprise-cloud-v0.0.11-darwin-arm64.zip"
-      sha256 "3f4567ea2e8f42bcaaedaf4c210faa479c0a08cb9313ca099007abb8e34cc09b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.12/baton-github-enterprise-cloud-v0.0.12-darwin-arm64.zip"
+      sha256 "c06309f33bc180ee7aff5f5de7126e5f90e9e08c4b881f1008f7f9ce217c4358"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.11/baton-github-enterprise-cloud-v0.0.11-linux-amd64.tar.gz"
-      sha256 "82fc589854119268def32c6d1c798b2168920dbc2c6d851683724cd159ce4bd2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.12/baton-github-enterprise-cloud-v0.0.12-linux-amd64.tar.gz"
+      sha256 "65285711a3e65e4679764f1ff57f2acb02260b1027abfa616b16dd8a635955a3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.11/baton-github-enterprise-cloud-v0.0.11-linux-arm64.tar.gz"
-      sha256 "56447a8400cebf0354b15fc4a06e6d46871947325373f395373c07f34928e60a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-github-enterprise-cloud/v0.0.12/baton-github-enterprise-cloud-v0.0.12-linux-arm64.tar.gz"
+      sha256 "0e505df8f2786b8ff583e0688d735942aebf8fcc4172767f126d679334383bae"
     end
   end
 
