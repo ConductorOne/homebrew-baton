@@ -2,27 +2,27 @@
 class BatonNetsuite < Formula
   desc "ConductorOne baton-netsuite connector"
   homepage "https://conductorone.com"
-  version "0.7.3"
+  version "0.7.4"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.3/baton-netsuite-v0.7.3-darwin-amd64.zip"
-      sha256 "3c2e9d7bfa565bdc979ac2a34d5c62f9f17705735708a919ff6ac13625203ec3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.4/baton-netsuite-v0.7.4-darwin-amd64.zip"
+      sha256 "b2e184b3d15fda9d283525628d62c8a043cd447cc889b68f756a8707baf91f61"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.3/baton-netsuite-v0.7.3-darwin-arm64.zip"
-      sha256 "01b34fb6e4eaa691979f1b548db141d064a7f95357f2daab63e4b667265b1f08"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.4/baton-netsuite-v0.7.4-darwin-arm64.zip"
+      sha256 "1d81c1e1d430ec09c9323f408eb683290be56579c3ec5d1419ac0f238de05767"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.3/baton-netsuite-v0.7.3-linux-amd64.tar.gz"
-      sha256 "7004399216f087ceb19fc2b3822cccbe7e3dcbec0de4ff681779b8586defc768"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.4/baton-netsuite-v0.7.4-linux-amd64.tar.gz"
+      sha256 "0781ebcc3bdcf580d3e8244fe2bbb95cd373d38661f0a21eb022e5b3857b30fa"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.3/baton-netsuite-v0.7.3-linux-arm64.tar.gz"
-      sha256 "d212eebde937bcada379db1d3d9c0365181b1eab0151ab23bd34da1116274a40"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-netsuite/v0.7.4/baton-netsuite-v0.7.4-linux-arm64.tar.gz"
+      sha256 "f3c0a34d33c2d52540248f1b47a167ede00536522f817e6ee52f846819d5438a"
     end
   end
 

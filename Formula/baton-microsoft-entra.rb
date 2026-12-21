@@ -2,27 +2,27 @@
 class BatonMicrosoftEntra < Formula
   desc "ConductorOne baton-microsoft-entra connector"
   homepage "https://conductorone.com"
-  version "0.3.9"
+  version "0.3.10"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.9/baton-microsoft-entra-v0.3.9-darwin-amd64.zip"
-      sha256 "0fc08f2aaf68c6eb9d37022d1e9f88245367ebd39b947a28c7dbfbfd825ea15c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.10/baton-microsoft-entra-v0.3.10-darwin-amd64.zip"
+      sha256 "8bf3cbfa22dc2cb73418910b570ea2e7ca3584f6cd061f558a79441fb5a857f3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.9/baton-microsoft-entra-v0.3.9-darwin-arm64.zip"
-      sha256 "12a64350c9946f9a9f5d42a7da42c140cd1e116e061f71d06e579f30ce9c966c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.10/baton-microsoft-entra-v0.3.10-darwin-arm64.zip"
+      sha256 "e50dd5a291fa822954fa3fe5f1d991d19106201830633ea997d5d11b7f65a9b6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.9/baton-microsoft-entra-v0.3.9-linux-amd64.tar.gz"
-      sha256 "72dffa99879f6e09a0b807b5e11aad0a6662ba98bfc5bcf73e9db3cad19a4868"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.10/baton-microsoft-entra-v0.3.10-linux-amd64.tar.gz"
+      sha256 "f84eec70ca0500ac1978eb7b78446bd2c463212423eb1aec3e68a8c48ef44599"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.9/baton-microsoft-entra-v0.3.9-linux-arm64.tar.gz"
-      sha256 "efbb2f73fb40528d20d5ae1ba4f9c98044cd48cb01fdec40a239dde7579df795"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-microsoft-entra/v0.3.10/baton-microsoft-entra-v0.3.10-linux-arm64.tar.gz"
+      sha256 "9a294404dbb78c0ecd6530b4f542b7f4122ff10c11b76098264a255c2eb5ce2b"
     end
   end
 
