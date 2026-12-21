@@ -2,27 +2,27 @@
 class BatonSlack < Formula
   desc "ConductorOne baton-slack connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.4.0/baton-slack-v0.4.0-darwin-amd64.zip"
-      sha256 "5e84c77af6674e5b0c19eb384919d37eef69e13bfbca9d7d4bb6a6b916fd5d3f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-darwin-amd64.zip"
+      sha256 "ef23a49ac5a73b817ac58ae0a0d95495e69a1e736d37926aa7cbd91528748f11"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.4.0/baton-slack-v0.4.0-darwin-arm64.zip"
-      sha256 "3e10bf6cf55276f1a6a192bf9ec98f861ba4230e8a5735b40a5073a0dc60a1d4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-darwin-arm64.zip"
+      sha256 "1135fd7e21f7ca3f5ee1266b692d47da2c6bc0c9fc1126e925b9d93a13af3f45"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.4.0/baton-slack-v0.4.0-linux-amd64.tar.gz"
-      sha256 "e78922e028492f7e3fd01f352bb22110f0610a67ad0bde93f303fa17c4f4551b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-linux-amd64.tar.gz"
+      sha256 "5d3da36ab524c418a34385fec5f9036f539f2152a0bbad7da36397812275a702"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.4.0/baton-slack-v0.4.0-linux-arm64.tar.gz"
-      sha256 "4639af2195af2c58a4a120eb101835f9bc13d65c510814a1b1ee8c9099101c58"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-linux-arm64.tar.gz"
+      sha256 "61156ff268374af2062e1be35992e173d7bbc917ac10a0a1055e191510dbed75"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonOkta < Formula
   desc "ConductorOne baton-okta connector"
   homepage "https://conductorone.com"
-  version "0.7.2"
+  version "0.7.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.2/baton-okta-v0.7.2-darwin-amd64.zip"
-      sha256 "5bab0c4b874d5603f84769ac54a1bdf8bc825a0a9965a26c1e5bf5b283ed2352"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.3/baton-okta-v0.7.3-darwin-amd64.zip"
+      sha256 "544d2b1647970363965a6412b9a6e4a72d2fb191ebd9a0a2dac1feaf14209a21"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.2/baton-okta-v0.7.2-darwin-arm64.zip"
-      sha256 "90afd8fee49f5bc2fb7061c0f7781f5b728d8bd785130b10808f61d7ed5256b6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.3/baton-okta-v0.7.3-darwin-arm64.zip"
+      sha256 "0b3750345fa4d2859d37cabd4b7f2d95855137ec30cea6827ef3359072c1f9c1"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.2/baton-okta-v0.7.2-linux-amd64.tar.gz"
-      sha256 "cd35fb5bacaaef4e6ac089e6a56f4169a1497383e1fc58ecf58910c06cbd54e3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.3/baton-okta-v0.7.3-linux-amd64.tar.gz"
+      sha256 "53b50436b018fdac086a4d977169b1464566c411d68c99bf14b2348c1e2d2f3d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.2/baton-okta-v0.7.2-linux-arm64.tar.gz"
-      sha256 "3a4174e53e1c6eef606e59d4c40b9e5fab6342f7a64f001b0f6c381e83370744"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta/v0.7.3/baton-okta-v0.7.3-linux-arm64.tar.gz"
+      sha256 "9d2b6f120f32b41b8c95e8ce93992d31b9899912729e20a8c71270770918c2d7"
     end
   end
 
