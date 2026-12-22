@@ -2,27 +2,27 @@
 class BatonUkg < Formula
   desc "ConductorOne baton-ukg connector"
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.1/baton-ukg-v0.3.1-darwin-amd64.zip"
-      sha256 "36479d7f37a73e5720a226abb0b59c9f2ae659bba3a2b5893036cf96a352e7d3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.2/baton-ukg-v0.3.2-darwin-amd64.zip"
+      sha256 "3b3baa8d53f01587d69d53d929178f63758e7816b7e8ffb962f3ee4a593d4cf7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.1/baton-ukg-v0.3.1-darwin-arm64.zip"
-      sha256 "50113e8e1de3162d521c82666c8d945d328987509922b25d9374cc4e81289ce1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.2/baton-ukg-v0.3.2-darwin-arm64.zip"
+      sha256 "ae1ba2ee0cb12b0dbe109c2ed4d8131d6c24ad6c94e49b1548b1269a33a845bc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.1/baton-ukg-v0.3.1-linux-amd64.tar.gz"
-      sha256 "99d286e2a2e38dd589d5c184c72e1bb49713d7f64ab1d941ba2c3ac97a620b53"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.2/baton-ukg-v0.3.2-linux-amd64.tar.gz"
+      sha256 "a7327b6f80c5e569c973cbcb3ff30509cfa69a25b944fc687b2a7bc90c0fe58f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.1/baton-ukg-v0.3.1-linux-arm64.tar.gz"
-      sha256 "f5df37569d7ddab936960ff41c0a3196db90e717f72735bfc5867dcf3769256d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ukg/v0.3.2/baton-ukg-v0.3.2-linux-arm64.tar.gz"
+      sha256 "b19e38bc1d74bc72ad14b66433b6fb92bab38549e67e2b6f0e29d086dff9e577"
     end
   end
 
