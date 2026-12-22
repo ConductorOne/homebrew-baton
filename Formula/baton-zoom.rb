@@ -2,27 +2,27 @@
 class BatonZoom < Formula
   desc "ConductorOne baton-zoom connector"
   homepage "https://conductorone.com"
-  version "0.5.5"
+  version "0.5.6"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.5/baton-zoom-v0.5.5-darwin-amd64.zip"
-      sha256 "17ab624628e37990a19488792074a89e9d65676198278e8118e9e3d14714dd82"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.6/baton-zoom-v0.5.6-darwin-amd64.zip"
+      sha256 "861601f596e04a000294377b1d569a427f6df8c807def0a51287fbdc853a8d70"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.5/baton-zoom-v0.5.5-darwin-arm64.zip"
-      sha256 "0144fe909a9c75abf3ee28d0cd83049e655fd2cd461f12588111bbec4d98621f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.6/baton-zoom-v0.5.6-darwin-arm64.zip"
+      sha256 "eeb6fdc5e81294d463feadb972e4620b5a99fcc1dd7b58c999d3db6214bd8e29"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.5/baton-zoom-v0.5.5-linux-amd64.tar.gz"
-      sha256 "ce9861b81ae9d5557e88573221b3aedf73522c3c83a8fb73fab9d9f04392d0f6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.6/baton-zoom-v0.5.6-linux-amd64.tar.gz"
+      sha256 "a3feb88e7d30fa18fdfc71001634f33bf388118dd40f73609d51a2bc8a705c4c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.5/baton-zoom-v0.5.5-linux-arm64.tar.gz"
-      sha256 "488f271529c50e0d7aadf75dd68d2817e9dcccf50c4b4aea186b8772f723d178"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-zoom/v0.5.6/baton-zoom-v0.5.6-linux-arm64.tar.gz"
+      sha256 "2b03cf0faad1f6503176ce7870d340a5fad456a2d5a5462ce89a0245479543c1"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonJira < Formula
   desc "ConductorOne baton-jira connector"
   homepage "https://conductorone.com"
-  version "0.5.8"
+  version "0.5.9"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.8/baton-jira-v0.5.8-darwin-amd64.zip"
-      sha256 "57cbc4f199b8cc4f40e89c89983dd628b5d8dc4931f45f4fe5c9e791b405714a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.9/baton-jira-v0.5.9-darwin-amd64.zip"
+      sha256 "55d64140662c6497e5bf6e84d8edfb4b9685f543de2e7fa20f0f003d36aeb3d3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.8/baton-jira-v0.5.8-darwin-arm64.zip"
-      sha256 "6d8f4984f7b93da8ee7f0138745913debbd22ec6d2bf239d65a2f4535f770ec9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.9/baton-jira-v0.5.9-darwin-arm64.zip"
+      sha256 "54260805e313cee3b00c435e7a5301c92d7a29b43bca62851e02410b7769303b"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.8/baton-jira-v0.5.8-linux-amd64.tar.gz"
-      sha256 "92f0ca0efcebb37becc49d8c5d2ca952a3519d2f9667b5ae64e117b49a066da2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.9/baton-jira-v0.5.9-linux-amd64.tar.gz"
+      sha256 "6d6652013a5c64c980ebdb2f943bbaded6715caf3c5793bbc532b404f5ac71e5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.8/baton-jira-v0.5.8-linux-arm64.tar.gz"
-      sha256 "24039b8628e36e25a7f246001de934ff49b9580df80c11c37fa817965a8a116c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira/v0.5.9/baton-jira-v0.5.9-linux-arm64.tar.gz"
+      sha256 "6b595e7cc6f4f6727dbebfaba29204010354721b5c9b8b080412d2ceb545e2dd"
     end
   end
 

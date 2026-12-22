@@ -2,27 +2,27 @@
 class BatonIsland < Formula
   desc "ConductorOne baton-island connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.1/baton-island-v0.1.1-darwin-amd64.zip"
-      sha256 "8668793fc44e66c3712b4d912d54764402bb5c68de59ba4c7db3908cd38f008b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.2/baton-island-v0.1.2-darwin-amd64.zip"
+      sha256 "ab012d20899380f3ad703d63a990adb85f84a925eb27e912e3f1468ecb54f59b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.1/baton-island-v0.1.1-darwin-arm64.zip"
-      sha256 "6cb58e4afed618fdf0b8896d025348125fdae931206e589f853471dcdd4d0826"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.2/baton-island-v0.1.2-darwin-arm64.zip"
+      sha256 "1f22ae9cd24f2eed14b6ff917a34e7fcd026b7d5785fc663ad835be3f5e21918"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.1/baton-island-v0.1.1-linux-amd64.tar.gz"
-      sha256 "180750d05a4065b26d6c29cc4ff28affef087ba08ecc5889288c9d4e554aa22b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.2/baton-island-v0.1.2-linux-amd64.tar.gz"
+      sha256 "4b54d9878ea9efa112b666d5d75f016edbab08049df4c249f7900ec40db5b8d4"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.1/baton-island-v0.1.1-linux-arm64.tar.gz"
-      sha256 "a4165bd74dc770517663f023b221e4565ddebf7453d74890c5f5f6f32ddc7ce1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-island/v0.1.2/baton-island-v0.1.2-linux-arm64.tar.gz"
+      sha256 "affd86de24aa2b6e90988c968fea623b7d5ce8a4ac75d887faa00a75809802ba"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonFreshbooks < Formula
   desc "ConductorOne baton-freshbooks connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.3.0/baton-freshbooks-v0.3.0-darwin-amd64.zip"
-      sha256 "8afc7ae030d2e61f9ece71104b76a3cc9e78975b29c34ba3568474ecc771be2c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.4.0/baton-freshbooks-v0.4.0-darwin-amd64.zip"
+      sha256 "72bce26427bd504a2847795e7b31cde384150abb2f0fc9c0f8f0c629076ba40e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.3.0/baton-freshbooks-v0.3.0-darwin-arm64.zip"
-      sha256 "a3221e6a587efef33dc710a7178730ab33c51b494fed2c012eed3659dd86bf5b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.4.0/baton-freshbooks-v0.4.0-darwin-arm64.zip"
+      sha256 "f8e9255fded469da9193b5880d3bd47eea70b2b082cf450011221eeec765a92f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.3.0/baton-freshbooks-v0.3.0-linux-amd64.tar.gz"
-      sha256 "3369f4c84c2faaae28e1b6100a8cb296b89ed1b9b165efc52045b58786b52401"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.4.0/baton-freshbooks-v0.4.0-linux-amd64.tar.gz"
+      sha256 "b058068d3e3e454117d15f0e40281f4a953b716aca521f4c3e85af4c2c59bbb7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.3.0/baton-freshbooks-v0.3.0-linux-arm64.tar.gz"
-      sha256 "ecfbbc59bec2e23461a150c84e11e33116eb5bdbf9bb2bb370ae1689601b2fea"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-freshbooks/v0.4.0/baton-freshbooks-v0.4.0-linux-arm64.tar.gz"
+      sha256 "0cb9c0622d233b69e8391146c77856598584ff7a00890657127d0f3cefae276f"
     end
   end
 

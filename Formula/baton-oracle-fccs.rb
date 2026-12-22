@@ -2,27 +2,27 @@
 class BatonOracleFccs < Formula
   desc "ConductorOne baton-oracle-fccs connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.2.0/baton-oracle-fccs-v0.2.0-darwin-amd64.zip"
-      sha256 "2d0141b0dd516bee3fd6c47c2889413f72a03e22d02d2e7b5cde69384f0a88c9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.3.0/baton-oracle-fccs-v0.3.0-darwin-amd64.zip"
+      sha256 "cc9c4e729634ddf4e332c4d00c76b54c4981f87a5aeecdbe26fd2090f7ad2324"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.2.0/baton-oracle-fccs-v0.2.0-darwin-arm64.zip"
-      sha256 "60d8f9701fe5ebc69d77695be5eea415d4095b9e60f0c197d98d7db323552905"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.3.0/baton-oracle-fccs-v0.3.0-darwin-arm64.zip"
+      sha256 "4be589b006d3a0715e249a2a9fb701d6249ac46e0337fed4191bc2a04183d16a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.2.0/baton-oracle-fccs-v0.2.0-linux-amd64.tar.gz"
-      sha256 "63c6bedd86b07ad861fbc7da006068cb844eeaa16ed974525fc0633ec6115a39"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.3.0/baton-oracle-fccs-v0.3.0-linux-amd64.tar.gz"
+      sha256 "b63525f54f210fb38ce06edd12d8f13caaf5a916cd31415f9a819d5113220785"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.2.0/baton-oracle-fccs-v0.2.0-linux-arm64.tar.gz"
-      sha256 "83011b141ecb8d2b11fa7688c159b86c5db7211cc5774c0c3422d5c4de3886be"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fccs/v0.3.0/baton-oracle-fccs-v0.3.0-linux-arm64.tar.gz"
+      sha256 "d5c5e07c56cbbb4a31a864fa11a7e9481be55fc96766d9e87d23834e8033abd9"
     end
   end
 

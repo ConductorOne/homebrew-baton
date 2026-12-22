@@ -2,27 +2,27 @@
 class BatonWrike < Formula
   desc "ConductorOne baton-wrike connector"
   homepage "https://conductorone.com"
-  version "0.0.5"
+  version "0.0.6"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.5/baton-wrike-v0.0.5-darwin-amd64.zip"
-      sha256 "6c810bfd239ec9f521e4d35d113362e37160d9c6817bd5f56875d40462353d38"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.6/baton-wrike-v0.0.6-darwin-amd64.zip"
+      sha256 "da509ba954aa89c87b2e1ddd33524c18fe1a215f33c0d7c62bfd25fec6c2a810"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.5/baton-wrike-v0.0.5-darwin-arm64.zip"
-      sha256 "30ade29900ae0e7e7adce5d0fdf6b0cba470d30addf1e5dc9674363ceba7bf6e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.6/baton-wrike-v0.0.6-darwin-arm64.zip"
+      sha256 "be36e80e94e4a35565d7ce1c3e2457e7095de2da521c558647c99f2ce27ad6a2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.5/baton-wrike-v0.0.5-linux-amd64.tar.gz"
-      sha256 "49614f56bd2aabed0b81e6d0402070bd75e0bd7be27d82e2c9cc9f421fb138c0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.6/baton-wrike-v0.0.6-linux-amd64.tar.gz"
+      sha256 "d0d523d57b1aa6562749eaa2c991e3329b3a252bb176895f9f89b11630094c59"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.5/baton-wrike-v0.0.5-linux-arm64.tar.gz"
-      sha256 "6f0b7ccd9f6ee72e2b5e808d73fad0af438511d62c8f1184986217de8334db9f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-wrike/v0.0.6/baton-wrike-v0.0.6-linux-arm64.tar.gz"
+      sha256 "87418de00530013473b5453d8081feb184874cda523b0dafccd2f89e9dcf7265"
     end
   end
 

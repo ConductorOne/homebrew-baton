@@ -2,27 +2,27 @@
 class BatonDiscourse < Formula
   desc "ConductorOne baton-discourse connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.1/baton-discourse-v0.1.1-darwin-amd64.zip"
-      sha256 "ac5a0bb09aa4c9015a997470ba7793fbec867cf0bfc15a02d23d19d7625a05e5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.2/baton-discourse-v0.1.2-darwin-amd64.zip"
+      sha256 "1975e21e6ef257d283168b39090856da3ac4402bf1e6944d1085b0d427f5a0d6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.1/baton-discourse-v0.1.1-darwin-arm64.zip"
-      sha256 "3ed3825e832bf7856d2bd8f53e49d7d07987e9eb75e9863f12df6e2ea97b7a3f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.2/baton-discourse-v0.1.2-darwin-arm64.zip"
+      sha256 "60d4b4a00797c12bd4bd60c81b2ea1000542b140cc316fd5896c1b5207682b23"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.1/baton-discourse-v0.1.1-linux-amd64.tar.gz"
-      sha256 "165d13471f4f4c03d22fb2a55344ba81122f57c8f081bd36b9b38681b406bfe3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.2/baton-discourse-v0.1.2-linux-amd64.tar.gz"
+      sha256 "55ac967834b522a9aab79eee4586f7ac49f7cdd7789ecbcb532e41c44d0b1fae"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.1/baton-discourse-v0.1.1-linux-arm64.tar.gz"
-      sha256 "2f2107dda5d7d58f045cb883d00eeb6cc001c479e8541c133158310235c9778e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-discourse/v0.1.2/baton-discourse-v0.1.2-linux-arm64.tar.gz"
+      sha256 "83b94a457899b79c54a558b52408412944779f521d5575ea1ea4a8f9ba4a2142"
     end
   end
 

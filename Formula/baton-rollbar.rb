@@ -2,27 +2,27 @@
 class BatonRollbar < Formula
   desc "ConductorOne baton-rollbar connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.1/baton-rollbar-v0.1.1-darwin-amd64.zip"
-      sha256 "52c8917a54ad86d4f16c4b565036e466656fc5343fc41bb08ce8276554f90816"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.2/baton-rollbar-v0.1.2-darwin-amd64.zip"
+      sha256 "8d142d5f76cbd6a1b1d3726ab0056d51df1cb7c568f52384a96f57ad78f030e8"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.1/baton-rollbar-v0.1.1-darwin-arm64.zip"
-      sha256 "9e53a19274ff9d5237adc6a512b26ff64c19a12d88162b386c6cd22014c43298"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.2/baton-rollbar-v0.1.2-darwin-arm64.zip"
+      sha256 "ef1a891e4238dce844543d9946ec2f7152ed19fd872944f0467460750d81c2d2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.1/baton-rollbar-v0.1.1-linux-amd64.tar.gz"
-      sha256 "79bacd0d108b2be5328261302431fe8373b7159075d921ad7dd7475410f18273"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.2/baton-rollbar-v0.1.2-linux-amd64.tar.gz"
+      sha256 "ad8d05b8c92c6a0160e8539664d3a16b7446d453a32e391b207f3c94ed3d063b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.1/baton-rollbar-v0.1.1-linux-arm64.tar.gz"
-      sha256 "6e4376f04193e725867d23bf4c1b783e8a3186046a6d3a71d457e23174a80041"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rollbar/v0.1.2/baton-rollbar-v0.1.2-linux-arm64.tar.gz"
+      sha256 "7ff740425f93275fdb2379483f5be02d78cba7ed93b2b8a51d65c7025c2b8e0d"
     end
   end
 

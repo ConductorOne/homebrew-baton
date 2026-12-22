@@ -2,27 +2,27 @@
 class BatonElastic < Formula
   desc "ConductorOne baton-elastic connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.2.0/baton-elastic-v0.2.0-darwin-amd64.zip"
-      sha256 "6e458fc0797a3582a3ffcb590b18b93606424a430f2f5acdc1e773fd2fc425ce"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.3.0/baton-elastic-v0.3.0-darwin-amd64.zip"
+      sha256 "23b21161cad9da50e49693e3a9391167da1ab2d1923cefbfb26f0a76febcfb49"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.2.0/baton-elastic-v0.2.0-darwin-arm64.zip"
-      sha256 "d7127fa64005063d820bcb49484411d5e8c9aff4934ebb451a53cd62a2514080"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.3.0/baton-elastic-v0.3.0-darwin-arm64.zip"
+      sha256 "8a2a3621d2bb55b1f02afcae7daf6ed07857f93ed5db6d14ca56166e720db8ee"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.2.0/baton-elastic-v0.2.0-linux-amd64.tar.gz"
-      sha256 "2bf07ac5b7e9c257f4eab54651656760471c24492314c1fcdb130e8d7febe361"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.3.0/baton-elastic-v0.3.0-linux-amd64.tar.gz"
+      sha256 "2bd4b3cbf31d53fe70c91da564f5138f6bba4b09a20d74d91d032673fed833b9"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.2.0/baton-elastic-v0.2.0-linux-arm64.tar.gz"
-      sha256 "873e2170e638bd92435c383a85a342d8c970bb507e2feb44109f9ba680317b1c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-elastic/v0.3.0/baton-elastic-v0.3.0-linux-arm64.tar.gz"
+      sha256 "b6698fc66b5a4b21538832511f9001ec1ff022c26c2d620008f52613e1206c8d"
     end
   end
 

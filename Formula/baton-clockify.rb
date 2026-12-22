@@ -2,27 +2,27 @@
 class BatonClockify < Formula
   desc "ConductorOne baton-clockify connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.1/baton-clockify-v0.1.1-darwin-amd64.zip"
-      sha256 "d1e9b538f1b054ddad2b8cb04fc701ef3be1a6ed7087c888142c3f605eb59a52"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.2/baton-clockify-v0.1.2-darwin-amd64.zip"
+      sha256 "e645ef7fec876bfc1d19ff8f0e4aa2bd7e26cd29824c49b1b2f0e04125e40e8d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.1/baton-clockify-v0.1.1-darwin-arm64.zip"
-      sha256 "4c1515997e6b2b282e3320a429e644ca589b9ee3f121ca937efd01e014402ce6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.2/baton-clockify-v0.1.2-darwin-arm64.zip"
+      sha256 "e20aab484304e3dc35494c04b16ce0625d12fa69c4da19ac3123d96b21d51727"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.1/baton-clockify-v0.1.1-linux-amd64.tar.gz"
-      sha256 "c63bdbc0a10c0bca46aa93f4c853b9c1a5a73a075a02262e591588c229ac70b4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.2/baton-clockify-v0.1.2-linux-amd64.tar.gz"
+      sha256 "837acb2a5c6961c981d61e0cb5a62dcd30842d58bea8ffb0a80f63ebf0cd1400"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.1/baton-clockify-v0.1.1-linux-arm64.tar.gz"
-      sha256 "84e066b1547b322c1231457f40fcd96d73aa1c56ec637740d64bd67e770f9e00"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clockify/v0.1.2/baton-clockify-v0.1.2-linux-arm64.tar.gz"
+      sha256 "276826c51eebcb1c805891e807d2738db39198ac736aed32ca7c17ab5875a638"
     end
   end
 

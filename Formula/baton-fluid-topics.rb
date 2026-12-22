@@ -2,27 +2,27 @@
 class BatonFluidTopics < Formula
   desc "ConductorOne baton-fluid-topics connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.5.0/baton-fluid-topics-v0.5.0-darwin-amd64.zip"
-      sha256 "1ec549df9ae3660cd827adab65047072a1440fd85db9f7d0c0305b8ad53786d3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.6.0/baton-fluid-topics-v0.6.0-darwin-amd64.zip"
+      sha256 "a013dbd1d409aaea9233c924bfcfd742a6a267d805b38540bbd4fad0c08b57dc"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.5.0/baton-fluid-topics-v0.5.0-darwin-arm64.zip"
-      sha256 "5f35d7e83b159c153bd867aba2a36f0b19378ca9dfaab91f861fccd5ca68fc70"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.6.0/baton-fluid-topics-v0.6.0-darwin-arm64.zip"
+      sha256 "8b446db257ac9fa07a450a311cbebd66ae31720d88bfd800e1a7e79636f266d1"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.5.0/baton-fluid-topics-v0.5.0-linux-amd64.tar.gz"
-      sha256 "6fe008411dd355351d9597d42f2e2911e935b1f71a9daf01ee59f1e4d3386174"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.6.0/baton-fluid-topics-v0.6.0-linux-amd64.tar.gz"
+      sha256 "b6a2c41c911b31aeba103f2be8a4c1f690a57fc9edd673606f774110614af8a4"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.5.0/baton-fluid-topics-v0.5.0-linux-arm64.tar.gz"
-      sha256 "5572e71ff9cf6c27804392987061d4ee930944ca8fd3aee74f44ec6f649cb7cd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fluid-topics/v0.6.0/baton-fluid-topics-v0.6.0-linux-arm64.tar.gz"
+      sha256 "18cdd701e4c2b80350d07f4394556c22590ca0b284bb755dd9cd16f28a6edd70"
     end
   end
 

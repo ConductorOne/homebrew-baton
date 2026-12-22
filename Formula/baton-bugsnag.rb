@@ -2,27 +2,27 @@
 class BatonBugsnag < Formula
   desc "ConductorOne baton-bugsnag connector"
   homepage "https://conductorone.com"
-  version "0.1.3"
+  version "0.1.4"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.3/baton-bugsnag-v0.1.3-darwin-amd64.zip"
-      sha256 "44e95eaf93399cfce64efc8a36900a0e2450e3071b8b3beb433a773b7a018a94"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.4/baton-bugsnag-v0.1.4-darwin-amd64.zip"
+      sha256 "ac36bb3e640aba52b9a70289c5510fda3491488112cf83b9e79e1a1f69716106"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.3/baton-bugsnag-v0.1.3-darwin-arm64.zip"
-      sha256 "92eeea59838a68f03314c7a821ea7359573383f81a97e5d7b47a0442007aaf30"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.4/baton-bugsnag-v0.1.4-darwin-arm64.zip"
+      sha256 "0579d8394b565cc982728689b2a95f25517bda28a4cc5ce6ce0a807dcb8ec342"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.3/baton-bugsnag-v0.1.3-linux-amd64.tar.gz"
-      sha256 "e0860649171c02fda3349993116d545fd32e43953c9712f35e4eefb2ca16f8c9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.4/baton-bugsnag-v0.1.4-linux-amd64.tar.gz"
+      sha256 "74e032f2063f640d359d6080a07387ce792a701f7d9749d6713b5d7297c6405d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.3/baton-bugsnag-v0.1.3-linux-arm64.tar.gz"
-      sha256 "5ddde9e9387ab771d6c3ef026ef1c1f53b7c6baf3603bea66eb314ed8924b6af"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-bugsnag/v0.1.4/baton-bugsnag-v0.1.4-linux-arm64.tar.gz"
+      sha256 "767cde62853dcbfb40feb98a3b2d05cb4a8ece40c685e031809f5cdbcc4ef3ce"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonSigmacomputing < Formula
   desc "ConductorOne baton-sigmacomputing connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.4.0/baton-sigmacomputing-v0.4.0-darwin-amd64.zip"
-      sha256 "c9d780fe30be0c1985d57df450ffd8b5073a0d681a9db4f03046079fe4a59576"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.5.0/baton-sigmacomputing-v0.5.0-darwin-amd64.zip"
+      sha256 "4692550f5a16009a735900c0e1ddef53b4c4e77f68195c3b45f69f37095cdb61"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.4.0/baton-sigmacomputing-v0.4.0-darwin-arm64.zip"
-      sha256 "73c78ad97bb58cc3caf0eede2bda6734d2dba0e443f0c790620e24c56192df85"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.5.0/baton-sigmacomputing-v0.5.0-darwin-arm64.zip"
+      sha256 "849166cc11ad0baa0f617b96ec238f61cd2cbf04f317681727babfd87b7488ab"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.4.0/baton-sigmacomputing-v0.4.0-linux-amd64.tar.gz"
-      sha256 "e26ff67cefdf37d84b74126b742cfd9491aa665d4a228f295a53a8f6ff38a7b6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.5.0/baton-sigmacomputing-v0.5.0-linux-amd64.tar.gz"
+      sha256 "ac112f454a782cc7d7aa5c414bb3b188dcc3805b3e7fb962c5acd89dfa6e2a3e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.4.0/baton-sigmacomputing-v0.4.0-linux-arm64.tar.gz"
-      sha256 "79bd35ddf7c6d3ba9053b15f431f56a09b5ed1fbb49285fd94016709c10f8a3a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sigmacomputing/v0.5.0/baton-sigmacomputing-v0.5.0-linux-arm64.tar.gz"
+      sha256 "8321b9e793dd251ec0d3461971f5fd01abfc84ba0023d14461257e8f91131840"
     end
   end
 

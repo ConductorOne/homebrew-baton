@@ -2,27 +2,27 @@
 class BatonFlagsmith < Formula
   desc "ConductorOne baton-flagsmith connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.1/baton-flagsmith-v0.1.1-darwin-amd64.zip"
-      sha256 "a2c33fc380a29ea7925cab06d7c5d1427be51ed5b060f3d38124c7df06f9eb3e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.2/baton-flagsmith-v0.1.2-darwin-amd64.zip"
+      sha256 "457301cab0a771b0c1abdf1ae9da1e5417266eda764989206f0927e253608507"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.1/baton-flagsmith-v0.1.1-darwin-arm64.zip"
-      sha256 "31402ef4d25104ebb64c0796ea72a4b9f52ba2d4114687f8feb4e965752b97b0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.2/baton-flagsmith-v0.1.2-darwin-arm64.zip"
+      sha256 "75c684c5a355bbdb5fb291e455a6bb0f349b76c6cacaf295fc4521f23d2e7ad5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.1/baton-flagsmith-v0.1.1-linux-amd64.tar.gz"
-      sha256 "f4029a32f25ca50b88530dc1dc0480ecef779f82c7636be77a9e62e1b1fb683f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.2/baton-flagsmith-v0.1.2-linux-amd64.tar.gz"
+      sha256 "480e324feaffb8684924b759b117c71d5f9d4a44e636763d28a3ef48c6c943db"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.1/baton-flagsmith-v0.1.1-linux-arm64.tar.gz"
-      sha256 "43818a3e946343c79c7c7409a402a48044083ff89b08918efa4a044043694691"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-flagsmith/v0.1.2/baton-flagsmith-v0.1.2-linux-arm64.tar.gz"
+      sha256 "a727660068b269ca6c19bd44d7464f17b42d949df142dc18234536aa1b4c8b9c"
     end
   end
 

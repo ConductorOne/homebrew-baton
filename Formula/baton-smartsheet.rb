@@ -2,27 +2,27 @@
 class BatonSmartsheet < Formula
   desc "ConductorOne baton-smartsheet connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.3.0/baton-smartsheet-v0.3.0-darwin-amd64.zip"
-      sha256 "72dccd6addffef2f5477d568022b3abd0d5337bb2af133ddde6cfdbd3effd805"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.4.0/baton-smartsheet-v0.4.0-darwin-amd64.zip"
+      sha256 "8cd62d7f4b6b202055f4127383fd63d835cf453bc0be0b0d188180a1a28a4700"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.3.0/baton-smartsheet-v0.3.0-darwin-arm64.zip"
-      sha256 "4fd6a3a7c9cd19efbb996b437cc512dab927248a9c56919a722bd112970dede0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.4.0/baton-smartsheet-v0.4.0-darwin-arm64.zip"
+      sha256 "3384085abda4af46006768b006a1d8b401d664d6352974348bf9d408b9b78218"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.3.0/baton-smartsheet-v0.3.0-linux-amd64.tar.gz"
-      sha256 "cc62ace3faa905bd142f2890322fedaffa0079ad95ed31ed651d88b7832d23d9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.4.0/baton-smartsheet-v0.4.0-linux-amd64.tar.gz"
+      sha256 "41597946f15f5c36d21c23dbb0940e620ce75339dd572e86ae8768784ad39f46"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.3.0/baton-smartsheet-v0.3.0-linux-arm64.tar.gz"
-      sha256 "2d1953396c11d3e1fc18cf374892b73fc914481954877f600c15c482baa259fa"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-smartsheet/v0.4.0/baton-smartsheet-v0.4.0-linux-arm64.tar.gz"
+      sha256 "e7e60955dc8b3c9b0085316bfb14372f9b9b7bcc78df7db867da95c1d290dd07"
     end
   end
 

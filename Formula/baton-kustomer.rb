@@ -2,27 +2,27 @@
 class BatonKustomer < Formula
   desc "ConductorOne baton-kustomer connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.1/baton-kustomer-v0.1.1-darwin-amd64.zip"
-      sha256 "272b9ccd2f455ebcea6402fcc352424ef50aa3d32b496a9ff31d0d23d87414d2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.2/baton-kustomer-v0.1.2-darwin-amd64.zip"
+      sha256 "27c021dcc864f444b473b68f776a50f04a0a67961e685787527b37ad8ec68c07"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.1/baton-kustomer-v0.1.1-darwin-arm64.zip"
-      sha256 "c1ed6664c9593012ebecf1248e9c59b6814dd5aaf4edaff694633f5c3c681639"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.2/baton-kustomer-v0.1.2-darwin-arm64.zip"
+      sha256 "9e4c158af1b11560e2239d97e080d442333a3954ea68196604818b8d459c27de"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.1/baton-kustomer-v0.1.1-linux-amd64.tar.gz"
-      sha256 "25787539154fcd30c0b0485acc72c442d5ec9a89462d395c16e162068e6f152d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.2/baton-kustomer-v0.1.2-linux-amd64.tar.gz"
+      sha256 "162403b2e006adda10414eb926006f357ad32ba8c2a8eaf51e425d1968ed3f8b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.1/baton-kustomer-v0.1.1-linux-arm64.tar.gz"
-      sha256 "d112c0a0341e3f0648eeb1c0bc506398ca62cc48595d6f4ba47d886d7916a7de"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kustomer/v0.1.2/baton-kustomer-v0.1.2-linux-arm64.tar.gz"
+      sha256 "ad576bc9cbad1b84de88e3269db852193788060da550eee55a9d2451205ae13d"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonArubaCentral < Formula
   desc "ConductorOne baton-aruba-central connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.2.0/baton-aruba-central-v0.2.0-darwin-amd64.zip"
-      sha256 "6ca8ca77dfb681fbfb22f603a4c5ce39672284c87d3c30b61dd5b64051690204"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.3.0/baton-aruba-central-v0.3.0-darwin-amd64.zip"
+      sha256 "c58458ed353d7d65aa4a1801637bbddf0a31cfbfff1ae25cd8615075b35dd241"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.2.0/baton-aruba-central-v0.2.0-darwin-arm64.zip"
-      sha256 "1859ef746a5f881ee028f32073ef4f323bc19447be301356e62fe9c37ad9b532"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.3.0/baton-aruba-central-v0.3.0-darwin-arm64.zip"
+      sha256 "1850c1383044d0b812c2f88df8ce01da9cbed4e91e2a2bd5353f6cc5636d353e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.2.0/baton-aruba-central-v0.2.0-linux-amd64.tar.gz"
-      sha256 "1d35cdfd0a6aaefd2a1b736f8e5c9cfe20952cd8f8523d3d52afa8fb1604af37"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.3.0/baton-aruba-central-v0.3.0-linux-amd64.tar.gz"
+      sha256 "5ac525aec82db42fd6ca2012569f4f91943c69aa40226037ae8f2b505ca33026"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.2.0/baton-aruba-central-v0.2.0-linux-arm64.tar.gz"
-      sha256 "1470108c7fa9d141ee9ab311e83c804cf07d1e5060461c8b99d2f97ca24acf5c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aruba-central/v0.3.0/baton-aruba-central-v0.3.0-linux-arm64.tar.gz"
+      sha256 "3ffea7da204c3d70c4a245aa91a7fb959dbbf200d19e43800e1c44d7e8ca7e97"
     end
   end
 

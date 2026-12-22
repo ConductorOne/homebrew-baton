@@ -2,27 +2,27 @@
 class BatonZammad < Formula
   desc "ConductorOne baton-zammad connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.1/baton-zammad-v0.1.1-darwin-amd64.zip"
-      sha256 "030ba8cd6692a6fe71f3b6aed149c7961f22311042687980d5599eb353424a4c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.2/baton-zammad-v0.1.2-darwin-amd64.zip"
+      sha256 "8b01ddd63d338d0f24fac0976313cc44af87e7d19edf58fc73714019326966f6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.1/baton-zammad-v0.1.1-darwin-arm64.zip"
-      sha256 "09a2471585751691969988d77a9e9ac0b47c29072b3acea1bbeb98e3f4eb1f34"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.2/baton-zammad-v0.1.2-darwin-arm64.zip"
+      sha256 "b4d486e6da97bf8dc9d36116265abbe12c4240456ccf704efb56b8c8434c8f11"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.1/baton-zammad-v0.1.1-linux-amd64.tar.gz"
-      sha256 "3b039536f4a159888f742f604be814effa5a452ac745da6e27245d9ae447bd7d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.2/baton-zammad-v0.1.2-linux-amd64.tar.gz"
+      sha256 "0652226029cfb4fcb9088aca25ccf303775db15c867cc905217d20df61f4dbdc"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.1/baton-zammad-v0.1.1-linux-arm64.tar.gz"
-      sha256 "49e28b6335d898d54bbf70c6592c27f1fdf55bc910a685abd3664b68fb477fa3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zammad/v0.1.2/baton-zammad-v0.1.2-linux-arm64.tar.gz"
+      sha256 "affd7484492af12a945fc2016a1d490d898fe95c91990fef709beac97bdce01f"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonDbtCloud < Formula
   desc "ConductorOne baton-dbt-cloud connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.1/baton-dbt-cloud-v0.1.1-darwin-amd64.zip"
-      sha256 "4699b6fec8955f14ca8bce027dcc6507aeec1e151b3a80c6036d683e186e0450"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.2/baton-dbt-cloud-v0.1.2-darwin-amd64.zip"
+      sha256 "992e118b01f7e6c3e8c556db5a693df2e9f1e6f97e903172df56ec454af3c7fa"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.1/baton-dbt-cloud-v0.1.1-darwin-arm64.zip"
-      sha256 "12dd16c529bd25cef9478a09903476468d7d8e076604125c9e20dc59920d991d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.2/baton-dbt-cloud-v0.1.2-darwin-arm64.zip"
+      sha256 "ebc5b9a2d2698aae05a8ace3d3bfc499a0c1f836c563ce484ececdf2cc9c7157"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.1/baton-dbt-cloud-v0.1.1-linux-amd64.tar.gz"
-      sha256 "e4f33c188b12951815fd0b5e42be148da0a311358fed7bc277f6cfb2b991cbeb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.2/baton-dbt-cloud-v0.1.2-linux-amd64.tar.gz"
+      sha256 "4a4598aed13850fdacb1ca7b3b7af733991bc4a880a198687ef4a4d952d0366d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.1/baton-dbt-cloud-v0.1.1-linux-arm64.tar.gz"
-      sha256 "8814cc2ad6c6c31216744fde7243b09b290c6656e1c74417e93673922bff0fa2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-dbt-cloud/v0.1.2/baton-dbt-cloud-v0.1.2-linux-arm64.tar.gz"
+      sha256 "bad549eef5a4ed915304c1acd302bb3d6e96d1a3f46c796594e8e12de3d07e62"
     end
   end
 

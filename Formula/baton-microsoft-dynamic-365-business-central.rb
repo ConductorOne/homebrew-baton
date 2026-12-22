@@ -2,27 +2,27 @@
 class BatonMicrosoftDynamic365BusinessCentral < Formula
   desc "ConductorOne baton-microsoft-dynamic-365-business-central connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.1/baton-microsoft-dynamic-365-business-central-v0.1.1-darwin-amd64.zip"
-      sha256 "2ad671c94e13a4d8df0a0ec8d8a8756d5a4c34691f7a832cdbc0915ddf4ad083"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.2/baton-microsoft-dynamic-365-business-central-v0.1.2-darwin-amd64.zip"
+      sha256 "992a5cee2c6d38863dc378b2d4617db1fe3bc274b235f51b81a7890f769d4889"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.1/baton-microsoft-dynamic-365-business-central-v0.1.1-darwin-arm64.zip"
-      sha256 "4db42595d3e28aeee72efdfeef601b661c58d134fa0d45b99654139a25c2052a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.2/baton-microsoft-dynamic-365-business-central-v0.1.2-darwin-arm64.zip"
+      sha256 "a486e905705dab972353e70ae6120028dae820194a3f697b1c0107e04bdc2a85"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.1/baton-microsoft-dynamic-365-business-central-v0.1.1-linux-amd64.tar.gz"
-      sha256 "d5a23abc59d22d0a47718b5bef8e5d4df7cdc16b7eadb9b27a95a17ff3355048"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.2/baton-microsoft-dynamic-365-business-central-v0.1.2-linux-amd64.tar.gz"
+      sha256 "0a30cb5a94697231119bd8d41a687120a4644cc04e4952b6ddac3caf567480ba"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.1/baton-microsoft-dynamic-365-business-central-v0.1.1-linux-arm64.tar.gz"
-      sha256 "aacbc1c71e0a3ddac26748e3873f66228eba7703858f637278b6d195044d8d3b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-microsoft-dynamic-365-business-central/v0.1.2/baton-microsoft-dynamic-365-business-central-v0.1.2-linux-arm64.tar.gz"
+      sha256 "7b33671dc38f37a3bc6b231cd512ecdcfaf8ae3fd2993838ec46cb6f2550e36f"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonCasdoor < Formula
   desc "ConductorOne baton-casdoor connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.1/baton-casdoor-v0.1.1-darwin-amd64.zip"
-      sha256 "0a9fa24554bdd3e5ddde7a1e3f08ee82c999f679da27e6f956722af493d1c622"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.2/baton-casdoor-v0.1.2-darwin-amd64.zip"
+      sha256 "d381c4aa0f6e776b4da6e2f3a3e2475035c3ad4aad8914e3b3737331da5f9299"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.1/baton-casdoor-v0.1.1-darwin-arm64.zip"
-      sha256 "7019e01594f2ea40b2e5e60952031bbc1d148dda8951765c6bb85cdf87afa900"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.2/baton-casdoor-v0.1.2-darwin-arm64.zip"
+      sha256 "f27ffa61f1e6f058d57a99609be4518502b6ac6cef27d3f397a8ac7d51b40dd2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.1/baton-casdoor-v0.1.1-linux-amd64.tar.gz"
-      sha256 "aa2c65916b9fe75568037de6bd5aaf40c124efc0a561132105b41bb6049fcc6f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.2/baton-casdoor-v0.1.2-linux-amd64.tar.gz"
+      sha256 "cde81263d0f1a4f8b75b4f75b9d26fe7d9dc434f7294777eebebc1ef19bd5de9"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.1/baton-casdoor-v0.1.1-linux-arm64.tar.gz"
-      sha256 "d81a6b12520fe575ef735d4689d305c6988722bd2afe5fb4281dce41cf1a67a2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-casdoor/v0.1.2/baton-casdoor-v0.1.2-linux-arm64.tar.gz"
+      sha256 "be1b9e24c67aa6564841f58b3fc7b4ab705e68d808a225c8e2e075172a859991"
     end
   end
 

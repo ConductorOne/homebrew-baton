@@ -2,27 +2,27 @@
 class BatonSmartrecruiters < Formula
   desc "ConductorOne baton-smartrecruiters connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.1/baton-smartrecruiters-v0.1.1-darwin-amd64.zip"
-      sha256 "7821713f9799795aa396b6af93f2f8141e830272caf61326487dae468e848904"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.2/baton-smartrecruiters-v0.1.2-darwin-amd64.zip"
+      sha256 "5e4a182dfb13b3e78a6960a3d03a55358bb1e1dd4c14f472d80d495b73dfdaaf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.1/baton-smartrecruiters-v0.1.1-darwin-arm64.zip"
-      sha256 "d3ea23245271cfc5252e87ad7135505db68d8feb14be97ffdf234e812fcd3ba6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.2/baton-smartrecruiters-v0.1.2-darwin-arm64.zip"
+      sha256 "d7da7afe9dfee6e72c9a85ca2a86576e8cf0629325ef1d9666b17297234abbba"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.1/baton-smartrecruiters-v0.1.1-linux-amd64.tar.gz"
-      sha256 "fc86ca523cbb86cb9062cd79f860686798b61c5bb2cb9e5a93269484b9f08e84"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.2/baton-smartrecruiters-v0.1.2-linux-amd64.tar.gz"
+      sha256 "0b3d2f434326dfb4e738040f9e9d285db4a4828f83bfffcf5fa78ed0e1935c77"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.1/baton-smartrecruiters-v0.1.1-linux-arm64.tar.gz"
-      sha256 "2e43f5c42a0fcb594e72319de846a5813e4bd78278a4aae6bd968846e90fdce5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-smartrecruiters/v0.1.2/baton-smartrecruiters-v0.1.2-linux-arm64.tar.gz"
+      sha256 "3e1dae01850f261337a688320f833ed1364c9a20996c3a3641dfca6b306b0fdb"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonGocd < Formula
   desc "ConductorOne baton-gocd connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.1/baton-gocd-v0.1.1-darwin-amd64.zip"
-      sha256 "a5ee38b1c54a6edcf300f02c121d7a8adec938675e7d7aa2c3cc4d77f8fe3e40"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.2/baton-gocd-v0.1.2-darwin-amd64.zip"
+      sha256 "841733985de8844a125fc8b293be158ce4a260e4050647b63019dd2195470d9b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.1/baton-gocd-v0.1.1-darwin-arm64.zip"
-      sha256 "78839e6aaea05e97670dffa892e013ab98166f642f4534005f0dd51bca76b874"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.2/baton-gocd-v0.1.2-darwin-arm64.zip"
+      sha256 "bb6608df110f591851d4e049ff8471afdbb0b1dc0a3b131aeecfe5dbfe4312c2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.1/baton-gocd-v0.1.1-linux-amd64.tar.gz"
-      sha256 "eab3a0a83db33e3e994598822728df8a1c8e5001cdb292ec955cb77379ee9b72"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.2/baton-gocd-v0.1.2-linux-amd64.tar.gz"
+      sha256 "ee53f4616cfeb37f40a8a23125c31149c578b63b0ea274a8f504cb219d908a36"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.1/baton-gocd-v0.1.1-linux-arm64.tar.gz"
-      sha256 "791641c700198b80f0307188b214b86b1283dac2266b152e213c2c8034309fa3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gocd/v0.1.2/baton-gocd-v0.1.2-linux-arm64.tar.gz"
+      sha256 "aee97f872dff63f3ba837a6eb56a0b70e8040a19512b398b74840f92fb695924"
     end
   end
 

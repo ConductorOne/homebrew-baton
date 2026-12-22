@@ -2,27 +2,27 @@
 class BatonGrafana < Formula
   desc "ConductorOne baton-grafana connector"
   homepage "https://conductorone.com"
-  version "0.4.3"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.4.3/baton-grafana-v0.4.3-darwin-amd64.zip"
-      sha256 "324a86259e8c1c38cb7407f275e9ff1750cde327005fb435e0ce61a25d9e617a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.5.0/baton-grafana-v0.5.0-darwin-amd64.zip"
+      sha256 "933563206bdbd689a382dea3448700d0da1e67b9498edf57c180081665699064"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.4.3/baton-grafana-v0.4.3-darwin-arm64.zip"
-      sha256 "c205f8f87e5f48c9969789c7a320c37c5613ff09abec24886227ff3ab17654cf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.5.0/baton-grafana-v0.5.0-darwin-arm64.zip"
+      sha256 "faa4d85712051d5fd2f58fd82c73a49ca4d489c37050480dbe3212049d7364b8"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.4.3/baton-grafana-v0.4.3-linux-amd64.tar.gz"
-      sha256 "02218483d91046d61569d31c228a34b0e356ee898469c8ac87a2b3ce32114c6d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.5.0/baton-grafana-v0.5.0-linux-amd64.tar.gz"
+      sha256 "1a1f4a4c632d0403589cadedc8a77df9368af32766c69d8a637bd456affb9454"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.4.3/baton-grafana-v0.4.3-linux-arm64.tar.gz"
-      sha256 "7f36f692618b35d417bcbeb0f9d2f36c1a3b60bbe0424e2682f5f9b763d7c854"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-grafana/v0.5.0/baton-grafana-v0.5.0-linux-arm64.tar.gz"
+      sha256 "32ba04abce8ad7785c1d51706e64387a1fdaf73611388f2e1496946890c9f27f"
     end
   end
 

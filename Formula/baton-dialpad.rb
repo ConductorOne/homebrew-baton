@@ -2,27 +2,27 @@
 class BatonDialpad < Formula
   desc "ConductorOne baton-dialpad connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.4.0/baton-dialpad-v0.4.0-darwin-amd64.zip"
-      sha256 "274dc6c24dc8f975c7030eff000f6b811470744e23ae1b05700db52902924ed5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.5.0/baton-dialpad-v0.5.0-darwin-amd64.zip"
+      sha256 "e11e3f2f93b79d6295ca16b30bd6426d0d085fc54a42a7b40c38ec9f3c3f89f7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.4.0/baton-dialpad-v0.4.0-darwin-arm64.zip"
-      sha256 "721dbb654dd81721f722b395d361f84ea004c839abcd4ee8b7bbf8042ff9e36c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.5.0/baton-dialpad-v0.5.0-darwin-arm64.zip"
+      sha256 "dfaaea4d002c7d4c5b21d9a776a8dd2cfadf28fa1c0f81595514e2c749a8403d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.4.0/baton-dialpad-v0.4.0-linux-amd64.tar.gz"
-      sha256 "67fa4678aa7b47f70667890c98c2a266aa954d80a9967023cae036a26bd8d53c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.5.0/baton-dialpad-v0.5.0-linux-amd64.tar.gz"
+      sha256 "72f2221db6f5326bfe879c6bce485461e472ad6ed3a499a8767fb14b1c71e57e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.4.0/baton-dialpad-v0.4.0-linux-arm64.tar.gz"
-      sha256 "9b56d52c954cf50c5d9cb395884d9907e8a169c7d9a7090b104fa31d73c07896"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-dialpad/v0.5.0/baton-dialpad-v0.5.0-linux-arm64.tar.gz"
+      sha256 "40f1babcbd9cb119f98ae4424444bd1b979942010edd0a58636d26f28a914d31"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonRevpro < Formula
   desc "ConductorOne baton-revpro connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.1/baton-revpro-v0.1.1-darwin-amd64.zip"
-      sha256 "9f9041d20e988d4c606a51ea8da50c43ea228fea3207b6f9d59e0fd6d5c1b6bc"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.2/baton-revpro-v0.1.2-darwin-amd64.zip"
+      sha256 "410b8ebbc099f517050e94ff8975b53513b01b3cbdc70412693f17e772a85471"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.1/baton-revpro-v0.1.1-darwin-arm64.zip"
-      sha256 "505d9083a7906a9cd1af36670fa2ec8996870157a12c989e31aff773640fe9f1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.2/baton-revpro-v0.1.2-darwin-arm64.zip"
+      sha256 "c63d2d7ee93cd12c7f82819a055fdca7edc3059d2ea956bc05b0ea7dfd690a02"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.1/baton-revpro-v0.1.1-linux-amd64.tar.gz"
-      sha256 "e913eb866120d2a78d0ff218bc8b37152221d31495177f42e5846b2350ccaecd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.2/baton-revpro-v0.1.2-linux-amd64.tar.gz"
+      sha256 "2685941e5ceab8739b1af74dbf6deea4553ab64acb5f957b017fe109fc0de250"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.1/baton-revpro-v0.1.1-linux-arm64.tar.gz"
-      sha256 "41c084de93acedeba0f80c1f5bde3c18a6f0ee685579d03cf524a04ffe5848be"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-revpro/v0.1.2/baton-revpro-v0.1.2-linux-arm64.tar.gz"
+      sha256 "5545826534bd7b6db04e3d39080c176bf13475f82d75aeca86e2cdccd192c5d4"
     end
   end
 

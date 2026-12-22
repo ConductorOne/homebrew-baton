@@ -2,27 +2,27 @@
 class BatonReamaze < Formula
   desc "ConductorOne baton-reamaze connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.1/baton-reamaze-v0.1.1-darwin-amd64.zip"
-      sha256 "1f1c6a0b777d788fd5296b54afc7034bade7b9f65cddced91270c341af364c6c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.2/baton-reamaze-v0.1.2-darwin-amd64.zip"
+      sha256 "debc68d793bd4c1ba422bb1d09da6980ebcde91673bfab374c42c8ea9cd8468d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.1/baton-reamaze-v0.1.1-darwin-arm64.zip"
-      sha256 "53c3ec2a2a41443bf118210cf5db605818c11b05b0b2dc1d4ea75b8757c8dbdd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.2/baton-reamaze-v0.1.2-darwin-arm64.zip"
+      sha256 "0de1e0df3713d6d57f2692053a58efa65eed5ed26106ab5891c28cbc51a7baeb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.1/baton-reamaze-v0.1.1-linux-amd64.tar.gz"
-      sha256 "92daef49227b6d7c7851ece025e25046774476fceec827e25c24753b9129a3a1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.2/baton-reamaze-v0.1.2-linux-amd64.tar.gz"
+      sha256 "d8b402905b11197aa18672a73ea5a350a56bf1645e4d8774ea148f8b536c91fd"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.1/baton-reamaze-v0.1.1-linux-arm64.tar.gz"
-      sha256 "fd538006da2118d50d99cb987200f0307946b30723534b1245e71ece57e81bd2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-reamaze/v0.1.2/baton-reamaze-v0.1.2-linux-arm64.tar.gz"
+      sha256 "fb293d18e717e724031bfc6e2a9d0acf89fe130e8afb1075b6f2999dcbef572b"
     end
   end
 

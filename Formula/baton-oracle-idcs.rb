@@ -2,27 +2,27 @@
 class BatonOracleIdcs < Formula
   desc "ConductorOne baton-oracle-idcs connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.2.0/baton-oracle-idcs-v0.2.0-darwin-amd64.zip"
-      sha256 "21b139ffb1ee01557c3979f9874c635273d7f90ae4ebc9c50bf685901199d9fe"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.3.0/baton-oracle-idcs-v0.3.0-darwin-amd64.zip"
+      sha256 "3302c7f7e806214901968d3e59c8cf1be6ca86fdc11ceeec4379b1d44064d195"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.2.0/baton-oracle-idcs-v0.2.0-darwin-arm64.zip"
-      sha256 "11e7fe06c1be179c5ba0a1b359ee728530db1b1040fcc44da1cb6bcd303eb781"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.3.0/baton-oracle-idcs-v0.3.0-darwin-arm64.zip"
+      sha256 "8ed7e22118064bafc69b0ac11902c0dcb3e0bdd5eaccf9753825f5a02b92ad9e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.2.0/baton-oracle-idcs-v0.2.0-linux-amd64.tar.gz"
-      sha256 "faa634659dfc17089fca9057fd6db4c3ed6b60c0a38db5ed394873010d8d10d7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.3.0/baton-oracle-idcs-v0.3.0-linux-amd64.tar.gz"
+      sha256 "48ee2fa6007d39a1f68789871a56114378d8d0b967daf3152dbb7174096ebee5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.2.0/baton-oracle-idcs-v0.2.0-linux-arm64.tar.gz"
-      sha256 "0f1cba6416fc35e748ce8daa261fd68ba532bb87225370065fc9951dba4968bf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-idcs/v0.3.0/baton-oracle-idcs-v0.3.0-linux-arm64.tar.gz"
+      sha256 "683f9b1590eadb9e7222d0f394c833ce196a536867b8cbff3c9b6b4ed2a50ec7"
     end
   end
 

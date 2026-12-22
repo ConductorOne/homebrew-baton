@@ -2,27 +2,27 @@
 class BatonOracleFusionCloudHcm < Formula
   desc "ConductorOne baton-oracle-fusion-cloud-hcm connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.3.0/baton-oracle-fusion-cloud-hcm-v0.3.0-darwin-amd64.zip"
-      sha256 "c626466dffe8ae8a2513d7b7421cfe50b2b0a27a8b0096fc4dd0d4f941cb98ad"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.4.0/baton-oracle-fusion-cloud-hcm-v0.4.0-darwin-amd64.zip"
+      sha256 "a54cdae74bb0d4b294be13504e2d2c136f1704dc9e6ca66a17e517eb4840dad7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.3.0/baton-oracle-fusion-cloud-hcm-v0.3.0-darwin-arm64.zip"
-      sha256 "59a91efcc20041bdc992d7bbfd4be60b775c2a6e517d5992a490f4ff7322a2ac"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.4.0/baton-oracle-fusion-cloud-hcm-v0.4.0-darwin-arm64.zip"
+      sha256 "cd27975f731f64d933c169f7b6b14743c31cbac96cdd5753bf91f6197365f789"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.3.0/baton-oracle-fusion-cloud-hcm-v0.3.0-linux-amd64.tar.gz"
-      sha256 "a3359db4ade3750009d69a97ab351d3fc745c4f01dbf7b4e982c53bef54c99cd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.4.0/baton-oracle-fusion-cloud-hcm-v0.4.0-linux-amd64.tar.gz"
+      sha256 "69ce9f59305f830ed2c0eb8311bd58b5b87995cbc09ed97e26767573c60e257f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.3.0/baton-oracle-fusion-cloud-hcm-v0.3.0-linux-arm64.tar.gz"
-      sha256 "34531dfbc87779bce00a3f64f8fbea7f6567b0656f4e7b15033eb2a9fef5261d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-oracle-fusion-cloud-hcm/v0.4.0/baton-oracle-fusion-cloud-hcm-v0.4.0-linux-arm64.tar.gz"
+      sha256 "896482e3d30d96cdcd425a8768c2582d12bbcf588e4af81c9347c96e809aade9"
     end
   end
 

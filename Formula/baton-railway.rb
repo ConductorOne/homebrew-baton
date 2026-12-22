@@ -2,27 +2,27 @@
 class BatonRailway < Formula
   desc "ConductorOne baton-railway connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.1/baton-railway-v0.1.1-darwin-amd64.zip"
-      sha256 "0756ba876cbd21e7b072e4d3815d0e2f4d82b360ea1a4601db44b738ee6a4f77"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.2/baton-railway-v0.1.2-darwin-amd64.zip"
+      sha256 "21a5cd47fb1aa933d0fea98bee232a6dc12c2951b775013f91e95a4bf5660cf1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.1/baton-railway-v0.1.1-darwin-arm64.zip"
-      sha256 "2f6a55a7586d2c390ff2dfcbc11e2aff0f6ed401113374124d3d7bc980a5e68e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.2/baton-railway-v0.1.2-darwin-arm64.zip"
+      sha256 "4b6c8dfaa13457eeee6e53ddec397d66381324358d36c448dd1d617f5fb4d686"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.1/baton-railway-v0.1.1-linux-amd64.tar.gz"
-      sha256 "620ff22994a56639b0116d3909c1cdfc48f747f09455762cdfc4b631a2056531"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.2/baton-railway-v0.1.2-linux-amd64.tar.gz"
+      sha256 "387ee51748899c5b0490726323f5d263671ba488ec1ccaf2c545629ac3137628"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.1/baton-railway-v0.1.1-linux-arm64.tar.gz"
-      sha256 "cff0fec6929904f0746bd2df03c6cb1faea152ebcaa277da181ab04f7b0d46b3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-railway/v0.1.2/baton-railway-v0.1.2-linux-arm64.tar.gz"
+      sha256 "4244f19e6d33ec9e5e034ff63aee0a8d077fb470b0d5df0a164b50f1e80234a8"
     end
   end
 

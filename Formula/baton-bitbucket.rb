@@ -2,27 +2,27 @@
 class BatonBitbucket < Formula
   desc "ConductorOne baton-bitbucket connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.3.0/baton-bitbucket-v0.3.0-darwin-amd64.zip"
-      sha256 "0719d4203afd5dbd2e53d9d495b8e07d2345547f61367165030a96f59e2e937f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.4.0/baton-bitbucket-v0.4.0-darwin-amd64.zip"
+      sha256 "31aaf8961d322f5dc9ce3d65d5cb7df349e4ac8b333b8ac96d90a18c17d19824"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.3.0/baton-bitbucket-v0.3.0-darwin-arm64.zip"
-      sha256 "28d2de98f25d31a4e408e4f7d96a4ffeaf64dd36c45583ad27c29548e5b3bfee"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.4.0/baton-bitbucket-v0.4.0-darwin-arm64.zip"
+      sha256 "7c084f043d15fab48a5a882b6a9d0b4d6c70d6178b08611ff02866129381ef7d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.3.0/baton-bitbucket-v0.3.0-linux-amd64.tar.gz"
-      sha256 "a87777ec82911fe86998cb61e04c6df97b928be8d0ab6ba490c60055e694e042"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.4.0/baton-bitbucket-v0.4.0-linux-amd64.tar.gz"
+      sha256 "0c6257600ce0b8017845daae7cbb2b75320fea37a68ba5daa1672ea94d2c67b1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.3.0/baton-bitbucket-v0.3.0-linux-arm64.tar.gz"
-      sha256 "924ee911c0f88ea220c7f1e51bc85248f9cfc94d74aec1de31485cb7662ac3ee"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket/v0.4.0/baton-bitbucket-v0.4.0-linux-arm64.tar.gz"
+      sha256 "3a6be1b9380853efcee5ae222e71a40d9516270a04256c300b63f2982c743caf"
     end
   end
 

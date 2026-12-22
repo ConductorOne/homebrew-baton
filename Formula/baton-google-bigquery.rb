@@ -2,27 +2,27 @@
 class BatonGoogleBigquery < Formula
   desc "ConductorOne baton-google-bigquery connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.2.0/baton-google-bigquery-v0.2.0-darwin-amd64.zip"
-      sha256 "d4cf74085554fa8d633f45f57d543038c0388506d951f6e5172a1df85f4dff3e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.3.0/baton-google-bigquery-v0.3.0-darwin-amd64.zip"
+      sha256 "674ee33d7dda7c90fde1b5b5e624e80cd4cb9b0c40c5f4fea3e659c5fb712991"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.2.0/baton-google-bigquery-v0.2.0-darwin-arm64.zip"
-      sha256 "4f01fe550a3707594b56f53ccd97dec0cd9862858925aec987f1ae1c02366178"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.3.0/baton-google-bigquery-v0.3.0-darwin-arm64.zip"
+      sha256 "d77ec57e52b9970363c54f7768befdf8e89c195a290db61fb75924c98296fd98"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.2.0/baton-google-bigquery-v0.2.0-linux-amd64.tar.gz"
-      sha256 "1778bd700715fc9513213e7b1b0150d58053d8fd53ff1edd41d7980fc22725b1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.3.0/baton-google-bigquery-v0.3.0-linux-amd64.tar.gz"
+      sha256 "1a9824a948f5e689d303137b67fdaa6f8d0173fbaf2938e554af157e2e0ef911"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.2.0/baton-google-bigquery-v0.2.0-linux-arm64.tar.gz"
-      sha256 "bb4796692a6cc132d2b1d673ef11136c357ceb675e8436bd320e39e23ce6286e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-bigquery/v0.3.0/baton-google-bigquery-v0.3.0-linux-arm64.tar.gz"
+      sha256 "7c08056ab9c642604e87b274a6ceded79b61f5cd65ee00427fc0c854e77becef"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonShopify < Formula
   desc "ConductorOne baton-shopify connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.1/baton-shopify-v0.1.1-darwin-amd64.zip"
-      sha256 "2abd2aa524f9a6b7b41db09c3b73aaf344f97c1b604dec017060a0a906218c1c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.2/baton-shopify-v0.1.2-darwin-amd64.zip"
+      sha256 "38484cf93961fe1243ba214526c6e49a367f2cca0f96cf99fcfae24a312cb3bf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.1/baton-shopify-v0.1.1-darwin-arm64.zip"
-      sha256 "e9adbd0018dec55305293737eab8b0e21bb287815ebce02162d196258b23be8f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.2/baton-shopify-v0.1.2-darwin-arm64.zip"
+      sha256 "0e2eb940a5b495861e5496e52fa190c06b52f553a07a2cdd2f509040593cfaf4"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.1/baton-shopify-v0.1.1-linux-amd64.tar.gz"
-      sha256 "a94cdb2a4f051b69f6c569472976a132253b60e74ad0dabd22ba874533882c9f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.2/baton-shopify-v0.1.2-linux-amd64.tar.gz"
+      sha256 "df9c3ca13f8c2be5ebf0cbb86a13e3b12226dab14a7fc3d68a3a5b5e3826d9e9"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.1/baton-shopify-v0.1.1-linux-arm64.tar.gz"
-      sha256 "6730139ba5c2b4852e7cd74761780af773e3dd4883f5ac1929b389c88d4f8af5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shopify/v0.1.2/baton-shopify-v0.1.2-linux-arm64.tar.gz"
+      sha256 "a1924b61d6d34f443d3c1898b4a85e197c36f0a0f712f3901c7c595c25ea1146"
     end
   end
 

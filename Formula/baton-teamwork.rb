@@ -2,27 +2,27 @@
 class BatonTeamwork < Formula
   desc "ConductorOne baton-teamwork connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.1/baton-teamwork-v0.1.1-darwin-amd64.zip"
-      sha256 "fe7c32bca4f6214389dbab13469164212bc0b82a425cea648930a04e46adde63"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.2/baton-teamwork-v0.1.2-darwin-amd64.zip"
+      sha256 "195d34e7a921d3def513d5a52b2d69e57c7d5c5a9d8b288e1ef1eb5eca895788"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.1/baton-teamwork-v0.1.1-darwin-arm64.zip"
-      sha256 "45704ca34c0bd2f4f63b2e1b5f22f763c0062318b0887b10ecaa0faf9125ed55"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.2/baton-teamwork-v0.1.2-darwin-arm64.zip"
+      sha256 "7d7c914b20709f7ee954ed20a985f0f5a9a9ed62bae49f987305f6750f1f9f8e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.1/baton-teamwork-v0.1.1-linux-amd64.tar.gz"
-      sha256 "1463db6688c63425d48b1ae60ae1ae9f7f4a83d433a7fd4cc20acc617ec1a3d9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.2/baton-teamwork-v0.1.2-linux-amd64.tar.gz"
+      sha256 "e9ad85f567e78fda8d07db4323b616db12cc694754adef478e9bb0da6a9a46d0"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.1/baton-teamwork-v0.1.1-linux-arm64.tar.gz"
-      sha256 "aebb368e903d2056337f1a72f8d34fa8d8ff220394da6cec8a9584ece7c02910"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-teamwork/v0.1.2/baton-teamwork-v0.1.2-linux-arm64.tar.gz"
+      sha256 "b0c33ec5a2e6024105dfb6f8f2eebd55ebf490cf2b05e2f185ab9c59ac526f32"
     end
   end
 

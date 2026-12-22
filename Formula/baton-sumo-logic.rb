@@ -2,27 +2,27 @@
 class BatonSumoLogic < Formula
   desc "ConductorOne baton-sumo-logic connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.3.0/baton-sumo-logic-v0.3.0-darwin-amd64.zip"
-      sha256 "4b5d692991f5fbc1ed2d24c41b61396e55a5af0e90b685896cec5d34f50b2602"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.4.0/baton-sumo-logic-v0.4.0-darwin-amd64.zip"
+      sha256 "9d40a33e70f61a772b1dddf5add8143ef8a70d113b9f36d7838cedb953b3a1b8"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.3.0/baton-sumo-logic-v0.3.0-darwin-arm64.zip"
-      sha256 "7035b965b7587ec3781aee4f2dc5da9ffb7351409587a3907a7c3db8e33b945e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.4.0/baton-sumo-logic-v0.4.0-darwin-arm64.zip"
+      sha256 "61a9d8388070541ae18fad197fcd472cda10e186b701561cfc5396699213377f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.3.0/baton-sumo-logic-v0.3.0-linux-amd64.tar.gz"
-      sha256 "82a38885cc8432dbfa40f92b2ff022951ff3a7a6359b9fe5ecec9e455961fd80"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.4.0/baton-sumo-logic-v0.4.0-linux-amd64.tar.gz"
+      sha256 "8262c10ffb7e48515485de721151305e8bffdbe0a9daf9d2dea3b68ad553f48a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.3.0/baton-sumo-logic-v0.3.0-linux-arm64.tar.gz"
-      sha256 "8055f94e9281c66eca192aa1d863917edd5b12b1ecc1303f6a100518428d978e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sumo-logic/v0.4.0/baton-sumo-logic-v0.4.0-linux-arm64.tar.gz"
+      sha256 "6eae0884eda5c2881f2132e77c989bf612f610901083c9270ab9d36430a5ff5c"
     end
   end
 

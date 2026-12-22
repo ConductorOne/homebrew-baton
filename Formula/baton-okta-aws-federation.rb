@@ -2,27 +2,27 @@
 class BatonOktaAwsFederation < Formula
   desc "ConductorOne baton-okta-aws-federation connector"
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.6.0/baton-okta-aws-federation-v0.6.0-darwin-amd64.zip"
-      sha256 "027986c00f771beff2bc585895beb2265b662dcfb2affce9a5ac5791f263cdad"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.7.0/baton-okta-aws-federation-v0.7.0-darwin-amd64.zip"
+      sha256 "1aea5c18505f65810ef05e167624ce3f5453072f7599784865988fca1a2533b5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.6.0/baton-okta-aws-federation-v0.6.0-darwin-arm64.zip"
-      sha256 "1d8eaf988707663c4213bbad92dff045a5db716c40533cdf37fc8143e3e4d274"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.7.0/baton-okta-aws-federation-v0.7.0-darwin-arm64.zip"
+      sha256 "3fd4aa797666d7dd141f367828150c28f07b0cd6c068bc689a69e34533ba0f82"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.6.0/baton-okta-aws-federation-v0.6.0-linux-amd64.tar.gz"
-      sha256 "1295ae0b0a8a029c150c5ab58458647807b822b4d306ac53841b70d50f06fc5d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.7.0/baton-okta-aws-federation-v0.7.0-linux-amd64.tar.gz"
+      sha256 "816e65735fcbee09ba0970e4dcf65f5f5159586f80aa5c64985747667deabd34"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.6.0/baton-okta-aws-federation-v0.6.0-linux-arm64.tar.gz"
-      sha256 "25ef827aeade5b8e8d9a148b77b4d79c8d5b328ecde379d501c9bb7e7a8ed11e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-okta-aws-federation/v0.7.0/baton-okta-aws-federation-v0.7.0-linux-arm64.tar.gz"
+      sha256 "14cf46212e088df7f3a425910c2e59eb5a3c000dbf3b1cdd75c6f0ea8e8958d8"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonAircall < Formula
   desc "ConductorOne baton-aircall connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.4.0/baton-aircall-v0.4.0-darwin-amd64.zip"
-      sha256 "cf749d1ce8d952741779d10f24570d52fea2c770fd91922899161591d794a9f1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.5.0/baton-aircall-v0.5.0-darwin-amd64.zip"
+      sha256 "027664485ce3fe33a4379833a0bba42fc50b07ae8ec9b463c195c4d504bda17a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.4.0/baton-aircall-v0.4.0-darwin-arm64.zip"
-      sha256 "cbd8f671e4fc726b8a6cd8e9f7a8c7dac8116e9f5191b108dd0668259e196b4b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.5.0/baton-aircall-v0.5.0-darwin-arm64.zip"
+      sha256 "deae6b290c5d0e2d28bef019bfe0c272b3d08ab8c42104104519c41dc7d6263a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.4.0/baton-aircall-v0.4.0-linux-amd64.tar.gz"
-      sha256 "038d63c920191b6da5491c49358825e3c0c6206140a260a74086c9a44ec2a857"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.5.0/baton-aircall-v0.5.0-linux-amd64.tar.gz"
+      sha256 "10fc3509c450c6d38e4beed62114ae2e0dbb5cccc47e018a3e90c701f8265c4d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.4.0/baton-aircall-v0.4.0-linux-arm64.tar.gz"
-      sha256 "574680dea2963917dfed9330a18b4f4c69355c35e7a75c9c57fcc94e6f4a8938"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-aircall/v0.5.0/baton-aircall-v0.5.0-linux-arm64.tar.gz"
+      sha256 "544d94098acc559850025c787530e5e250b90a427ee7aabcddee15bd57e3131d"
     end
   end
 

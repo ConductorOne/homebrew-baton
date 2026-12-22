@@ -2,27 +2,27 @@
 class BatonIntercom < Formula
   desc "ConductorOne baton-intercom connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.1/baton-intercom-v0.1.1-darwin-amd64.zip"
-      sha256 "aa7f5b23f1d971aaf391f7ba06184070efa2ff0c2af3a11c5104f25bd45fc075"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.2/baton-intercom-v0.1.2-darwin-amd64.zip"
+      sha256 "c00835025cf43552f490299d18e8132e56e9791de8163620354b24324086e191"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.1/baton-intercom-v0.1.1-darwin-arm64.zip"
-      sha256 "1a4e11d9ede05fcc4b5ceb11f7e34f5cb31c4b68da09094e44ba0bb54eecdba4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.2/baton-intercom-v0.1.2-darwin-arm64.zip"
+      sha256 "b496bf0e6dd8a7f3a4903e9687c15b5cc8bbc6301d6671b8eef9c77199b7bb4f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.1/baton-intercom-v0.1.1-linux-amd64.tar.gz"
-      sha256 "8bfaf8d139b5b5edce0446a01111d1b1643e47de0f109e26025bd8c829f57463"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.2/baton-intercom-v0.1.2-linux-amd64.tar.gz"
+      sha256 "6c37e2cc1e7bfffadaa3a2eed5318cdd4b55d2c34a76b7ffae57d00fe518270d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.1/baton-intercom-v0.1.1-linux-arm64.tar.gz"
-      sha256 "9ce6e6f2725983f2b7f83c7f97b51b6464e8c1dfba31a17bd0ac610f3b17e668"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-intercom/v0.1.2/baton-intercom-v0.1.2-linux-arm64.tar.gz"
+      sha256 "413a8c052cd2d73aa7f529d5ea59e0b98c70c59ce0e1f559fd0faaa89a789a0e"
     end
   end
 

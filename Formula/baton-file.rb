@@ -2,27 +2,27 @@
 class BatonFile < Formula
   desc "ConductorOne baton-file connector"
   homepage "https://conductorone.com"
-  version "0.2.4"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.2.4/baton-file-v0.2.4-darwin-amd64.zip"
-      sha256 "b2f6a6eb335a3685cebd7e2e07ed27c2db3ae1dfa2f4d87731f83ec0a27af2d3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.3.0/baton-file-v0.3.0-darwin-amd64.zip"
+      sha256 "f120c56359a192ab9c8c0b3e1d7f391b777167813183b6366053e85c4901a948"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.2.4/baton-file-v0.2.4-darwin-arm64.zip"
-      sha256 "81478b6e34591fa81ad4a287aa47f5740927eee9eb5c66baf38bcf4337e88d9b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.3.0/baton-file-v0.3.0-darwin-arm64.zip"
+      sha256 "2b5f140f045ceb76124ddb544561746d6c9be585f522899d4902062c3c5dabed"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.2.4/baton-file-v0.2.4-linux-amd64.tar.gz"
-      sha256 "4cce2e6c8e84c86da78cffc38b9a2ce4df8d816578772618b27af81ca9e5f2a1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.3.0/baton-file-v0.3.0-linux-amd64.tar.gz"
+      sha256 "e70cb2bf063b92e7db8b31e3caaf07df02e12b5e74435030692ea5ae0eb6ad7a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.2.4/baton-file-v0.2.4-linux-arm64.tar.gz"
-      sha256 "06dcb78180c5d9d2f5e49ad35fcda4bf0df0b86e54506fbbed35e80c513c01b5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-file/v0.3.0/baton-file-v0.3.0-linux-arm64.tar.gz"
+      sha256 "605209bb1f1b6a0df2d7f53c264d87dfab6fb644d9945ef5394b420d0014dcbf"
     end
   end
 

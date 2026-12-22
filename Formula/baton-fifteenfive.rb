@@ -2,27 +2,27 @@
 class BatonFifteenfive < Formula
   desc "ConductorOne baton-fifteenfive connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.2.0/baton-fifteenfive-v0.2.0-darwin-amd64.zip"
-      sha256 "0205b987a84fa640ee483b70c2273da5354cd31b97b8a9dd6a85cc7dbf3da9d1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.3.0/baton-fifteenfive-v0.3.0-darwin-amd64.zip"
+      sha256 "f2ce0aadd375b1eb93a34647a9ca6835f7c187e960eb67997f373b2e19d3634c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.2.0/baton-fifteenfive-v0.2.0-darwin-arm64.zip"
-      sha256 "0f37c999699a4de4121c498036e2443a9ece2633cb5d22970e148f5a3116334f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.3.0/baton-fifteenfive-v0.3.0-darwin-arm64.zip"
+      sha256 "a33a8387c47f523645d38b0ff183ac0a1688f2ace665f21ad1be8ea82e7fec21"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.2.0/baton-fifteenfive-v0.2.0-linux-amd64.tar.gz"
-      sha256 "b156ef8e3017a3d2081a6bdc1045ffa43cb6ab11477055fa1c1b3fc878b1a989"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.3.0/baton-fifteenfive-v0.3.0-linux-amd64.tar.gz"
+      sha256 "38b71599bcb075f66b647508ded923b4da05687097767338aafbc7452d0465af"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.2.0/baton-fifteenfive-v0.2.0-linux-arm64.tar.gz"
-      sha256 "709c733a1c578b2686fc2434f9dc7219b6cc75f6ec0695a12109e5d151ba8fc3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fifteenfive/v0.3.0/baton-fifteenfive-v0.3.0-linux-arm64.tar.gz"
+      sha256 "01349be8bebaaa3c0e6b02d0b8348a817afff8b74db7bdfc3d339758a92d4a0b"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonGoogleIdentityPlatform < Formula
   desc "ConductorOne baton-google-identity-platform connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.3.0/baton-google-identity-platform-v0.3.0-darwin-amd64.zip"
-      sha256 "4d3cc5ebdafc4daa62fce4384c1afc6c95b940c088109d54b7f2978021d5584e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.4.0/baton-google-identity-platform-v0.4.0-darwin-amd64.zip"
+      sha256 "c13402fed440114d372d78e0699c2f584f60d020c19f4301749a03d76d68957e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.3.0/baton-google-identity-platform-v0.3.0-darwin-arm64.zip"
-      sha256 "c19f3e235d224786f6f7075456b9a685c25606c0ebcc855f9906ab7fc775f05b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.4.0/baton-google-identity-platform-v0.4.0-darwin-arm64.zip"
+      sha256 "127308469c9a85ea7512257c64e430415820c6ae902efa0d40fee389f3d1c902"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.3.0/baton-google-identity-platform-v0.3.0-linux-amd64.tar.gz"
-      sha256 "b6c7ddf91ca1e965a1c9f2479bff67e23e74eaecf77b2b27a37309217413b7a6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.4.0/baton-google-identity-platform-v0.4.0-linux-amd64.tar.gz"
+      sha256 "e5f908610aafd472f427a443b247cc19701b0938a4b761d871507bcbbe081bc1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.3.0/baton-google-identity-platform-v0.3.0-linux-arm64.tar.gz"
-      sha256 "6c7a88614f73d5ba042a57bf1e7fa0b5b49c89ae39ae72cd70807c8cfb82cdb4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-identity-platform/v0.4.0/baton-google-identity-platform-v0.4.0-linux-arm64.tar.gz"
+      sha256 "55a21d1a18b3fdd52392820e0c189dd04b35c3008572b81961e67ae16a343e15"
     end
   end
 

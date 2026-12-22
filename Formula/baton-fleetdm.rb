@@ -2,27 +2,27 @@
 class BatonFleetdm < Formula
   desc "ConductorOne baton-fleetdm connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.2.0/baton-fleetdm-v0.2.0-darwin-amd64.zip"
-      sha256 "5518e7aba7ce69b27ab79462ea796e3dc8d48abf0b3ad10181484428b779a25e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.3.0/baton-fleetdm-v0.3.0-darwin-amd64.zip"
+      sha256 "a659ad6605a5bd7c1bfce8aac776ce273f4967450e138388fd89d276bbeba6f6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.2.0/baton-fleetdm-v0.2.0-darwin-arm64.zip"
-      sha256 "60d10dec92215bac648cf2e89a2009c61a8f981a54ab249879aaca2b93226ee3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.3.0/baton-fleetdm-v0.3.0-darwin-arm64.zip"
+      sha256 "328f87b0c62508d66f945aecac8a358997227917ac0e77e1bb43be573199a9bc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.2.0/baton-fleetdm-v0.2.0-linux-amd64.tar.gz"
-      sha256 "41199f9b5d8e826f2474909062909fbef3bdd9478bc4e5d33e1e046f8c467a36"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.3.0/baton-fleetdm-v0.3.0-linux-amd64.tar.gz"
+      sha256 "e1c04ed1d9d13a9411fc1a09f90e39997042a900a270bd46403b5bdf058cefbe"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.2.0/baton-fleetdm-v0.2.0-linux-arm64.tar.gz"
-      sha256 "09551b6a9123dc42f840ea419d23cca691596b8e58c00508797ce3f4832e50bd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-fleetdm/v0.3.0/baton-fleetdm-v0.3.0-linux-arm64.tar.gz"
+      sha256 "5700a3a5769d73d14431393401fa29035f92b429715407a29c2fe3c006e286fc"
     end
   end
 

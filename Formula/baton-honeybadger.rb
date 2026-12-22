@@ -2,27 +2,27 @@
 class BatonHoneybadger < Formula
   desc "ConductorOne baton-honeybadger connector"
   homepage "https://conductorone.com"
-  version "0.0.4"
+  version "0.0.5"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.4/baton-honeybadger-v0.0.4-darwin-amd64.zip"
-      sha256 "e41be561dccb957ad12113e22077a37779677c3cb90f6c7a6a4c7a5b5f3cd828"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.5/baton-honeybadger-v0.0.5-darwin-amd64.zip"
+      sha256 "227476cb1e1fad66f8731cade09d778a32523f50f1dce398818d54fd92ec1a9f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.4/baton-honeybadger-v0.0.4-darwin-arm64.zip"
-      sha256 "76d4a0f30bb6205550875cff1cd4dad291f8e768d4a4aa7245f8973dd2f17207"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.5/baton-honeybadger-v0.0.5-darwin-arm64.zip"
+      sha256 "e766c327af1bc4a6f2577bb95043a9b245773161fefb3f8cb5aa7affa91fc7f7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.4/baton-honeybadger-v0.0.4-linux-amd64.tar.gz"
-      sha256 "5e9df546da2734795332c4b094e1bbea083c9092451e0cd8462b83f52ab89a47"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.5/baton-honeybadger-v0.0.5-linux-amd64.tar.gz"
+      sha256 "dc482b71f5c5257ca216189f057051d7d09d48343847dfddd1751b86b0a9b1a0"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.4/baton-honeybadger-v0.0.4-linux-arm64.tar.gz"
-      sha256 "2218c8e087f29919b890de783e9e153c68b5fd8fec83071eedb77c94aa6f3219"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-honeybadger/v0.0.5/baton-honeybadger-v0.0.5-linux-arm64.tar.gz"
+      sha256 "8c33a584cf404861bffd06725f979171a5e2a3b99c5c0e2270380e63df8adec0"
     end
   end
 

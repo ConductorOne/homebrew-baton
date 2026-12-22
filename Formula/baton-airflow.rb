@@ -2,27 +2,27 @@
 class BatonAirflow < Formula
   desc "ConductorOne baton-airflow connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.4.0/baton-airflow-v0.4.0-darwin-amd64.zip"
-      sha256 "30ab4d374f889f8a3b72d4daff4397aba1fa326e6b801ee1b08cf4ca0ab01e2d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.5.0/baton-airflow-v0.5.0-darwin-amd64.zip"
+      sha256 "52ba786d6d39b819d3518e88424ade9951cf69e7fca7949a661849e02efa551e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.4.0/baton-airflow-v0.4.0-darwin-arm64.zip"
-      sha256 "713f6f841b9f4262abd2f5da8f5389ae6c807f3e57957a36a86a07dffbb62ade"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.5.0/baton-airflow-v0.5.0-darwin-arm64.zip"
+      sha256 "5b90e66f342181ee76f733480bc99ca391a7cf6d57279e93c1dac092a1cad6e3"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.4.0/baton-airflow-v0.4.0-linux-amd64.tar.gz"
-      sha256 "f378f586cd8062e607f7f2b5a347bb9b79937a0879abc7904f1c020213617586"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.5.0/baton-airflow-v0.5.0-linux-amd64.tar.gz"
+      sha256 "c39931d3f87d4cef3c6108b4bdb354d3cc39d65c2b96e6df0a8aa3e77bda6c03"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.4.0/baton-airflow-v0.4.0-linux-arm64.tar.gz"
-      sha256 "824c021fa48c586ba3bda1b1886f6eb4d8f8bc34843090a8a05272aaf05f542d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-airflow/v0.5.0/baton-airflow-v0.5.0-linux-arm64.tar.gz"
+      sha256 "65dbd68ae707496e60134ffb6c333e3e43e0a22bc0b5b4910c0f257254a6294d"
     end
   end
 

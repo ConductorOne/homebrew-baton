@@ -2,27 +2,27 @@
 class BatonHubspot < Formula
   desc "ConductorOne baton-hubspot connector"
   homepage "https://conductorone.com"
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.2/baton-hubspot-v0.3.2-darwin-amd64.zip"
-      sha256 "79e8069b88b38533ed4461afc8e1a2cef10cf27c8f939321f5ac378f64e32cf5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.3/baton-hubspot-v0.3.3-darwin-amd64.zip"
+      sha256 "52a1053380bcbfd5ccbc67e7d71c95461877440bc75b6ee722269b69407eceef"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.2/baton-hubspot-v0.3.2-darwin-arm64.zip"
-      sha256 "2c61214e68432d82571d8453dbeae84759ae6a143b47ac61cf1bffb01637357f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.3/baton-hubspot-v0.3.3-darwin-arm64.zip"
+      sha256 "504035513f16f5116bbde3cad6ccda4fc202c9140c3d129180d243187249bc65"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.2/baton-hubspot-v0.3.2-linux-amd64.tar.gz"
-      sha256 "9ed13f6cd54ed4f2abf1f78a9d75a7eb6b3d6f935ac1a88f854025da06f696a7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.3/baton-hubspot-v0.3.3-linux-amd64.tar.gz"
+      sha256 "90eb8dc7721cc7a707ee41e38abd1d50e2d6d8d5082fe78a48bef30280e022ad"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.2/baton-hubspot-v0.3.2-linux-arm64.tar.gz"
-      sha256 "4fcc9c6edfb56195a36de32d14530ea7e6a1e30a378cdf52103b027f41c88157"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hubspot/v0.3.3/baton-hubspot-v0.3.3-linux-arm64.tar.gz"
+      sha256 "2084610c74a75e7d8983fd2f99f0957396bd813854372bd43d9d3716592a5016"
     end
   end
 

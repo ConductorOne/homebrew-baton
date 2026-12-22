@@ -2,27 +2,27 @@
 class BatonStripe < Formula
   desc "ConductorOne baton-stripe connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.1/baton-stripe-v0.1.1-darwin-amd64.zip"
-      sha256 "84f3b438e6b83fa6171f4a30b41c4dc84b9b6b02a096a220f817cd75fd548c51"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.2/baton-stripe-v0.1.2-darwin-amd64.zip"
+      sha256 "c445802541226b08a3053d4fabb0cf9c148bb70d90e4addebe83f545501c45b4"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.1/baton-stripe-v0.1.1-darwin-arm64.zip"
-      sha256 "30604b3a13b249893425b5edbeaf9c4b8796c9124fc4cb6e5374b1e96700acda"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.2/baton-stripe-v0.1.2-darwin-arm64.zip"
+      sha256 "fc3fcb30ab17e4e2d40a6d1e41f08943848eeba775f896053531dcca4b2b04a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.1/baton-stripe-v0.1.1-linux-amd64.tar.gz"
-      sha256 "3e7517e04d50b557f8c807d821de6f2a295bab6a215f2a08d4607ec1ba4e9e27"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.2/baton-stripe-v0.1.2-linux-amd64.tar.gz"
+      sha256 "8ff56d66c9df47e4ae22e354b30016d88ebb483d706db7b08b0bcab8b7ab44e4"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.1/baton-stripe-v0.1.1-linux-arm64.tar.gz"
-      sha256 "44892a2914c0632c4bda6c8d3a9dec775a07f636714ec7edd98794eb7454046f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-stripe/v0.1.2/baton-stripe-v0.1.2-linux-arm64.tar.gz"
+      sha256 "40f1255b3ab4261e698f6b570cd98d0ac49a3c43c69e02b5df5dada37e8ec72a"
     end
   end
 

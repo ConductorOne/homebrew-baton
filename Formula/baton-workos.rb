@@ -2,27 +2,27 @@
 class BatonWorkos < Formula
   desc "ConductorOne baton-workos connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.2.0/baton-workos-v0.2.0-darwin-amd64.zip"
-      sha256 "0affe484d8512af2aa0dab257096d891ee9dc97532c4a7b688572d25b1c459ce"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.3.0/baton-workos-v0.3.0-darwin-amd64.zip"
+      sha256 "6d846c8f8bf70606921539e59c8d0378d9417b00f682242d6484f3fe378fa484"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.2.0/baton-workos-v0.2.0-darwin-arm64.zip"
-      sha256 "6576374f784b1b4408d8ed684d65861e3e8487dacd59853eb230083c02a6350c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.3.0/baton-workos-v0.3.0-darwin-arm64.zip"
+      sha256 "a8b6d9628dfcb858f821ebd53f526f9921404301c7f8f06c3064e34a5f9d97bf"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.2.0/baton-workos-v0.2.0-linux-amd64.tar.gz"
-      sha256 "a4d3269a831f4c60d1586fcea828e65373ce9eaabe98de86acee3f683d3be8e1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.3.0/baton-workos-v0.3.0-linux-amd64.tar.gz"
+      sha256 "37a10a21082d39a96deb4d7e9042ae713ee1cc0ad35f18d2b6689fcb4f9eb741"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.2.0/baton-workos-v0.2.0-linux-arm64.tar.gz"
-      sha256 "bcb4ae6b618e420f157060586116088aa342e4169e23f3b870449f8accf8baf7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workos/v0.3.0/baton-workos-v0.3.0-linux-arm64.tar.gz"
+      sha256 "03af09ad85a7dc3074d3fb1e904abc4d1575bd164dc4eef0a176faaf37aed8ba"
     end
   end
 

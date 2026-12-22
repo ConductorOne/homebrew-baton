@@ -2,27 +2,27 @@
 class BatonSharepoint < Formula
   desc "ConductorOne baton-sharepoint connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.5.0/baton-sharepoint-v0.5.0-darwin-amd64.zip"
-      sha256 "0bdec913e7b9d309ecadbc39c4a103ba6a1c88be20beec4ee9bdbe19d73add9f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.6.0/baton-sharepoint-v0.6.0-darwin-amd64.zip"
+      sha256 "98c346e71a6fd329678ffbc89c4d86ae559152ab723b2236abbf1c214ddbfa7b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.5.0/baton-sharepoint-v0.5.0-darwin-arm64.zip"
-      sha256 "04f6ee82aa6021316e7c837b39d6fb350afac039b3557fd90b22875f1f0b3f85"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.6.0/baton-sharepoint-v0.6.0-darwin-arm64.zip"
+      sha256 "5557293643799b1ae0b4016a700a2781d136cf59b387c81b44c8c5a87036e2d3"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.5.0/baton-sharepoint-v0.5.0-linux-amd64.tar.gz"
-      sha256 "25db6d94260ade4450c597987d75d6e8b5a0e2d0472e00d1a9743928f2be8e61"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.6.0/baton-sharepoint-v0.6.0-linux-amd64.tar.gz"
+      sha256 "9d624c12dfe1dbd4998f29d5862b517e37b25c735daf9a9d5c2e9a91d1133d8d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.5.0/baton-sharepoint-v0.5.0-linux-arm64.tar.gz"
-      sha256 "e606cbbf61e1ef5f50543fc0410605392f3e8e708b81d0962b67490375a0546a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sharepoint/v0.6.0/baton-sharepoint-v0.6.0-linux-arm64.tar.gz"
+      sha256 "f3de943da13b132a40eab0a28acc0f556f5b67ebc5ea22843fd83cc3addad430"
     end
   end
 

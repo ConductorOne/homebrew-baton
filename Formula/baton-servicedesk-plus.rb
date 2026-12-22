@@ -2,27 +2,27 @@
 class BatonServicedeskPlus < Formula
   desc "ConductorOne baton-servicedesk-plus connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.3.0/baton-servicedesk-plus-v0.3.0-darwin-amd64.zip"
-      sha256 "b53843f365186379b28edd053874bd6edc737c0650f3ccd4de93adc2b09c93ea"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.4.0/baton-servicedesk-plus-v0.4.0-darwin-amd64.zip"
+      sha256 "fc1de7f01997be375aa7cbcb5a80b7ae294d22015c939999b014e857a61eac74"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.3.0/baton-servicedesk-plus-v0.3.0-darwin-arm64.zip"
-      sha256 "2b9d400e4cafb35c444c2a79705768e3e7cfcfb00c684f6a202189053c1638d0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.4.0/baton-servicedesk-plus-v0.4.0-darwin-arm64.zip"
+      sha256 "2785d6387dbe130f9dd69ce23ad46d81932c3bf453997324862980c09396bdf0"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.3.0/baton-servicedesk-plus-v0.3.0-linux-amd64.tar.gz"
-      sha256 "5bebf4e7c14b1c16ce1aa593a2a537a31d3ea5cb5ea5bbb72fe0a902f51bb81c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.4.0/baton-servicedesk-plus-v0.4.0-linux-amd64.tar.gz"
+      sha256 "a12ff082921f406d872646c1f0df0bc323d09097273c6ff5f5be940122bd1fbf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.3.0/baton-servicedesk-plus-v0.3.0-linux-arm64.tar.gz"
-      sha256 "6f43ede35b412042defdb1e463bb2e9a8cdf9668aba7828622a3e5f99500f194"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-servicedesk-plus/v0.4.0/baton-servicedesk-plus-v0.4.0-linux-arm64.tar.gz"
+      sha256 "62047bbd3268bef84c2afb55a578cef33c58532b8a382b3632eff47a3ced5f7b"
     end
   end
 

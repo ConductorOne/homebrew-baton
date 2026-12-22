@@ -2,27 +2,27 @@
 class BatonIvanti < Formula
   desc "ConductorOne baton-ivanti connector"
   homepage "https://conductorone.com"
-  version "0.0.3"
+  version "0.0.4"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.3/baton-ivanti-v0.0.3-darwin-amd64.zip"
-      sha256 "42125506947d6ee56afb9027e1a96fbcbceeda227590c3f847ffbebecce300a2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.4/baton-ivanti-v0.0.4-darwin-amd64.zip"
+      sha256 "bc9237eb4ba1de814de4fb16a98951bd3d06bd955e9c4642ea2efeafa328d039"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.3/baton-ivanti-v0.0.3-darwin-arm64.zip"
-      sha256 "60ed2d1d33621d7fa7d806e12ea73d4d509e405f46e63eac0e5132cabbccec88"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.4/baton-ivanti-v0.0.4-darwin-arm64.zip"
+      sha256 "9261ec0ead5c4f36adfc31b4e4b89c5a0e1fa05183d3a44b8a2fad9199a2db37"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.3/baton-ivanti-v0.0.3-linux-amd64.tar.gz"
-      sha256 "f5c616debcd227c651577bd68c6eadddbef11a40eef81af0d06d2fda50cec0c5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.4/baton-ivanti-v0.0.4-linux-amd64.tar.gz"
+      sha256 "62f0b32d50dd15ae6623151134138793467602f53dea273d792df1da9c7e7a10"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.3/baton-ivanti-v0.0.3-linux-arm64.tar.gz"
-      sha256 "c4a6ceca859c15cee08d7c2f753bbda0d6b4b8f01cd7d86972c8d838a2259bcb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ivanti/v0.0.4/baton-ivanti-v0.0.4-linux-arm64.tar.gz"
+      sha256 "d1f1f8deb9980ce63db486ada295d38053ed4606fc0c2f5c3c3bb176fdd0ebe3"
     end
   end
 

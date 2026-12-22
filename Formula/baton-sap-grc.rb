@@ -2,27 +2,27 @@
 class BatonSapGrc < Formula
   desc "ConductorOne baton-sap-grc connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.5.0/baton-sap-grc-v0.5.0-darwin-amd64.zip"
-      sha256 "60ab53e06e833fa44a55f534cd5dd9898860d58c279d51f90ecd9984f3a79baf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.6.0/baton-sap-grc-v0.6.0-darwin-amd64.zip"
+      sha256 "2ea364e719c6e5de01d2342ff66fc84023bccade6f15d0ce83cae380122be7f1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.5.0/baton-sap-grc-v0.5.0-darwin-arm64.zip"
-      sha256 "98e42b3cb9178482f1d3ac04f36e7af8dc133d84ba6cd38782c467e07a2155a4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.6.0/baton-sap-grc-v0.6.0-darwin-arm64.zip"
+      sha256 "5aab44d97a0b4faecf24b8242b1166724b127524e4aeb613d0def980f5b618bd"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.5.0/baton-sap-grc-v0.5.0-linux-amd64.tar.gz"
-      sha256 "3cf51d6c79ece9392ce504f3abef53900e52541f064092deee35a9e55df5c0ee"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.6.0/baton-sap-grc-v0.6.0-linux-amd64.tar.gz"
+      sha256 "f07ad4884894a331cc347437cf46e2ff5041b45f1fef2d6ed965c3af4285735f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.5.0/baton-sap-grc-v0.5.0-linux-arm64.tar.gz"
-      sha256 "18069884bf80a351405d5a0b8f6c112e20717dc6609243e960db38dbe15beaf0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-sap-grc/v0.6.0/baton-sap-grc-v0.6.0-linux-arm64.tar.gz"
+      sha256 "d128a95b3537fa732546d347c119e22bbba70c1100acbbb042c9845c9b9b5296"
     end
   end
 

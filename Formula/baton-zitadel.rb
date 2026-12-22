@@ -2,27 +2,27 @@
 class BatonZitadel < Formula
   desc "ConductorOne baton-zitadel connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.1/baton-zitadel-v0.1.1-darwin-amd64.zip"
-      sha256 "fc89bf7fc128222d08028d00fd61568280d98840bdc4546dbe06f0e7113ca845"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.2/baton-zitadel-v0.1.2-darwin-amd64.zip"
+      sha256 "8194413b82996137fbe6750c4752b60a0d6dc659723204e6304baaf9073d2794"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.1/baton-zitadel-v0.1.1-darwin-arm64.zip"
-      sha256 "17e8dcb043d0b5a94b5150556f40d7986903eeadb1c65dc4c753b50853b60021"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.2/baton-zitadel-v0.1.2-darwin-arm64.zip"
+      sha256 "af5507e0afead9a79fe84961a9bbed93ceeb4c1f8df49a13456219a738d0107e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.1/baton-zitadel-v0.1.1-linux-amd64.tar.gz"
-      sha256 "2ca14c48442938b5d619a5917e863247135e36baf5559776e9d467ed547bfca7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.2/baton-zitadel-v0.1.2-linux-amd64.tar.gz"
+      sha256 "722244882ef0bcd487e9bacf3321cbc51a6b737d536fe6c3b6de4fb60331c978"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.1/baton-zitadel-v0.1.1-linux-arm64.tar.gz"
-      sha256 "dde3ad9df50a1b8e0f4058666f935f5a88105a820992b0392c6e3c8b95384f1e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-zitadel/v0.1.2/baton-zitadel-v0.1.2-linux-arm64.tar.gz"
+      sha256 "5150db5e38e313614ecb53c4629cbe2f86578dfbbb32ec031e9821976090e93c"
     end
   end
 

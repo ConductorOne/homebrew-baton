@@ -2,27 +2,27 @@
 class BatonRamp < Formula
   desc "ConductorOne baton-ramp connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.2.0/baton-ramp-v0.2.0-darwin-amd64.zip"
-      sha256 "b3ad50149e8db7e403b443d765b6092ac8392a9987971a89180d6c0bff42e31a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.3.0/baton-ramp-v0.3.0-darwin-amd64.zip"
+      sha256 "9b1c47360ea976c73b8a856385171b75be50f4d230120a1c77fa5c07a398f444"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.2.0/baton-ramp-v0.2.0-darwin-arm64.zip"
-      sha256 "845f64b707b74a1c049d28e9640190cd48f454c7e77eb6a4efd0c9fd7b39778d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.3.0/baton-ramp-v0.3.0-darwin-arm64.zip"
+      sha256 "ca6b1c9035d939fd7a70b5b8503fbf419c3442a404d17ac989662d56bc69ea78"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.2.0/baton-ramp-v0.2.0-linux-amd64.tar.gz"
-      sha256 "61a9de73946efa72ad08f533b262402451cf746abeec40796e13cd2ce7150f06"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.3.0/baton-ramp-v0.3.0-linux-amd64.tar.gz"
+      sha256 "2e437c3a6a90421ce270c79870c162a87aaa3bd501ffd83d94e96a71309ee66f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.2.0/baton-ramp-v0.2.0-linux-arm64.tar.gz"
-      sha256 "1aaa1e3fe7386069b2b9f27fbd15ccabe11afa5e4b4a12ecaf2e9a789be04c0f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ramp/v0.3.0/baton-ramp-v0.3.0-linux-arm64.tar.gz"
+      sha256 "4f4feabf1543c9b335b4f6885ca27802d6364065a47166cbb10850a71fcf2614"
     end
   end
 

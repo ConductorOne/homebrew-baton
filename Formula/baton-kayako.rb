@@ -2,27 +2,27 @@
 class BatonKayako < Formula
   desc "ConductorOne baton-kayako connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.1/baton-kayako-v0.1.1-darwin-amd64.zip"
-      sha256 "27d91313d8d39af414c327d7330e41cc97335bded51b4dd66161acad3f9bfb8c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.2/baton-kayako-v0.1.2-darwin-amd64.zip"
+      sha256 "1eb074fb4d12653a9d2a2077798bce1103d5ddc3db2105de5d768d375c06635e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.1/baton-kayako-v0.1.1-darwin-arm64.zip"
-      sha256 "635c453654074a57d37d7f9cf1f464274ddab93c559ee5f110124cb8ee12033f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.2/baton-kayako-v0.1.2-darwin-arm64.zip"
+      sha256 "1e5439aec00efe27f5eaba1768e419c2869942458b10f658838849b287196c91"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.1/baton-kayako-v0.1.1-linux-amd64.tar.gz"
-      sha256 "156efc947a5a0c588c8f8bc7ffdf07c8a01798b5a7b77d5523596fd272e48a58"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.2/baton-kayako-v0.1.2-linux-amd64.tar.gz"
+      sha256 "79f74e0b8f603126d99500b4bec931f04bde3e22cdd167e6692e784ea8e1482c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.1/baton-kayako-v0.1.1-linux-arm64.tar.gz"
-      sha256 "abcbc64b22e2f25e15f84759d244af93820d3fd6ba7ac7e7e5e2a8c6f91e52b7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-kayako/v0.1.2/baton-kayako-v0.1.2-linux-arm64.tar.gz"
+      sha256 "4f8121bf5828dceb75cfd3e172515e1e58f13cd8fef145dcf447bc442211aef9"
     end
   end
 

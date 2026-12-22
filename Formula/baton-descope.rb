@@ -2,27 +2,27 @@
 class BatonDescope < Formula
   desc "ConductorOne baton-descope connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.1/baton-descope-v0.1.1-darwin-amd64.zip"
-      sha256 "505a276513578bf7f43cf411abf4f565b6117e08d0aaf26756671bb2f3f0beb5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.2/baton-descope-v0.1.2-darwin-amd64.zip"
+      sha256 "d4b8c70282092f242495021e27f55872c0112d56741e08204133cfcb6968e6d5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.1/baton-descope-v0.1.1-darwin-arm64.zip"
-      sha256 "8edb626c219ef5b65d9ea9793364e31f11c7fbfa9fd70c04e438357ff69675f5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.2/baton-descope-v0.1.2-darwin-arm64.zip"
+      sha256 "b45c4e8260f9b3bb65fd7f4ec282443cb148326e263d89c73c0d3568634f9ab9"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.1/baton-descope-v0.1.1-linux-amd64.tar.gz"
-      sha256 "ddb5005f545aaeb800f825f816d88daac2cba028ab43dd515b0a48c4cc3ec60b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.2/baton-descope-v0.1.2-linux-amd64.tar.gz"
+      sha256 "0747d25e4ec28a153222f7544c8f79196602b674264b4541271488ede8e616e1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.1/baton-descope-v0.1.1-linux-arm64.tar.gz"
-      sha256 "4280b32dfb20ab8b6e7850933426adef6eba2aee38d7345d1ffe08e4fddae077"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-descope/v0.1.2/baton-descope-v0.1.2-linux-arm64.tar.gz"
+      sha256 "b885b5b46672e8305c01800910f57eaf27e2b9aece3868f81b3256859849081f"
     end
   end
 

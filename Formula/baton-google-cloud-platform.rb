@@ -2,27 +2,27 @@
 class BatonGoogleCloudPlatform < Formula
   desc "ConductorOne baton-google-cloud-platform connector"
   homepage "https://conductorone.com"
-  version "0.5.2"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.5.2/baton-google-cloud-platform-v0.5.2-darwin-amd64.zip"
-      sha256 "b06fb3420e140698a333d4ef429c9753e242362184ad06b0841c2a94c80b50f3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.6.0/baton-google-cloud-platform-v0.6.0-darwin-amd64.zip"
+      sha256 "1cf472ded42fcc1e5059edf35f4a32d52da879336ae25af5dbd36ba0f94ff01e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.5.2/baton-google-cloud-platform-v0.5.2-darwin-arm64.zip"
-      sha256 "64d21567d862ce34b67193055dd55745f2fb98c3d744519ea8cc61d031fd724d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.6.0/baton-google-cloud-platform-v0.6.0-darwin-arm64.zip"
+      sha256 "d0e8493f2eda2d793acdea104d2d4988cce65d1b23d1334455ec400fddc86543"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.5.2/baton-google-cloud-platform-v0.5.2-linux-amd64.tar.gz"
-      sha256 "7aeea7acdf410433143c2c495ccda963cb2775d9d7c7b394886db45ab296e1b7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.6.0/baton-google-cloud-platform-v0.6.0-linux-amd64.tar.gz"
+      sha256 "d4c02688c689c6863038c30b5edc31c644687e9431956f1476b9a6b849bfdea7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.5.2/baton-google-cloud-platform-v0.5.2-linux-arm64.tar.gz"
-      sha256 "92f0f40fe058a5957b1fec8b449cfd1d61cfc467b086e52787a73fec814796cf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-cloud-platform/v0.6.0/baton-google-cloud-platform-v0.6.0-linux-arm64.tar.gz"
+      sha256 "7a02d07afb334dc75dd9772382a655f4bed1c07aa843e9b51f1791127eb7ee8a"
     end
   end
 

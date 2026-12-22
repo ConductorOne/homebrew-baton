@@ -2,27 +2,27 @@
 class BatonDocument360 < Formula
   desc "ConductorOne baton-document360 connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.1/baton-document360-v0.1.1-darwin-amd64.zip"
-      sha256 "c683629faa30f2c124405954e0313bdcdb238a67cb4607298997bd6fe1629565"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.2/baton-document360-v0.1.2-darwin-amd64.zip"
+      sha256 "1d060b35b1ba19cab343aa1644fa53bfc1339ab227d45b760df4b5ddc3ae1d73"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.1/baton-document360-v0.1.1-darwin-arm64.zip"
-      sha256 "2b0b7631d4ad1dff9497cc103e98c75585461413f80c6960a6c9c7be55f5bf10"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.2/baton-document360-v0.1.2-darwin-arm64.zip"
+      sha256 "f98cb0f93f52df48ef94a3632f1ab9fa8611ed04431aa30b19a8d14950628bce"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.1/baton-document360-v0.1.1-linux-amd64.tar.gz"
-      sha256 "837bda41ee3a533b8b53fe1a84ce516bf6f7a43a4bb598d20934b8ce80527e75"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.2/baton-document360-v0.1.2-linux-amd64.tar.gz"
+      sha256 "a65d5058939e9ff39c4b42c6ac19f94be77406ad478239a26d9bc935313a3202"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.1/baton-document360-v0.1.1-linux-arm64.tar.gz"
-      sha256 "722e054292dccee2f3d8cd0b7007a96774832ab395a36a2970ca4a5c52d1a313"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-document360/v0.1.2/baton-document360-v0.1.2-linux-arm64.tar.gz"
+      sha256 "3fbed8a487ca57acc810e600d6f49d3c6d77f89289c3014dd8c38c29117d15ef"
     end
   end
 

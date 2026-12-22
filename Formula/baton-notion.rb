@@ -2,27 +2,27 @@
 class BatonNotion < Formula
   desc "ConductorOne baton-notion connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.3.0/baton-notion-v0.3.0-darwin-amd64.zip"
-      sha256 "0e9d9a497d6319963ff748313477ee16882a2bd5df2eb1a9f5232f57ee94396d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.4.0/baton-notion-v0.4.0-darwin-amd64.zip"
+      sha256 "674118a17035f10f9cdca05493f24c58255ddbbc720b2cea114f97e40d1a8506"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.3.0/baton-notion-v0.3.0-darwin-arm64.zip"
-      sha256 "12e431793e7ba9d748a4a3413460747ba9f99b4d98555402fe9ac3589b91dcdf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.4.0/baton-notion-v0.4.0-darwin-arm64.zip"
+      sha256 "55343b1ff15aea5a72c17d43929c514b0f43b351af470eb8a67e2836e3091b85"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.3.0/baton-notion-v0.3.0-linux-amd64.tar.gz"
-      sha256 "786cffa9371462426f75631f186a00862ac6a8588c20ca5c20a04300ccf96779"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.4.0/baton-notion-v0.4.0-linux-amd64.tar.gz"
+      sha256 "371b0f875b3a5adeefd14eefb3f0244636f6b0a0c2c5b2cc13e760f2ebc8ba00"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.3.0/baton-notion-v0.3.0-linux-arm64.tar.gz"
-      sha256 "8373abf30acb82f644e3172fe498e78263f46ab87d4cd49567b8d2ebddda5630"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-notion/v0.4.0/baton-notion-v0.4.0-linux-arm64.tar.gz"
+      sha256 "1dba3c73bb0be4f1d90c75c83ffe6b68e626615f1717d6327022fac52dcd01a0"
     end
   end
 

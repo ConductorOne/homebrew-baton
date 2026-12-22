@@ -2,27 +2,27 @@
 class BatonShareworks < Formula
   desc "ConductorOne baton-shareworks connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.1/baton-shareworks-v0.1.1-darwin-amd64.zip"
-      sha256 "f06195626beace184078f1f915d78f72a433ecb0b9c9b5021b693da398e25226"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.2/baton-shareworks-v0.1.2-darwin-amd64.zip"
+      sha256 "71fc641b00efbfa0790d1257a107536e5641ebe65983d467b893912f9abd7e25"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.1/baton-shareworks-v0.1.1-darwin-arm64.zip"
-      sha256 "ae038c99201a42107e649e9973f4c8bf7951e828b85082e1c29890eaaa9485c5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.2/baton-shareworks-v0.1.2-darwin-arm64.zip"
+      sha256 "f1b74f496c7ff12610db7eba8d5e86c1e913a4699075d745f4f9310323b0add9"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.1/baton-shareworks-v0.1.1-linux-amd64.tar.gz"
-      sha256 "32242db5d629681e131bcf459c71d6310cc9272de8a4dfe5a344f253824c0d5a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.2/baton-shareworks-v0.1.2-linux-amd64.tar.gz"
+      sha256 "e476a29b3f0ff16641d7783c958fb9788c9ff8b4c5bc8cb370d687c440fd51c6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.1/baton-shareworks-v0.1.1-linux-arm64.tar.gz"
-      sha256 "b3aac6e6168f83304c01af2b0a93adedf19e8f58ae0d27931b4dc189a5c5ce22"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-shareworks/v0.1.2/baton-shareworks-v0.1.2-linux-arm64.tar.gz"
+      sha256 "5628a3e457a790ebd4757f1365a0e1ad7e66ff247dda67bf285095efcd149420"
     end
   end
 

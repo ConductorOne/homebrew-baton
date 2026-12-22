@@ -2,27 +2,27 @@
 class BatonTenableVm < Formula
   desc "ConductorOne baton-tenable-vm connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.4.0/baton-tenable-vm-v0.4.0-darwin-amd64.zip"
-      sha256 "956a0471fe979f7d899daf074f673eb4b5f7674b4ed856a84edd0e6ac65038a4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.5.0/baton-tenable-vm-v0.5.0-darwin-amd64.zip"
+      sha256 "a9f810d08abb4e95288ad35468fb3719623e9ab91070e02e74235654234efda8"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.4.0/baton-tenable-vm-v0.4.0-darwin-arm64.zip"
-      sha256 "27ddfc2290a41e7c8dcdda49ac4b6220693f042bdd7f11eeb36291e1196d1aa8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.5.0/baton-tenable-vm-v0.5.0-darwin-arm64.zip"
+      sha256 "7d805fb44de866f095a58dede5a978480606e2c8f1b95161cc4aec6127e44ea2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.4.0/baton-tenable-vm-v0.4.0-linux-amd64.tar.gz"
-      sha256 "1fd941956ebe2a8d5caccf0f24e70eb58a6fb13bb4b93b40878b553291464c72"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.5.0/baton-tenable-vm-v0.5.0-linux-amd64.tar.gz"
+      sha256 "64e7893ca00c1b0e8f9f3d5839c1951e0cc4429081270635f4da4b26c6cdfcbf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.4.0/baton-tenable-vm-v0.4.0-linux-arm64.tar.gz"
-      sha256 "28900edb98d3214ba0c1f3f155a15f7076e540a33e9df7a339cc203f1dd73f23"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-tenable-vm/v0.5.0/baton-tenable-vm-v0.5.0-linux-arm64.tar.gz"
+      sha256 "133f63d61896c49bd12958c0be8036960ba663bcb87b2d12c43162016aa281ca"
     end
   end
 
