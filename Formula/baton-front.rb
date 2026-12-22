@@ -2,27 +2,27 @@
 class BatonFront < Formula
   desc "ConductorOne baton-front connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.1"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.3.0/baton-front-v0.3.0-darwin-amd64.zip"
-      sha256 "200bf04f19666478f3cc23020eabff425827f7bd95928cac33d8f5bd3409f986"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.4.1/baton-front-v0.4.1-darwin-amd64.zip"
+      sha256 "fc5c60d511cef6c177b3a687aa351eb6f305b5ca7410272bbb14cea0db23facd"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.3.0/baton-front-v0.3.0-darwin-arm64.zip"
-      sha256 "a1e88e6d17c570648a857aa09eef76dbf4fb20bf906d2d7b03047c6f5b43012c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.4.1/baton-front-v0.4.1-darwin-arm64.zip"
+      sha256 "f0d808baf4a3645e1294516e881897d51f28789e8d73a1b90143e15d28596c3f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.3.0/baton-front-v0.3.0-linux-amd64.tar.gz"
-      sha256 "f88b4fa207a9dd36fd940831ae65898fdf15b9d6ca8c6e3abc5b1cd9ab57c964"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.4.1/baton-front-v0.4.1-linux-amd64.tar.gz"
+      sha256 "264bc40c86456f02f720eece6a3116871a3b3f4273331eca3e477837912ecbca"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.3.0/baton-front-v0.3.0-linux-arm64.tar.gz"
-      sha256 "46a1dd5f38aec3da11ab9dfd074e216bca876d7313658aceba11fb794f9167a9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-front/v0.4.1/baton-front-v0.4.1-linux-arm64.tar.gz"
+      sha256 "21dbe973eadd0269d89a035018b018a37ef77d51eeab8f7b2f0bc6648bdc51c0"
     end
   end
 
