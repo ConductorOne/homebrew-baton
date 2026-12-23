@@ -2,27 +2,27 @@
 class BatonWorkday < Formula
   desc "ConductorOne baton-workday connector"
   homepage "https://conductorone.com"
-  version "0.3.8"
+  version "0.3.9"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.8/baton-workday-v0.3.8-darwin-amd64.zip"
-      sha256 "ecd06288a6a6dbaf75aa7c3508d5bfcaf3fd3b93071fcfa8e1c178c89339b096"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.9/baton-workday-v0.3.9-darwin-amd64.zip"
+      sha256 "e83472e00032022205d7efeafe7269b748bc6256ed5b687757b78a56970d5641"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.8/baton-workday-v0.3.8-darwin-arm64.zip"
-      sha256 "84cb8504fd4970aa34a2b890785b5ee87b094a18360ba1268de6a2d991d81b8d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.9/baton-workday-v0.3.9-darwin-arm64.zip"
+      sha256 "2f42bac19abd39864defc0d3ed041fed7058cb64fbc98fcd587340098b91c194"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.8/baton-workday-v0.3.8-linux-amd64.tar.gz"
-      sha256 "2db23aece279a7263ba42b040b24f28af9167fdc3c78398a3be9ff5af125edfe"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.9/baton-workday-v0.3.9-linux-amd64.tar.gz"
+      sha256 "6b9aaf51ddd7f19bfb5318d4725351e4a910493f3f8a206b94e2e307cf1a3279"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.8/baton-workday-v0.3.8-linux-arm64.tar.gz"
-      sha256 "812bd1d559f9d24e227889cd261822f6ea8c57a82ba2bf5cc75f9e046a7a3dff"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-workday/v0.3.9/baton-workday-v0.3.9-linux-arm64.tar.gz"
+      sha256 "0649d7520aada6c1be0d7f005558653b42f12362b9c3d84c68a85bbdd0f26ee2"
     end
   end
 
