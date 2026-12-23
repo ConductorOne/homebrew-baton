@@ -2,27 +2,27 @@
 class BatonPulumiCloud < Formula
   desc "ConductorOne baton-pulumi-cloud connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.0/baton-pulumi-cloud-v0.4.0-darwin-amd64.zip"
-      sha256 "f69c58143db4803ebce216c016ca3ec9b6243ac45f34bc7555f1d003403ccd43"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.1/baton-pulumi-cloud-v0.4.1-darwin-amd64.zip"
+      sha256 "6ece6d1534b4a0fe8d17ed0d030b4934fd09353087357b7e6f3a5909d59431d3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.0/baton-pulumi-cloud-v0.4.0-darwin-arm64.zip"
-      sha256 "2bbaa346c6db909c33293e33c9a18ac6b793893dcb60702d3355ab5abf250d3b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.1/baton-pulumi-cloud-v0.4.1-darwin-arm64.zip"
+      sha256 "43a739b5fcdc985fd719a71136d26f1130fe5bceea325b83d587159efcadcc5d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.0/baton-pulumi-cloud-v0.4.0-linux-amd64.tar.gz"
-      sha256 "3f4894ae2c1116d2b21b9dbdc6ed68ad5423000397508a1fb21abe77036a2681"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.1/baton-pulumi-cloud-v0.4.1-linux-amd64.tar.gz"
+      sha256 "cf1ed6d7f5bbd0c49066ccec9deb8beb40a41935009e3170501bbf86c6f9b7fa"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.0/baton-pulumi-cloud-v0.4.0-linux-arm64.tar.gz"
-      sha256 "68769a3c198b2ee916f49821597e9bbb64f3a99bc278fe32aae774d3cc7a9b8e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-pulumi-cloud/v0.4.1/baton-pulumi-cloud-v0.4.1-linux-arm64.tar.gz"
+      sha256 "41441622e0223369ac4443023c88df8ceaa2ee8b0d9d3c58428cc5c27d761f30"
     end
   end
 
