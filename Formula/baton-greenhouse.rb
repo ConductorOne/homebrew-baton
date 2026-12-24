@@ -2,27 +2,27 @@
 class BatonGreenhouse < Formula
   desc "ConductorOne baton-greenhouse connector"
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.6.1"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.0/baton-greenhouse-v0.6.0-darwin-amd64.zip"
-      sha256 "6a27b17a8be2ef8d80851101b1f278a2cac0c54cf1e2841bc54fd8869c80d0be"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.1/baton-greenhouse-v0.6.1-darwin-amd64.zip"
+      sha256 "13cb1a88d0b1a5440e60cdba321e843e4042e208e36af3dde48676ff473e4e2e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.0/baton-greenhouse-v0.6.0-darwin-arm64.zip"
-      sha256 "edd37ac9a0e7fe3d84fa27198d1e85b50fef4df3ea5e5c705ce7e10a9deb682f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.1/baton-greenhouse-v0.6.1-darwin-arm64.zip"
+      sha256 "0400d16d87db86a9c1bc24a74d2df4d10343e757536ff91e59b143508cf461ae"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.0/baton-greenhouse-v0.6.0-linux-amd64.tar.gz"
-      sha256 "02a2f1481b0f3699400de3417129f0da1aeb3f61e4ac6a18ba683c4436098949"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.1/baton-greenhouse-v0.6.1-linux-amd64.tar.gz"
+      sha256 "fa84085b3bfde65eb5bcbde76c7d23973ff40dfdb1f3560456a25fee4916c4fd"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.0/baton-greenhouse-v0.6.0-linux-arm64.tar.gz"
-      sha256 "06eb19d6c8e144f40300398da293f332c593322250d72ed9eef9a84f5141c88f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-greenhouse/v0.6.1/baton-greenhouse-v0.6.1-linux-arm64.tar.gz"
+      sha256 "8ed3cd41b6e44823644c7647b6066e7b7a42410c90fab1ee3f370fbbcba83d38"
     end
   end
 

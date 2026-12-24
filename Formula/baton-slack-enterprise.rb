@@ -2,27 +2,27 @@
 class BatonSlackEnterprise < Formula
   desc "ConductorOne baton-slack-enterprise connector"
   homepage "https://conductorone.com"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.1/baton-slack-enterprise-v0.3.1-darwin-amd64.zip"
-      sha256 "fa4be1fd8a94fd60fe4632e81bc88a06bdb23eb6722abc0430abf2b7f7ff1921"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.2/baton-slack-enterprise-v0.3.2-darwin-amd64.zip"
+      sha256 "f222125e146b945c7cdfb6e637edd86aa74b593de7cd6955dae0a1379b0ae16d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.1/baton-slack-enterprise-v0.3.1-darwin-arm64.zip"
-      sha256 "3e534eff553798540dbc358f3baf7f2cb622541003c68999d3845c18bb5ddd32"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.2/baton-slack-enterprise-v0.3.2-darwin-arm64.zip"
+      sha256 "c5a19cae5d68494eb9f4f11c5fdc2219eb141e6ab2fb02c7470d25829e1efc84"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.1/baton-slack-enterprise-v0.3.1-linux-amd64.tar.gz"
-      sha256 "69185afd7ed6bdcd4b4425c6f8d07e1e89796cefe3f622314a41c01314aa472f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.2/baton-slack-enterprise-v0.3.2-linux-amd64.tar.gz"
+      sha256 "862dcddf75deda69b6ec2607ba1fd325d587cef6dc6661fa9c18f991fd19b668"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.1/baton-slack-enterprise-v0.3.1-linux-arm64.tar.gz"
-      sha256 "2fbaca731b46a09b38d49dfe35ba39c398f8220e114898fc2b066ea033ee2e5b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack-enterprise/v0.3.2/baton-slack-enterprise-v0.3.2-linux-arm64.tar.gz"
+      sha256 "f79d3b49f8fa180d6b6fb0c90978a91b652319fca76124904494d8c806e0353d"
     end
   end
 
