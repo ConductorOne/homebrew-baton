@@ -2,27 +2,27 @@
 class BatonSlack < Formula
   desc "ConductorOne baton-slack connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-darwin-amd64.zip"
-      sha256 "ef23a49ac5a73b817ac58ae0a0d95495e69a1e736d37926aa7cbd91528748f11"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.6.0/baton-slack-v0.6.0-darwin-amd64.zip"
+      sha256 "389120c1f41448c702c7305e5afa27e4879f9b6e0b97641804b0e368a5a08b53"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-darwin-arm64.zip"
-      sha256 "1135fd7e21f7ca3f5ee1266b692d47da2c6bc0c9fc1126e925b9d93a13af3f45"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.6.0/baton-slack-v0.6.0-darwin-arm64.zip"
+      sha256 "ec5f32c87e48952263a133505c97f880025385f14460def4f10400fc48a5003c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-linux-amd64.tar.gz"
-      sha256 "5d3da36ab524c418a34385fec5f9036f539f2152a0bbad7da36397812275a702"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.6.0/baton-slack-v0.6.0-linux-amd64.tar.gz"
+      sha256 "002463f1dc119c7d05b5efbaf4c4fb40de0d46d870630ff688f2d8073692a573"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.5.0/baton-slack-v0.5.0-linux-arm64.tar.gz"
-      sha256 "61156ff268374af2062e1be35992e173d7bbc917ac10a0a1055e191510dbed75"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-slack/v0.6.0/baton-slack-v0.6.0-linux-arm64.tar.gz"
+      sha256 "84f0a984c9230148741eac27b784083c7239a72a375f1a8bb39eca22286e5ca3"
     end
   end
 
