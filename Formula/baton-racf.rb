@@ -2,27 +2,27 @@
 class BatonRacf < Formula
   desc "ConductorOne baton-racf connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.2/baton-racf-v0.1.2-darwin-amd64.zip"
-      sha256 "fa4fc04b7fc02213db5479a03534c33a66873d815d4d50c5cfcdc6bc94323344"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.3/baton-racf-v0.1.3-darwin-amd64.zip"
+      sha256 "8c5cbd903f6a124d2e3ce04a510d9dbbaff6902aa16285ef49933590921a789c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.2/baton-racf-v0.1.2-darwin-arm64.zip"
-      sha256 "bcc79f8e500e0d24434cb46fbd914e530b0cc51c9f4f4ccf8d4bfbd9d4080486"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.3/baton-racf-v0.1.3-darwin-arm64.zip"
+      sha256 "16f6e088c73114330821b4f24c20cddd5b28a5c65aa35edf65ea2b40b740e610"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.2/baton-racf-v0.1.2-linux-amd64.tar.gz"
-      sha256 "22681f082c1b6faced35f3c8329d91d4eed3fb3bc6cf7da19ca2ba6364d467bd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.3/baton-racf-v0.1.3-linux-amd64.tar.gz"
+      sha256 "940c1d28f6a35b7539555ac382e042913ee2de0cd2a63e2c6e5fc573bae83a8b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.2/baton-racf-v0.1.2-linux-arm64.tar.gz"
-      sha256 "b4ff2cfa9acdfdf7e6623d4e6895cc628170f742ffe7b973419c93291b944b9e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-racf/v0.1.3/baton-racf-v0.1.3-linux-arm64.tar.gz"
+      sha256 "f4ed5a79cab1619c98ff2cc8e84f3ca6252ca6ed41ff83d3dd2137a95daef724"
     end
   end
 
