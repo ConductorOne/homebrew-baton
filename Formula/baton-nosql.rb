@@ -2,27 +2,27 @@
 class BatonNosql < Formula
   desc "ConductorOne baton-nosql connector"
   homepage "https://conductorone.com"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.2.0/baton-nosql-v0.2.0-darwin-amd64.zip"
-      sha256 "d48986214867892f5cb34e457342f641593ac2dd78e6a1119e83d0b894ae80af"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.3.0/baton-nosql-v0.3.0-darwin-amd64.zip"
+      sha256 "82161aec389fb5a0b6ce570c8c6e85aa32176341b3e24ee42b03733495fe487a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.2.0/baton-nosql-v0.2.0-darwin-arm64.zip"
-      sha256 "8c11ad02dc42207ced8604215a96db399f5004d7342016b003f130977fdc1a44"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.3.0/baton-nosql-v0.3.0-darwin-arm64.zip"
+      sha256 "7be023baf4b12d8f5ff327a9b8c2a63c70602453d637074285becc7a53bdb1c8"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.2.0/baton-nosql-v0.2.0-linux-amd64.tar.gz"
-      sha256 "54935e6b8be27a24c47abd8ef2110177331ebe90448a99cd1e9f83e1cffc3127"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.3.0/baton-nosql-v0.3.0-linux-amd64.tar.gz"
+      sha256 "463738cd66d6354d15104335be9e8fe871f38b5f41e9b5f931198742877fb10a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.2.0/baton-nosql-v0.2.0-linux-arm64.tar.gz"
-      sha256 "9ee066aff71574a71ccdcc6ac01de5b279b6715ceaacd005b330ac62fb5a9e6c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-nosql/v0.3.0/baton-nosql-v0.3.0-linux-arm64.tar.gz"
+      sha256 "10f80e27a0af7212d20d476a7e6f997a5309dcd30de764debdca5196d252ee89"
     end
   end
 
