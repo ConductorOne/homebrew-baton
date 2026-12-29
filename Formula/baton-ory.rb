@@ -2,27 +2,27 @@
 class BatonOry < Formula
   desc "ConductorOne baton-ory connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.1/baton-ory-v0.1.1-darwin-amd64.zip"
-      sha256 "0db23e843b0eb6fb5820529584ca17939125ffc716b239f7daa9ed7c618529d8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.2/baton-ory-v0.1.2-darwin-amd64.zip"
+      sha256 "9d34711c1b28a9a06d795312471f49306661256b121a330be38a6bae135b578a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.1/baton-ory-v0.1.1-darwin-arm64.zip"
-      sha256 "a0867aedb721f2d5b027c1de3883438823b8fe7a9bffefb9fdd61070d2a289d7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.2/baton-ory-v0.1.2-darwin-arm64.zip"
+      sha256 "4daa4f836e973ef2572e9520618e14d05fe6adc3ffaffc720c8ba16efaedc257"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.1/baton-ory-v0.1.1-linux-amd64.tar.gz"
-      sha256 "f3c7a102fb4a0971748c8ff41a33e83d214e8cffd99726389cb94bb3009222d3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.2/baton-ory-v0.1.2-linux-amd64.tar.gz"
+      sha256 "483ddd550b6fb7fb12abc4c75f3d2cd289026f2de7756e7e170857c7bbeac04f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.1/baton-ory-v0.1.1-linux-arm64.tar.gz"
-      sha256 "7ab3a1902895eed3e48595c212530fc27322df70012e545adf774a69c1d75d77"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-ory/v0.1.2/baton-ory-v0.1.2-linux-arm64.tar.gz"
+      sha256 "6ba96a001c2eddf32fab53bb88698eff4fd3041ba5d0dc180fa6e32d60197955"
     end
   end
 

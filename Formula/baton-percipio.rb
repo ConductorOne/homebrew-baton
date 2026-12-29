@@ -2,27 +2,27 @@
 class BatonPercipio < Formula
   desc "ConductorOne baton-percipio connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.5.0/baton-percipio-v0.5.0-darwin-amd64.zip"
-      sha256 "4c7ee7b2f3eadc4edc89b5296fd0c56688b5bf2a4c9ad601b97be21996227fb9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.6.0/baton-percipio-v0.6.0-darwin-amd64.zip"
+      sha256 "2a906781cb502037fdd495a1e81574a8ef3888d1735daa113c8e033a9ad4ffb6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.5.0/baton-percipio-v0.5.0-darwin-arm64.zip"
-      sha256 "8295f26e0248e5a8455c51e2fdd5527299fc2a1a6afafa43164a1c51d50c0227"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.6.0/baton-percipio-v0.6.0-darwin-arm64.zip"
+      sha256 "aa831905e2a29ab5daeb1abbd3bad1d44c04ae647f6628ebdd390867a142ae56"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.5.0/baton-percipio-v0.5.0-linux-amd64.tar.gz"
-      sha256 "605bdcc0a582d72696f706009fb04ddcdf8be1c28746ea2f66140cc61a779cb4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.6.0/baton-percipio-v0.6.0-linux-amd64.tar.gz"
+      sha256 "c06496b63ced1f3fab16b53a25113c94a6118171d17f097c15e19f0932b854bb"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.5.0/baton-percipio-v0.5.0-linux-arm64.tar.gz"
-      sha256 "9bdf27ec5c52fa1d5a46456f096c2d66b85673cae5a4a43341f6e30993516edb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-percipio/v0.6.0/baton-percipio-v0.6.0-linux-arm64.tar.gz"
+      sha256 "a744b094c15890957442110f3d8e02d275174aae859b08ddcf3d701549f2e96b"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonAha < Formula
   desc "ConductorOne baton-aha connector"
   homepage "https://conductorone.com"
-  version "0.0.5"
+  version "0.0.6"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.5/baton-aha-v0.0.5-darwin-amd64.zip"
-      sha256 "299fb80033cf667426097be90e84f39fa78ba671c137a1a08850c47f00ae9152"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.6/baton-aha-v0.0.6-darwin-amd64.zip"
+      sha256 "8fecae9b63aec05a12e537ab4c96b50118faff2171e207ef2f822242f4a7b2f6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.5/baton-aha-v0.0.5-darwin-arm64.zip"
-      sha256 "9e424b0287031616fe18d93960a6145b4bb0c6c1551753f8d607c2adbae57041"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.6/baton-aha-v0.0.6-darwin-arm64.zip"
+      sha256 "2f1085aa7a5f43d7976a0cf299fb3b966e4291d00d120e626784dae9b824352d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.5/baton-aha-v0.0.5-linux-amd64.tar.gz"
-      sha256 "2c688b2ad3fb1aa852119d9f07dd3bccd292fad5310fa05d319717123dcb9e0d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.6/baton-aha-v0.0.6-linux-amd64.tar.gz"
+      sha256 "ea14ddac4ae611d1f4de4ac7958e5624e9387e19eb44106471e7d9a8c38a99ae"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.5/baton-aha-v0.0.5-linux-arm64.tar.gz"
-      sha256 "414fdf9f7390d55f9fb9eb7e4cfdf45d2dcd03e57447fb31afbfcf99c3ac5339"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-aha/v0.0.6/baton-aha-v0.0.6-linux-arm64.tar.gz"
+      sha256 "7d45a2d2cf912614a754ebeb71f127aea4f4b57bd81a313eecab65a475af128d"
     end
   end
 

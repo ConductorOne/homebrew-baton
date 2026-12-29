@@ -2,27 +2,27 @@
 class BatonHashicorpVault < Formula
   desc "ConductorOne baton-hashicorp-vault connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.4.0/baton-hashicorp-vault-v0.4.0-darwin-amd64.zip"
-      sha256 "b6168774da16e3294b213774212635f32a55d06a22665beadb6ffcc31d714b10"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.5.0/baton-hashicorp-vault-v0.5.0-darwin-amd64.zip"
+      sha256 "36ad1c10434660944989452f3a3cd0d3c2a1511ee30ebe97211f421e27acbc3c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.4.0/baton-hashicorp-vault-v0.4.0-darwin-arm64.zip"
-      sha256 "450f64f053c976a97a73391515926c2a875708dc4f9e4f20ab48536d2766b4c6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.5.0/baton-hashicorp-vault-v0.5.0-darwin-arm64.zip"
+      sha256 "a10a7412d59cb62d2a9522cd3c0f9c7bfbedb1de18f5b42830099df548ae4dd3"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.4.0/baton-hashicorp-vault-v0.4.0-linux-amd64.tar.gz"
-      sha256 "13971e9a6e5d6ee948f8591ce7d5a1058997c9096fd3e49a7918e12c70686d81"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.5.0/baton-hashicorp-vault-v0.5.0-linux-amd64.tar.gz"
+      sha256 "f934b8b7f8945254b3849a4f59e9e0ca68d8c6e530c5c1f2a8afd5d118011fbf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.4.0/baton-hashicorp-vault-v0.4.0-linux-arm64.tar.gz"
-      sha256 "08b50bc57679000b5e1e18ffd7d3c3a6ea6694918e074a04da980e4ae0f90d82"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-hashicorp-vault/v0.5.0/baton-hashicorp-vault-v0.5.0-linux-arm64.tar.gz"
+      sha256 "a3aefa00bfea5ea0461eebf95e1706ce9ee3e4cb12f9aeac73fc8c12cc1f1635"
     end
   end
 

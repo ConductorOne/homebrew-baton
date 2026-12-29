@@ -2,27 +2,27 @@
 class BatonGrammarly < Formula
   desc "ConductorOne baton-grammarly connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.1/baton-grammarly-v0.1.1-darwin-amd64.zip"
-      sha256 "09f0902662126b6aaf5442c6f28c654c62326c16de5ac2648633fff98aed4325"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.2/baton-grammarly-v0.1.2-darwin-amd64.zip"
+      sha256 "b3a0ab6c29b25653f43fa9ead47375ceac981709b0736717fdc11b6bee40fe44"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.1/baton-grammarly-v0.1.1-darwin-arm64.zip"
-      sha256 "3486f99617a316ee35382d68665cb1779152f2c1a7d988d00538fa627a6073c9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.2/baton-grammarly-v0.1.2-darwin-arm64.zip"
+      sha256 "d27519b404bf394ef9d1dc733bd49a7625959c906af931156709b28b6e8d76d7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.1/baton-grammarly-v0.1.1-linux-amd64.tar.gz"
-      sha256 "4640cb0075173b13e4aa362028da2356512f6387cedfaf86f22c1dc31429ea4f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.2/baton-grammarly-v0.1.2-linux-amd64.tar.gz"
+      sha256 "c7c577ae07b3a2542be0108085265819d5219fc2b71e12393250181e3a17ca59"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.1/baton-grammarly-v0.1.1-linux-arm64.tar.gz"
-      sha256 "adca6c80fe11d5d63f53f56a1da58566b14d90dafd49d15972b474c227eaa4c6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-grammarly/v0.1.2/baton-grammarly-v0.1.2-linux-arm64.tar.gz"
+      sha256 "2385c5214df49cce0c7e0b23aa5b093ac99e3c86dbe8a95418a6e92001bd9af7"
     end
   end
 

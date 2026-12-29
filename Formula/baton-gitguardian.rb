@@ -2,27 +2,27 @@
 class BatonGitguardian < Formula
   desc "ConductorOne baton-gitguardian connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.1/baton-gitguardian-v0.1.1-darwin-amd64.zip"
-      sha256 "7b7d5f4ca184e0c8bbb361cc16f0ccc57b7212cdffb4610a96ca6fdf83ca4a5b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.2/baton-gitguardian-v0.1.2-darwin-amd64.zip"
+      sha256 "6afadcae186fc390e6f2679af267d24ea14707235a67e1d44f0b2196231e5331"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.1/baton-gitguardian-v0.1.1-darwin-arm64.zip"
-      sha256 "b8bfe50d057b92180ff77f9cc1c376f858de85e8205b031c0b24b128f2d343ab"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.2/baton-gitguardian-v0.1.2-darwin-arm64.zip"
+      sha256 "cee6a109072536917d81ee1d5ab3c60d9e6323444db00fe0e92d40359a8cc913"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.1/baton-gitguardian-v0.1.1-linux-amd64.tar.gz"
-      sha256 "06548e6dcbe417a5b7397a826df8845ddcd4e748fc29d9f53aff9b982ceb0dc3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.2/baton-gitguardian-v0.1.2-linux-amd64.tar.gz"
+      sha256 "83b584c50e3d75a3e6b456156062f0527fab808b1cf5015e8edd22f3af3f5241"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.1/baton-gitguardian-v0.1.1-linux-arm64.tar.gz"
-      sha256 "52d159cf666def98a358f4be8ef5e167adda52b15e711540a74357e2e8744c30"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitguardian/v0.1.2/baton-gitguardian-v0.1.2-linux-arm64.tar.gz"
+      sha256 "ccee14d5e38f6417bed0df33b1e6050ea3ee3706fdb990b5afa82b20173fcab9"
     end
   end
 

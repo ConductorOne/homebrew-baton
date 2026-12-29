@@ -2,27 +2,27 @@
 class BatonPaycom < Formula
   desc "ConductorOne baton-paycom connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.2/baton-paycom-v0.1.2-darwin-amd64.zip"
-      sha256 "53d639df9eeee6f7eda3dcc9a862c39583d48b30304d3433e88b74f35c5fc003"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.3/baton-paycom-v0.1.3-darwin-amd64.zip"
+      sha256 "49545a6a1e9e1d7a6c1d56ea42bf4631c0d74c810c1c995d9d6ca5f19431411b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.2/baton-paycom-v0.1.2-darwin-arm64.zip"
-      sha256 "a88a61a20c8da4ad5482636b3cc6392282575cb340f495d659995e9e3488f359"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.3/baton-paycom-v0.1.3-darwin-arm64.zip"
+      sha256 "bddf960f55be7f3f47074a028d45d025ab5bb7039611d9377e68aa2f41ebdd2e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.2/baton-paycom-v0.1.2-linux-amd64.tar.gz"
-      sha256 "fd9bf14e119abb86e8c078502de804d84793408f36ef74c9cc802e24416e1acb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.3/baton-paycom-v0.1.3-linux-amd64.tar.gz"
+      sha256 "b7bc9995c0a31cf229fadf577748fe9e32367a2535b623b8f4fda0ba03debba4"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.2/baton-paycom-v0.1.2-linux-arm64.tar.gz"
-      sha256 "c053b820c4dd1da1c4eb517130721131385f9f7ab69ab3963f1a95632e585d20"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-paycom/v0.1.3/baton-paycom-v0.1.3-linux-arm64.tar.gz"
+      sha256 "667ebfdebc6b3fb0006c97fff41337a16b8a584eeb634a6bdeb283ab86619ad0"
     end
   end
 

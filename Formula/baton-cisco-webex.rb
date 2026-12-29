@@ -2,27 +2,27 @@
 class BatonCiscoWebex < Formula
   desc "ConductorOne baton-cisco-webex connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.1/baton-cisco-webex-v0.1.1-darwin-amd64.zip"
-      sha256 "982641193efae541cda75d7d088fa189ecef9d9473a7d5ab291b15fa412180ef"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.2/baton-cisco-webex-v0.1.2-darwin-amd64.zip"
+      sha256 "a9104e7bf3617b7c1838426ee068cbfad06b24c318b4ed4d38ac03fc26d29cb1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.1/baton-cisco-webex-v0.1.1-darwin-arm64.zip"
-      sha256 "deeac328ce14d5dd0df98277f4a69e4a486d9d772113fc3275a33015f5450eda"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.2/baton-cisco-webex-v0.1.2-darwin-arm64.zip"
+      sha256 "035132762bed894160523cff89fe2d6ac8d2a398844538eb6ee98e5b21781018"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.1/baton-cisco-webex-v0.1.1-linux-amd64.tar.gz"
-      sha256 "49676d1b28327f3e9e472642dff0c005b54c630f11b9491ca14c4c6aa83c6863"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.2/baton-cisco-webex-v0.1.2-linux-amd64.tar.gz"
+      sha256 "4a9ceaf444ff5e3355932f8b96c39ee11d9e5e472e8bf69b795fa07e29c924b1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.1/baton-cisco-webex-v0.1.1-linux-arm64.tar.gz"
-      sha256 "e71a6c1888fea03b2c61bd262a1f7b310b5d05da53080aff210ecfa3ab0eb7bc"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-cisco-webex/v0.1.2/baton-cisco-webex-v0.1.2-linux-arm64.tar.gz"
+      sha256 "d1eda6f9813c2c584e35eb7916261207a67e9a77096afc3365f7d2f566a05985"
     end
   end
 

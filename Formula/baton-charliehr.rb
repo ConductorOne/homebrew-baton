@@ -2,27 +2,27 @@
 class BatonCharliehr < Formula
   desc "ConductorOne baton-charliehr connector"
   homepage "https://conductorone.com"
-  version "0.0.5"
+  version "0.0.6"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.5/baton-charliehr-v0.0.5-darwin-amd64.zip"
-      sha256 "84789deb562354fd316f8a71178b6dee0e07cf6b9eaa3a42d0ba3e74fa3987a2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.6/baton-charliehr-v0.0.6-darwin-amd64.zip"
+      sha256 "587760c5be9a49ba3886f3626e4bad4ffe876d885ed330c1b29911bc3f0bcca2"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.5/baton-charliehr-v0.0.5-darwin-arm64.zip"
-      sha256 "0ab397aa1bbed92791527658bcaeb27c36793199ef9597d5c64a21351a15c377"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.6/baton-charliehr-v0.0.6-darwin-arm64.zip"
+      sha256 "9a95414ede8c853c2cebae11adec1b00411fd844d7a60a8ef1938cf2096cf0b4"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.5/baton-charliehr-v0.0.5-linux-amd64.tar.gz"
-      sha256 "c4e008e715c5e3227e6138f7f70bc3e185925f4e9cd14d2bd86610ad25642afc"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.6/baton-charliehr-v0.0.6-linux-amd64.tar.gz"
+      sha256 "938b9b1d50f1df7606d3b85723c5769a87b2825e03fbca62c396e0865799fae1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.5/baton-charliehr-v0.0.5-linux-arm64.tar.gz"
-      sha256 "696f68c19ca4cab55a07e76318a460c09ed162152baee78a56c56084b318c932"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-charliehr/v0.0.6/baton-charliehr-v0.0.6-linux-arm64.tar.gz"
+      sha256 "b3944c4dad748edffb9a2ca6a7ad143dee52531a731b8f65c2d7561964b6eecb"
     end
   end
 

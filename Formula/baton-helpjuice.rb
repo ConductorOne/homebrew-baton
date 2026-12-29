@@ -2,27 +2,27 @@
 class BatonHelpjuice < Formula
   desc "ConductorOne baton-helpjuice connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.1/baton-helpjuice-v0.1.1-darwin-amd64.zip"
-      sha256 "5196a79ac080e180f5435434b49a0bf1ae2d7bf85f5d974ff66c79794029b45c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.2/baton-helpjuice-v0.1.2-darwin-amd64.zip"
+      sha256 "ffd3e8dc553e72adac2ca70bc4af829dd4a1172d28d105db714710cdfc35c522"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.1/baton-helpjuice-v0.1.1-darwin-arm64.zip"
-      sha256 "630496520cb178cfeae52048ddade01f79565f5087f2abb3bfdb1b0b4d95717f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.2/baton-helpjuice-v0.1.2-darwin-arm64.zip"
+      sha256 "2647e10a2850e6323c05778d63fd6111f45f514251c1b47b3e655e240d6159ab"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.1/baton-helpjuice-v0.1.1-linux-amd64.tar.gz"
-      sha256 "aa1298ce52aa2196d2af1b6cc0aa459777c3d5e6acb2ea55fa22c37f6f0cf6cf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.2/baton-helpjuice-v0.1.2-linux-amd64.tar.gz"
+      sha256 "d67ff4c8cc59b0043c7b5df932d2c53c2ae27f2307c71d34e82a5f44a6b003b7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.1/baton-helpjuice-v0.1.1-linux-arm64.tar.gz"
-      sha256 "4561f47c70fc4de961ec5755d41e7394ba43d854cbc643580d4f098ee9ef82ef"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-helpjuice/v0.1.2/baton-helpjuice-v0.1.2-linux-arm64.tar.gz"
+      sha256 "65994faf6a16d205f74bd9e6a43e61447b1ea61dd11e896965791e6d362d02be"
     end
   end
 

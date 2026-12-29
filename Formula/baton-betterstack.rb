@@ -2,27 +2,27 @@
 class BatonBetterstack < Formula
   desc "ConductorOne baton-betterstack connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.2/baton-betterstack-v0.1.2-darwin-amd64.zip"
-      sha256 "514c5536e79dce78c57da441c16f1468f8e80dcdb5bb6c85be706942ce0a51f6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.3/baton-betterstack-v0.1.3-darwin-amd64.zip"
+      sha256 "a005e9b581d6d29eebf7f4ed510b333da84e183d387263a3cb9d586ad2de9e89"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.2/baton-betterstack-v0.1.2-darwin-arm64.zip"
-      sha256 "5c165198c2b997eaf015156418066993c9e5eda2468535c852187bc0b68378ce"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.3/baton-betterstack-v0.1.3-darwin-arm64.zip"
+      sha256 "1ed8a81a0940afdaf075a1da37814e1c97c18f9d08e5e278301d37e58c46ca08"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.2/baton-betterstack-v0.1.2-linux-amd64.tar.gz"
-      sha256 "a1adecdc8f0ab0b5aabf601b57eeda23d1de034caed01a7eef2c2526e61f5dc6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.3/baton-betterstack-v0.1.3-linux-amd64.tar.gz"
+      sha256 "675877b38083e493ca24a5ac1e74a71f8747e843487755fe67114081ece41d3e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.2/baton-betterstack-v0.1.2-linux-arm64.tar.gz"
-      sha256 "29fc23cefd92bce5ac1f90d043cc8264e11904c51f2e78b807b2d4925c8224bf"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-betterstack/v0.1.3/baton-betterstack-v0.1.3-linux-arm64.tar.gz"
+      sha256 "b2a3e5703f80cd3656922afd7ceed7d9a4c7f949af2c8a77313a39876980e5ea"
     end
   end
 

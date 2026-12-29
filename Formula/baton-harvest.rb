@@ -2,27 +2,27 @@
 class BatonHarvest < Formula
   desc "ConductorOne baton-harvest connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.1/baton-harvest-v0.1.1-darwin-amd64.zip"
-      sha256 "e813d5a98f05ecd6be950a28b9139386b5d02007edfe7b41ebf5c31aca6c67da"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.2/baton-harvest-v0.1.2-darwin-amd64.zip"
+      sha256 "aced986ec1773299b919c3b632932e46b57629ef03abbb5fe77af2f4accb19a2"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.1/baton-harvest-v0.1.1-darwin-arm64.zip"
-      sha256 "2f9d5c3b8b3d6136b5d123fa4dd0bf422fcf1a34d82a1299887b5fcaf86ca51c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.2/baton-harvest-v0.1.2-darwin-arm64.zip"
+      sha256 "acb164a9621bc16ceb22341f5a31e58defda54b3894125a188ce0337cdd9cd0c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.1/baton-harvest-v0.1.1-linux-amd64.tar.gz"
-      sha256 "2a013f778b2939322cc99a4336d26ec1bf38708bb0216bd99340d6ab1f324b8a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.2/baton-harvest-v0.1.2-linux-amd64.tar.gz"
+      sha256 "dacdf0f27e99fe08e1d877c6d9e27f89d6ae60965d4d60b3f0d10d8ec2cfea91"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.1/baton-harvest-v0.1.1-linux-arm64.tar.gz"
-      sha256 "c5104ad9b978fba39cfeed0f4795bc2f98724e9a82696530012e02be1d9e36ee"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harvest/v0.1.2/baton-harvest-v0.1.2-linux-arm64.tar.gz"
+      sha256 "b50e6e6b47a5570f54b783b5722607f64f124dd48003eae7609cea47e60206f8"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonBitbucketDatacenter < Formula
   desc "ConductorOne baton-bitbucket-datacenter connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.4.0/baton-bitbucket-datacenter-v0.4.0-darwin-amd64.zip"
-      sha256 "e3fb4c20382cdb9a96cd06631108b09e87abb4839b056e7adc0aa4e99e6c3d8b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.5.0/baton-bitbucket-datacenter-v0.5.0-darwin-amd64.zip"
+      sha256 "bcd4c0393965c7a732bd300eca42cacba46f3b86c599451bb2323e53353750b1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.4.0/baton-bitbucket-datacenter-v0.4.0-darwin-arm64.zip"
-      sha256 "75d6c71d4cf3300d9b435213c0ddabfc6f8f50fe0d3d41a9391ec62f3e61e975"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.5.0/baton-bitbucket-datacenter-v0.5.0-darwin-arm64.zip"
+      sha256 "0fd305c35f7039ce29a5af3f78647a00e88697603f3af652c0170bb1c5010c28"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.4.0/baton-bitbucket-datacenter-v0.4.0-linux-amd64.tar.gz"
-      sha256 "acab99b546af9933b57f18322f048b5ff2ad3e9ae509bd6f937f64203c0af9c8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.5.0/baton-bitbucket-datacenter-v0.5.0-linux-amd64.tar.gz"
+      sha256 "4523352c51ba3e7581565dfad47c6400b5d5c2d4eb4a7d998103e3dbf22b7658"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.4.0/baton-bitbucket-datacenter-v0.4.0-linux-arm64.tar.gz"
-      sha256 "a2a2dc1ffcd78201a62dab74a7dfcb150c3c64370aaa3e439e9a34327ec73b89"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bitbucket-datacenter/v0.5.0/baton-bitbucket-datacenter-v0.5.0-linux-arm64.tar.gz"
+      sha256 "92a3c2259f210205d43ca6bf44789ad76798d9c8ee1f9b163af093862dd792ee"
     end
   end
 

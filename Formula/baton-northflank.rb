@@ -2,27 +2,27 @@
 class BatonNorthflank < Formula
   desc "ConductorOne baton-northflank connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.1/baton-northflank-v0.1.1-darwin-amd64.zip"
-      sha256 "68c7ecf0fc2e67d6b545061d159b4276b79b7b114acbea49a4f9cb2846a266b6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.2/baton-northflank-v0.1.2-darwin-amd64.zip"
+      sha256 "47512cbd131467fb9ce6fd8429a382bb069d745575a5e0a8939711116a4fd752"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.1/baton-northflank-v0.1.1-darwin-arm64.zip"
-      sha256 "6f90faaac902b7fd398d220185b9c6a36d27c8871866eb653c7f899eb0462607"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.2/baton-northflank-v0.1.2-darwin-arm64.zip"
+      sha256 "f30885f1c5451be5197f65d094382985f6aa4525115a90f77eac2f630d840f45"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.1/baton-northflank-v0.1.1-linux-amd64.tar.gz"
-      sha256 "f97ed11277b854724dc09f079090c6003b51ce9a208d2b6f97b83074011cdf01"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.2/baton-northflank-v0.1.2-linux-amd64.tar.gz"
+      sha256 "c4c65bfedbbf580fee478cc72c5113ce426452582df417fe48a3d0be2aeed163"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.1/baton-northflank-v0.1.1-linux-arm64.tar.gz"
-      sha256 "bb2367e2ebe1cdf1b8537126cd5a9cef4db3f92151d917803d729023d40c7e2a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-northflank/v0.1.2/baton-northflank-v0.1.2-linux-arm64.tar.gz"
+      sha256 "a72ac51ad3c5d6e0f91ff0cb5fe462016b0585d293c6f57dfe51a28342cdf748"
     end
   end
 

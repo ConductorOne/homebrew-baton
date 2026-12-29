@@ -2,27 +2,27 @@
 class BatonCountly < Formula
   desc "ConductorOne baton-countly connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.1/baton-countly-v0.1.1-darwin-amd64.zip"
-      sha256 "9343bb7beb0e4cae39fa5baeafdecb64f344b60e22dfaae036b091041b7cc89a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.2/baton-countly-v0.1.2-darwin-amd64.zip"
+      sha256 "0cd86fc60f35f73a786b8192f157328162695a0b9e7e785e4664ee65139121c3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.1/baton-countly-v0.1.1-darwin-arm64.zip"
-      sha256 "88186cbc6cb90f7651a65ea3735a5c47ec2ec43158f8cef4c5d172f253d11413"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.2/baton-countly-v0.1.2-darwin-arm64.zip"
+      sha256 "e8ce7fdb0fd52022bc456e641d509ce3bfb9a9f56b89f7e29ecbd9e1b0447a38"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.1/baton-countly-v0.1.1-linux-amd64.tar.gz"
-      sha256 "b4502fb574818ed12e5f929f99c923a702dc679157c296f6382e700f1914fd75"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.2/baton-countly-v0.1.2-linux-amd64.tar.gz"
+      sha256 "80d570f9e7f3967f864690a04edce301bb48cc04615595bef6f0a385e6e80410"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.1/baton-countly-v0.1.1-linux-arm64.tar.gz"
-      sha256 "5d7a8e601072ff64b0641d77588fab02ec09ea975eeaa75d00daf1da8aec2aeb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-countly/v0.1.2/baton-countly-v0.1.2-linux-arm64.tar.gz"
+      sha256 "8b669134d93acb47dd6d72f748a87edf6299a544a002a469d487382c75c8666b"
     end
   end
 

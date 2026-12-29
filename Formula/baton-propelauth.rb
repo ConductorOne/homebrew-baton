@@ -2,27 +2,27 @@
 class BatonPropelauth < Formula
   desc "ConductorOne baton-propelauth connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.2/baton-propelauth-v0.1.2-darwin-amd64.zip"
-      sha256 "438d369eec562de6a9af095012a27e00410047cecbef8360f2894f15c80f5c9a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.3/baton-propelauth-v0.1.3-darwin-amd64.zip"
+      sha256 "9b76a09c7aa0ab620e2f6391dd0b56336ba2408d1ca9137cbab66deb4711fa40"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.2/baton-propelauth-v0.1.2-darwin-arm64.zip"
-      sha256 "267729664525f0404505b486d765147cd0c1986d646e93fc899c5432d724d3d6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.3/baton-propelauth-v0.1.3-darwin-arm64.zip"
+      sha256 "60752add6af786f5e25582f5256b219f4ab40b80355807905e02ebd6f40d55bd"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.2/baton-propelauth-v0.1.2-linux-amd64.tar.gz"
-      sha256 "6469f67ede7d974bf200b03fa81d503ec3bfa69835865391bbfbc93e28aeb0fb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.3/baton-propelauth-v0.1.3-linux-amd64.tar.gz"
+      sha256 "64a787b45a92f1c0a20141bcda2566c0aae0cabdadd869ea36a09ee11c408c2f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.2/baton-propelauth-v0.1.2-linux-arm64.tar.gz"
-      sha256 "772e8aef9ce59a0a83f93fee5fe74760c0e55eda475329aa7381f0b0d495a791"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-propelauth/v0.1.3/baton-propelauth-v0.1.3-linux-arm64.tar.gz"
+      sha256 "a39ca9959bdf31f1cf79102c55791152b1e7a92ec47fb9b4d5468306f43e3c32"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonMulesoft < Formula
   desc "ConductorOne baton-mulesoft connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.1/baton-mulesoft-v0.1.1-darwin-amd64.zip"
-      sha256 "df5ea4e0b8bd9ca816efb233754e371a47b57f4c003f72ef53ffa98a5d371295"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.2/baton-mulesoft-v0.1.2-darwin-amd64.zip"
+      sha256 "888b3d1af266b42791c65ee017d77f658881dfb84b0538d239d51b3b4b6dfdce"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.1/baton-mulesoft-v0.1.1-darwin-arm64.zip"
-      sha256 "6b313c02126b344c253c439e3cf885a998453729178bd52bf3ee1f3ffd0798d4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.2/baton-mulesoft-v0.1.2-darwin-arm64.zip"
+      sha256 "c3fa1b21d81a3b144e3140c68af8888fdac09965febde47b4ffad09ea45f2eef"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.1/baton-mulesoft-v0.1.1-linux-amd64.tar.gz"
-      sha256 "c48a0a219b51db6b9fba22086efd0e4c167311e6d957f0976b212f76d4a7740f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.2/baton-mulesoft-v0.1.2-linux-amd64.tar.gz"
+      sha256 "c4b7ddcea947684c969d49e706fdfcb0a4f7111e78480171d2344a9c9b00273a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.1/baton-mulesoft-v0.1.1-linux-arm64.tar.gz"
-      sha256 "8dae8f5404cdf2a410a6dd93586c5c71868069b3aeb2df9467d7a4bdb2a1999d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-mulesoft/v0.1.2/baton-mulesoft-v0.1.2-linux-arm64.tar.gz"
+      sha256 "c87a963d3573ff9b10056856676b60c4b35c6eb69c895964995e2025cd99b7ef"
     end
   end
 

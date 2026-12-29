@@ -2,27 +2,27 @@
 class BatonHeroku < Formula
   desc "ConductorOne baton-heroku connector"
   homepage "https://conductorone.com"
-  version "0.0.5"
+  version "0.0.6"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.5/baton-heroku-v0.0.5-darwin-amd64.zip"
-      sha256 "175f1400bc6f891b0a3482b39d9226e5223bd5f165a6e8e7435c4dc4b8d33a7d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.6/baton-heroku-v0.0.6-darwin-amd64.zip"
+      sha256 "c0b065c101b8b6e33c508908b3775fb46476c9ec16557f9ca63b53140bd832bf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.5/baton-heroku-v0.0.5-darwin-arm64.zip"
-      sha256 "013fe753416e1bf0aec134dc040a48b59db72d70fb2e0037d8b752eed829e85a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.6/baton-heroku-v0.0.6-darwin-arm64.zip"
+      sha256 "7c2ced43eb316bbc4b520f1584e23759f43a57ba604e3e502207d1853bcb7d8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.5/baton-heroku-v0.0.5-linux-amd64.tar.gz"
-      sha256 "fd9e0d1397bda6da08d2c20e901a9a2066bd554824da7d8efb4aa2bf10d7877a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.6/baton-heroku-v0.0.6-linux-amd64.tar.gz"
+      sha256 "bbeb15379d9e95f53b1124982d24e5a71c80a643c182b7f38e295163dfc80827"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.5/baton-heroku-v0.0.5-linux-arm64.tar.gz"
-      sha256 "a6857d3bff56e546e1379b76bc1aa8519db98c309239a431728d27039e5df4a0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-heroku/v0.0.6/baton-heroku-v0.0.6-linux-arm64.tar.gz"
+      sha256 "7f035ef844ef3dc582ec346997b20991d63398290acf96115341250532756706"
     end
   end
 

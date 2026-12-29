@@ -2,27 +2,27 @@
 class BatonConfluence < Formula
   desc "ConductorOne baton-confluence connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.3.0/baton-confluence-v0.3.0-darwin-amd64.zip"
-      sha256 "48e33f11a9961f16f13269481554a14df8064893e6b1cae540c2efb4e47fc4e8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.4.0/baton-confluence-v0.4.0-darwin-amd64.zip"
+      sha256 "e5b96133b39790298ebdfa212733c74f1952f2251871a7c26c77e67a8473b722"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.3.0/baton-confluence-v0.3.0-darwin-arm64.zip"
-      sha256 "222a4c6f7a235062078cfdd7a356a6a8802f4912a4a75231ac2134d28cadb11a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.4.0/baton-confluence-v0.4.0-darwin-arm64.zip"
+      sha256 "17b115159be51d664c9c4e7e1147ab4a3254382563945864e0c4a4cb4576d2f2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.3.0/baton-confluence-v0.3.0-linux-amd64.tar.gz"
-      sha256 "1235c4a8f3344dd9026464f45cf6ee9a45b0c2e9f597d59cca2a88d3a6a3e07f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.4.0/baton-confluence-v0.4.0-linux-amd64.tar.gz"
+      sha256 "e55179006fa2656c498cd2ece9766f4006ad0a769c162a788f8c99c327e46851"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.3.0/baton-confluence-v0.3.0-linux-arm64.tar.gz"
-      sha256 "48417e904beb8a135265cd2942d6296ae307e3729b78147503fd774e2bed836d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-confluence/v0.4.0/baton-confluence-v0.4.0-linux-arm64.tar.gz"
+      sha256 "3f44be2899a1ace8af94e503f542665918bce301635482b9f5ea31ffbc193e4a"
     end
   end
 

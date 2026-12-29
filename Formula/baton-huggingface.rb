@@ -2,27 +2,27 @@
 class BatonHuggingface < Formula
   desc "ConductorOne baton-huggingface connector"
   homepage "https://conductorone.com"
-  version "0.0.4"
+  version "0.0.5"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.4/baton-huggingface-v0.0.4-darwin-amd64.zip"
-      sha256 "51ef808ed1ef1298adc3d7cf9d61db7121cc6f76a7ca781ff7cb854d1f27e186"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.5/baton-huggingface-v0.0.5-darwin-amd64.zip"
+      sha256 "f9e58cc6a613a1379ff700c75984c4d4b7112d957dc7a30e11daf3f1c64599dd"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.4/baton-huggingface-v0.0.4-darwin-arm64.zip"
-      sha256 "6ff360f6f6a3c3d7f47f9f42fee60cafcf2bc98a400e33b9fb99c205b7facd6a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.5/baton-huggingface-v0.0.5-darwin-arm64.zip"
+      sha256 "20644635fcb11659f8c37c1616fe4b467c3eea8b0e8d078cd14b6c90bed8cd01"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.4/baton-huggingface-v0.0.4-linux-amd64.tar.gz"
-      sha256 "abfb6b4f1bc53e293047679f5f248ab203633042ccfcf1a3ccd6406b4f4609ed"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.5/baton-huggingface-v0.0.5-linux-amd64.tar.gz"
+      sha256 "0f5c4b992c22018cac58c8c8e84b41e8a0554d92a8e26532358deab508c9905c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.4/baton-huggingface-v0.0.4-linux-arm64.tar.gz"
-      sha256 "2638d34fc770441b454f995a513fc4a49b63f58be0896ba1193fd83dc6b76c20"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-huggingface/v0.0.5/baton-huggingface-v0.0.5-linux-arm64.tar.gz"
+      sha256 "cf4d18012fc6015579818b28d760e0750b2de45d7eb18957e3cb456d9d58505f"
     end
   end
 

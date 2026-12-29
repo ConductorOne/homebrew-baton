@@ -2,27 +2,27 @@
 class BatonCarta < Formula
   desc "ConductorOne baton-carta connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.4.0/baton-carta-v0.4.0-darwin-amd64.zip"
-      sha256 "b4d52ba378764c8aebbec59a89c5f50e06ec2738ea22dbb2084d85fc880b05fb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.5.0/baton-carta-v0.5.0-darwin-amd64.zip"
+      sha256 "91faf6cd8255e81220994d903682817fecd7ddf9479fa3d424430d0912dde7dc"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.4.0/baton-carta-v0.4.0-darwin-arm64.zip"
-      sha256 "63e341dce431be6764b30ceb9c8faa57cde70fd08e380564ca8271e7758b2a41"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.5.0/baton-carta-v0.5.0-darwin-arm64.zip"
+      sha256 "48334ff7becf557c16c6032447eb99b0b8fde7ac1af90acc0b447a5cfa38d7c0"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.4.0/baton-carta-v0.4.0-linux-amd64.tar.gz"
-      sha256 "97100f1129a1ddf3bed5c481f4d0dc64d92f3c9cd2df76a96cfc2ff471f8b27f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.5.0/baton-carta-v0.5.0-linux-amd64.tar.gz"
+      sha256 "c6a68d158a48477c013b4bd3ddbfe8065318b9a11693fc35f531f12ed3ee3531"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.4.0/baton-carta-v0.4.0-linux-arm64.tar.gz"
-      sha256 "200672c2ad30b8db416b9826cfdd21c5f1d5b1393444b8408e558e52d3b0c463"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-carta/v0.5.0/baton-carta-v0.5.0-linux-arm64.tar.gz"
+      sha256 "4ff650558947b4be5d097b040746117be4cda900f8e77ceb140ad4e1308fa81f"
     end
   end
 

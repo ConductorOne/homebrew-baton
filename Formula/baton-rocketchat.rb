@@ -2,27 +2,27 @@
 class BatonRocketchat < Formula
   desc "ConductorOne baton-rocketchat connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.1/baton-rocketchat-v0.1.1-darwin-amd64.zip"
-      sha256 "642df10fc0c685b54855af9afedb02e9cc2f3b2df07460e267feea110d6411e9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.2/baton-rocketchat-v0.1.2-darwin-amd64.zip"
+      sha256 "735849a25e2f57dec704e6b8f91ca19a398cbd1e61e42b6fbc9398ee4e19b6bc"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.1/baton-rocketchat-v0.1.1-darwin-arm64.zip"
-      sha256 "3e7a6f38c435cd33542b576af796264a07e86c8a936cd144cbeaa1dd5a79395e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.2/baton-rocketchat-v0.1.2-darwin-arm64.zip"
+      sha256 "9eaf48b20b684e1d89a9d4ec59ca300f4619c1247588734d6139de3e01554ecd"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.1/baton-rocketchat-v0.1.1-linux-amd64.tar.gz"
-      sha256 "39fa613621f35c7a8d13adb7182c80ecd93c5e74ff980bfdc198af9c4c4a025b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.2/baton-rocketchat-v0.1.2-linux-amd64.tar.gz"
+      sha256 "fafa424147e184e882791bf7abf09312bc8f1cee36fb38528dbb7ea59d26609e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.1/baton-rocketchat-v0.1.1-linux-arm64.tar.gz"
-      sha256 "e5f5be44c669d5e2d9b80da1f22d567b8c54b3531e110b1c6a283c5ee82da835"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-rocketchat/v0.1.2/baton-rocketchat-v0.1.2-linux-arm64.tar.gz"
+      sha256 "a5d1c7ad0ef063c2b8074833cbc26e17495b7be38b83b6e53d1ec6a5d62c7933"
     end
   end
 

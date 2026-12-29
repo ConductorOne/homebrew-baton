@@ -2,27 +2,27 @@
 class BatonCloudflare < Formula
   desc "ConductorOne baton-cloudflare connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.3.0/baton-cloudflare-v0.3.0-darwin-amd64.zip"
-      sha256 "1286e40737685f6862432b36d0aee21db6b28fc02341fb891ea8d3f58f82bfe2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.4.0/baton-cloudflare-v0.4.0-darwin-amd64.zip"
+      sha256 "f41f0a30ffccd2d533c2d03703d775af6bca51cd4e8cca1c3b24fa97e9a96e18"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.3.0/baton-cloudflare-v0.3.0-darwin-arm64.zip"
-      sha256 "213926a1ebe28aeadd033b11d51c256dac191e8cd5e7bc12c10e1396a09340d6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.4.0/baton-cloudflare-v0.4.0-darwin-arm64.zip"
+      sha256 "5791fdab2bd94b11067905f7e4c3068eb4d51a72b0f151de10dbad69b0c607c2"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.3.0/baton-cloudflare-v0.3.0-linux-amd64.tar.gz"
-      sha256 "5e6d420666e31872336b8f535f3bc1453b78c635fa6e56a065a2a79029aac385"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.4.0/baton-cloudflare-v0.4.0-linux-amd64.tar.gz"
+      sha256 "2675c9386057cb99ae0c7effe5c1c09fc1fa49a54b3da07ba48d69189f0ae4ba"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.3.0/baton-cloudflare-v0.3.0-linux-arm64.tar.gz"
-      sha256 "9f9608122d8a2f0bfe9b9750149d548036b7cc0a89a1539be63f70079a6458ff"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-cloudflare/v0.4.0/baton-cloudflare-v0.4.0-linux-arm64.tar.gz"
+      sha256 "9c9aedf3a09a375a796ea8f3cdbab98ea07484ce0034eb2852f44addf4cc4dbc"
     end
   end
 

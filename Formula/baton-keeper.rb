@@ -2,27 +2,27 @@
 class BatonKeeper < Formula
   desc "ConductorOne baton-keeper connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.1/baton-keeper-v0.1.1-darwin-amd64.zip"
-      sha256 "3fdd9a7c6f9acd74c24a28619c31651f44bc8a55ee72087ec99ba73760c8f8ce"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.2/baton-keeper-v0.1.2-darwin-amd64.zip"
+      sha256 "d82a0e2af6e9cb38c1f02d8da2736588253b1a368679ab8e514b479a054f53ac"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.1/baton-keeper-v0.1.1-darwin-arm64.zip"
-      sha256 "2382626a7eb63a01f9b44304a10f4887160d73df946aa1b90988a7c5659a2db7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.2/baton-keeper-v0.1.2-darwin-arm64.zip"
+      sha256 "b6aee7d86d9b2c703af6456242a87378084f455c9594a05c3618b8ec14fe255f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.1/baton-keeper-v0.1.1-linux-amd64.tar.gz"
-      sha256 "7e3a9d71e73c18ed4ce71c530badfbde43627a3c9518c252cdc9533b9263054b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.2/baton-keeper-v0.1.2-linux-amd64.tar.gz"
+      sha256 "c255be59e1643df8beed2209727f1789e472996c70edcd2e71052c7830418d04"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.1/baton-keeper-v0.1.1-linux-arm64.tar.gz"
-      sha256 "8d690766bd779e65d9f9cf47ec50f0d0498be7662830e5466b5af57528b0969e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-keeper/v0.1.2/baton-keeper-v0.1.2-linux-arm64.tar.gz"
+      sha256 "a8f5c76047395ddc617adb45ef6a8143932a6ccda563b47700d23dd7c70905ed"
     end
   end
 

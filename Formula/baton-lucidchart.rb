@@ -2,27 +2,27 @@
 class BatonLucidchart < Formula
   desc "ConductorOne baton-lucidchart connector"
   homepage "https://conductorone.com"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.5.0/baton-lucidchart-v0.5.0-darwin-amd64.zip"
-      sha256 "1401d1bf88eeabc63e8706038f03242e05fc898266bdf4c8b170e11aa75ad57d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.6.0/baton-lucidchart-v0.6.0-darwin-amd64.zip"
+      sha256 "b1befdfb2507e0bbef72de5f35a4ea1530d01f5fc8b0e5a92bcb8a7ca622cd8c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.5.0/baton-lucidchart-v0.5.0-darwin-arm64.zip"
-      sha256 "702dce5907878fdf47341bebb556c5a1799fb2893eb556f26a72e0f5bb2b30e8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.6.0/baton-lucidchart-v0.6.0-darwin-arm64.zip"
+      sha256 "8b94a5f7573a4bf489430337fbd52b32aa99ed1bb8d75c77c22cdcd7fec4f18d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.5.0/baton-lucidchart-v0.5.0-linux-amd64.tar.gz"
-      sha256 "f58efba5fcadf8740a662cada2473d650e60ada21df4ff7b31a2e7ba352aa16c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.6.0/baton-lucidchart-v0.6.0-linux-amd64.tar.gz"
+      sha256 "ec93add90bb9f818edc59bae3961a4b57452ebf5779b7f599d67ed6e47b6ce2e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.5.0/baton-lucidchart-v0.5.0-linux-arm64.tar.gz"
-      sha256 "763f1552db7d71ce5384ca90c71cba5c845a0d83f0dea71d18d5a07c639e19af"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-lucidchart/v0.6.0/baton-lucidchart-v0.6.0-linux-arm64.tar.gz"
+      sha256 "ba3859b1d41989b6ae120579e6985fe8396d7bd2f969b9e49d1428f598447023"
     end
   end
 

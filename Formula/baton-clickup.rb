@@ -2,27 +2,27 @@
 class BatonClickup < Formula
   desc "ConductorOne baton-clickup connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.2/baton-clickup-v0.1.2-darwin-amd64.zip"
-      sha256 "d18d308ae0e4f110d5791e749bbe2d222fcb0aaa40009d8e759a07b69c2f0db4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.3/baton-clickup-v0.1.3-darwin-amd64.zip"
+      sha256 "bac4053707ac00e1599a6cf5506bf58293908b4e52dfd02bb5af8558a34e239b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.2/baton-clickup-v0.1.2-darwin-arm64.zip"
-      sha256 "b32875f1fbbc380c8fe1fd896441458ceef38948a728c40e0dbac90ba2454c35"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.3/baton-clickup-v0.1.3-darwin-arm64.zip"
+      sha256 "41e151531eda29c31bed86ed4d3ff40b6a93c02b0d7b08ad78dbe59ff84f563a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.2/baton-clickup-v0.1.2-linux-amd64.tar.gz"
-      sha256 "501dd55aa5f622923dbee3f57e2faeed714ce6da882ad4c0ab7a7986ee443eb5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.3/baton-clickup-v0.1.3-linux-amd64.tar.gz"
+      sha256 "427e955d021f941e85ee86c6511f766325b787741eb0f46e97c87e3c0a38bac1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.2/baton-clickup-v0.1.2-linux-arm64.tar.gz"
-      sha256 "935098544cc67b70b3d90a483bdd7c3ccd50c65bed09086c95ceb0f0e51aa8d7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-clickup/v0.1.3/baton-clickup-v0.1.3-linux-arm64.tar.gz"
+      sha256 "e9be3dbfede4fa96d6877f8bf433c115c9e174a01a868f4e23782fb4fd42d917"
     end
   end
 

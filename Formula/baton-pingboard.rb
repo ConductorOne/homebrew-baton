@@ -2,27 +2,27 @@
 class BatonPingboard < Formula
   desc "ConductorOne baton-pingboard connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.1/baton-pingboard-v0.1.1-darwin-amd64.zip"
-      sha256 "626ee183fec7882d79430b902c69dc617e7aaf1bdb9c5a78649d2249639854bb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.2/baton-pingboard-v0.1.2-darwin-amd64.zip"
+      sha256 "b266cc452ae7ca0761b2e30b5060731297c2adf7082e3cafc489597709eacd69"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.1/baton-pingboard-v0.1.1-darwin-arm64.zip"
-      sha256 "13d861347befed0c8418f1591b8382fee37a2ff566ac2b6c0bbbf45b7a8045e6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.2/baton-pingboard-v0.1.2-darwin-arm64.zip"
+      sha256 "5d152c493bc87aeffbc5976f699f1296ddf25a84120d04e97431d4fb20a98077"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.1/baton-pingboard-v0.1.1-linux-amd64.tar.gz"
-      sha256 "ae17f1f52bbc3f3eaf8f676f034ecebe1398f6dd05abf38bead35cf8ba7b3abd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.2/baton-pingboard-v0.1.2-linux-amd64.tar.gz"
+      sha256 "582891cd82119fe8421dfc2a156220843c40db2304c40b471bfef122b54fcf80"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.1/baton-pingboard-v0.1.1-linux-arm64.tar.gz"
-      sha256 "cd329fbecb39293e0d4aaae85db0e0baa4c96fa3bd23c15569d8121692bd45c3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-pingboard/v0.1.2/baton-pingboard-v0.1.2-linux-arm64.tar.gz"
+      sha256 "ea64a4f5c40e097f281b139e20639eef4c5f5220b103ad0b322460e91fc1d6fc"
     end
   end
 

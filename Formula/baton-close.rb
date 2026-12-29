@@ -2,27 +2,27 @@
 class BatonClose < Formula
   desc "ConductorOne baton-close connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.1/baton-close-v0.1.1-darwin-amd64.zip"
-      sha256 "da3efd178ff6683e971f105565248d97e7add507f2fee166cfa46b538e486da8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.2/baton-close-v0.1.2-darwin-amd64.zip"
+      sha256 "fdbb71c44fa1289a30e3d8a8d9a6552bc2a9b6e67458edfcb53c3c1393ca0e84"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.1/baton-close-v0.1.1-darwin-arm64.zip"
-      sha256 "e7520e3a10427cb49ed2a945c240438520c81a446b0ff83f8c1b2b46bb82bc64"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.2/baton-close-v0.1.2-darwin-arm64.zip"
+      sha256 "0d436ccc517ddc2b05a6a7cbc475845755ba7de2573356d510ce3f0c3138c010"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.1/baton-close-v0.1.1-linux-amd64.tar.gz"
-      sha256 "43a1535555e3c981b1f7d12a6055858ffaa39a1b95782f6633da69c8a18f0bc0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.2/baton-close-v0.1.2-linux-amd64.tar.gz"
+      sha256 "2ff357f2a2b57c39e4d3af2738b04756de778313df859d1b13784bafe79de5f5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.1/baton-close-v0.1.1-linux-arm64.tar.gz"
-      sha256 "1645229cc8a9716975bf335eb0c2a15cb8a3c2bb2f42e194924a1b7c343a6e6f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-close/v0.1.2/baton-close-v0.1.2-linux-arm64.tar.gz"
+      sha256 "3d9956739518439fa649b062cc7e0522997f83cf0ddb0207d9ddc0d2a3641b9e"
     end
   end
 

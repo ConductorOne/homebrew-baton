@@ -2,27 +2,27 @@
 class BatonGitbook < Formula
   desc "ConductorOne baton-gitbook connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.2/baton-gitbook-v0.1.2-darwin-amd64.zip"
-      sha256 "233f2c829fbca19d347a6c3ed4609369a312e3487ae1ed3f060ce9efc5c9d6ef"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.3/baton-gitbook-v0.1.3-darwin-amd64.zip"
+      sha256 "e8b38cc1798cc1d344caa9b41851834538fbaca03a93cb16e2cf862cd77d2446"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.2/baton-gitbook-v0.1.2-darwin-arm64.zip"
-      sha256 "12dc76642adf25536adfdb382be8aa06e4a04f33755af5b87bf65be54179c175"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.3/baton-gitbook-v0.1.3-darwin-arm64.zip"
+      sha256 "cfc2174c2b1abb503081f06fb97e830bd1e6b535e78785376e66019cf8b63c94"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.2/baton-gitbook-v0.1.2-linux-amd64.tar.gz"
-      sha256 "20c559f789075b851e8d39c573170653d0b7b4842c4b4e71894b96dcf14054fd"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.3/baton-gitbook-v0.1.3-linux-amd64.tar.gz"
+      sha256 "04e078467adcb6432e849a57269d0e2cfc097e5ee6c2c5391f2ae350e38a8529"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.2/baton-gitbook-v0.1.2-linux-arm64.tar.gz"
-      sha256 "da8f6540ffed0a64624c9f3fe31d94c317cec9a1d2dad286b469427504981e72"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-gitbook/v0.1.3/baton-gitbook-v0.1.3-linux-arm64.tar.gz"
+      sha256 "ecacdd8577a57555d19f5721beada575d090f0339153d014913aad8016e4a251"
     end
   end
 

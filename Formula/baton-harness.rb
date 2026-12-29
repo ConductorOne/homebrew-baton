@@ -2,27 +2,27 @@
 class BatonHarness < Formula
   desc "ConductorOne baton-harness connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.1/baton-harness-v0.1.1-darwin-amd64.zip"
-      sha256 "98978167cac64cc2a5a2e22e2cf22443e1b60969092b43016abc5d1e696914a8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.2/baton-harness-v0.1.2-darwin-amd64.zip"
+      sha256 "1d8610040f88a54a5d27507111444ea31f29f7936134f87f580d0e1e07ab6397"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.1/baton-harness-v0.1.1-darwin-arm64.zip"
-      sha256 "408a6fbeb8881a291e7a7893a6f661a1ae80c8ebb82aac9ae54f0fcc24826706"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.2/baton-harness-v0.1.2-darwin-arm64.zip"
+      sha256 "6a40143fe34e1f1e779d241663b0ca4b09fc81a11c6eb0a4cfaa2fa2df30ab33"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.1/baton-harness-v0.1.1-linux-amd64.tar.gz"
-      sha256 "c95a5bf12dc5446f638901103cc920485219f1b4ec6dff3442010b51ed1f6847"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.2/baton-harness-v0.1.2-linux-amd64.tar.gz"
+      sha256 "b2ad706f7ad43d98be7dff0fba5b422fbb76adddf57699cb96fca792babf1aea"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.1/baton-harness-v0.1.1-linux-arm64.tar.gz"
-      sha256 "3b0069c6c42cd698c7d8ea60cb19d4914821cde270187d646229cf92be9c5c37"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-harness/v0.1.2/baton-harness-v0.1.2-linux-arm64.tar.gz"
+      sha256 "2947972d3da3777bf2d5da1f963bd9d995bb2656ded7a275b9ba2bc7e3b2a4b0"
     end
   end
 

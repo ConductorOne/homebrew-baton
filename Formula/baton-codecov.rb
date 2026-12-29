@@ -2,27 +2,27 @@
 class BatonCodecov < Formula
   desc "ConductorOne baton-codecov connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.1/baton-codecov-v0.1.1-darwin-amd64.zip"
-      sha256 "33fcd569e44a3bbcb9ca0c18133d26c7bfc025430d2af41a01760ccc295edc5c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.2/baton-codecov-v0.1.2-darwin-amd64.zip"
+      sha256 "fcce234e7fe24463eb6bb6cf6116693c0c17aad86b10fbf617eebe18268da2e3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.1/baton-codecov-v0.1.1-darwin-arm64.zip"
-      sha256 "4cce8923d4346c4df2acf7e21e18fe0d6c95a0acf6b8bca32ebc8b6e64d60515"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.2/baton-codecov-v0.1.2-darwin-arm64.zip"
+      sha256 "6e725d631e29df81ee73c3e996d0d556b6d1c68cbaf4206a7653f3e6e7c47ede"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.1/baton-codecov-v0.1.1-linux-amd64.tar.gz"
-      sha256 "e12d7d1861b92e25ae1605d41cd847260a1b553640c315b303a07a2bee238718"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.2/baton-codecov-v0.1.2-linux-amd64.tar.gz"
+      sha256 "c74b9b24cd83bf4ce7af79a68d45a83f1bdac3bf59916c16c5224e4f4b42799d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.1/baton-codecov-v0.1.1-linux-arm64.tar.gz"
-      sha256 "76463b17c3374944bb201689fa4e5f3aac39e70a4137d6d64a5c37425ad6c9f2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-codecov/v0.1.2/baton-codecov-v0.1.2-linux-arm64.tar.gz"
+      sha256 "268b7ece1e3be8fe594cd323b5fe99a44103b66ad070fb7b90e4232943a7ede4"
     end
   end
 

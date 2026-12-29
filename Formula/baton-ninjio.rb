@@ -2,27 +2,27 @@
 class BatonNinjio < Formula
   desc "ConductorOne baton-ninjio connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.4.0/baton-ninjio-v0.4.0-darwin-amd64.zip"
-      sha256 "a1b4a96e84d510f6734ad2153439177db59b6bf143255b42dd853b350a08fe5d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.5.0/baton-ninjio-v0.5.0-darwin-amd64.zip"
+      sha256 "61034450a4fe860a22e10e07c65a107bd37c9be744b1ff2c6d06b17a192cd35e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.4.0/baton-ninjio-v0.4.0-darwin-arm64.zip"
-      sha256 "2d8fd3f98143b97d3f77e9e58d8fed1b786c131607cb2c4a347f48b52962cdb8"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.5.0/baton-ninjio-v0.5.0-darwin-arm64.zip"
+      sha256 "c49bc2ce32a8ac41232a4215864361ac9fa1da24838bef57e390e880220cb721"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.4.0/baton-ninjio-v0.4.0-linux-amd64.tar.gz"
-      sha256 "53139f9a0354f9395984f18ee44f545883f057d84c2859aff32308fb0dab11f1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.5.0/baton-ninjio-v0.5.0-linux-amd64.tar.gz"
+      sha256 "9a18829613575041460540e8dfc990283bfdb21019088afd7f3cb9a373884a50"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.4.0/baton-ninjio-v0.4.0-linux-arm64.tar.gz"
-      sha256 "52ff223ccc0eb505b0bd91d40751f85711c505449f9eed03fdb66895f5284343"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-ninjio/v0.5.0/baton-ninjio-v0.5.0-linux-arm64.tar.gz"
+      sha256 "d0fd67660132b57433db8fb834aeca07cbbf599351de3982a341cfbd6155f763"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonCircleci < Formula
   desc "ConductorOne baton-circleci connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.1/baton-circleci-v0.1.1-darwin-amd64.zip"
-      sha256 "f30bc651c9fa71fecda592ab0c744f85010f7e5daf424337a2347d5e52fa2b08"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.2/baton-circleci-v0.1.2-darwin-amd64.zip"
+      sha256 "c839a56b4369e98cb5fb68b923396384730a3b557e41607d628c70463f96da06"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.1/baton-circleci-v0.1.1-darwin-arm64.zip"
-      sha256 "9982a08e42d58fdacd1b379605620a8a87be7598056349b5a0389e06dd60a9fb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.2/baton-circleci-v0.1.2-darwin-arm64.zip"
+      sha256 "4abb5e6c20f071705968de66af992c519ab17e02d0cb55fa039710c35cdb3119"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.1/baton-circleci-v0.1.1-linux-amd64.tar.gz"
-      sha256 "5ffe17f38fc60da45804010aa1f369cd9d27541a00fd70a4cfba4fc59fca1b6a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.2/baton-circleci-v0.1.2-linux-amd64.tar.gz"
+      sha256 "a00bd3b76fb6a1c13617493092172a66849bc178ed2928b5001ce3f363a74647"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.1/baton-circleci-v0.1.1-linux-arm64.tar.gz"
-      sha256 "a3be6d8c0b509012267b5d75da5147aa36f689ef5f231fb3b8f23c3df0a4b1d9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-circleci/v0.1.2/baton-circleci-v0.1.2-linux-arm64.tar.gz"
+      sha256 "b15fe6c4b76c08c13b8d90bc95859fd93dc66f892d857ff55320b8a6847f8a45"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonLitmos < Formula
   desc "ConductorOne baton-litmos connector"
   homepage "https://conductorone.com"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.3.0/baton-litmos-v0.3.0-darwin-amd64.zip"
-      sha256 "738c3feabcb5fd985e69231c0b4c4e271ac5f4ae1a89201dbb8a6a7754551f48"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.4.0/baton-litmos-v0.4.0-darwin-amd64.zip"
+      sha256 "b5c5c249c4098678b3b37803cdc7dbb2e6d52f398edcbc5d89614a37129b195a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.3.0/baton-litmos-v0.3.0-darwin-arm64.zip"
-      sha256 "4fd8c62a77508590b27e9831c9325c881c46b13d8543b40a6a4bb508aa1622f7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.4.0/baton-litmos-v0.4.0-darwin-arm64.zip"
+      sha256 "ffd547eb9b78a1a685f58b06f4342dc906e7af2f59f65062c38b1a17b7bae065"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.3.0/baton-litmos-v0.3.0-linux-amd64.tar.gz"
-      sha256 "0908ac490e0f7825898ee43864b022adb495a9211c0ab1406b1c14c5da6c2ad3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.4.0/baton-litmos-v0.4.0-linux-amd64.tar.gz"
+      sha256 "0b1b3deaaa9b99242da2ddf793371a9936f1019326cbd0acc2a1775214cdcb85"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.3.0/baton-litmos-v0.3.0-linux-arm64.tar.gz"
-      sha256 "4eb58e54813870a1a5cdf13a4ef1cf173f56d438418f97578b748c213b4b2b27"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-litmos/v0.4.0/baton-litmos-v0.4.0-linux-arm64.tar.gz"
+      sha256 "ef95cf1bf28df8bb3c8bbf685d79622dabdcc8e8f1bb00ac17fd5e812832cde9"
     end
   end
 

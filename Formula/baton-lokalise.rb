@@ -2,27 +2,27 @@
 class BatonLokalise < Formula
   desc "ConductorOne baton-lokalise connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.1/baton-lokalise-v0.1.1-darwin-amd64.zip"
-      sha256 "49697c97b61d0e7a5071b24425ce3aa6d1044ce9384a5bc6cc05452e86aab109"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.2/baton-lokalise-v0.1.2-darwin-amd64.zip"
+      sha256 "9c1f61beacb3b55c6ddbdac16d501bdeee6f32cd17db7ada62d1a4802cd0b551"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.1/baton-lokalise-v0.1.1-darwin-arm64.zip"
-      sha256 "1f7a8a391a36410c028fc32366d9971ee6bb11e52c614da51b91861d19f8f4d0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.2/baton-lokalise-v0.1.2-darwin-arm64.zip"
+      sha256 "3c03f7e3c7d2fd571a66e1f420eed4769146cfcf30948fa18984ea7a060f1975"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.1/baton-lokalise-v0.1.1-linux-amd64.tar.gz"
-      sha256 "16ffb062dffc91b6900924f860e707fbf6eb2ca0737d28aaea6df590c6ffca98"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.2/baton-lokalise-v0.1.2-linux-amd64.tar.gz"
+      sha256 "5833e317340659c5eaa662440c14ec5353877c6e09b0e4e145c35e5f09369140"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.1/baton-lokalise-v0.1.1-linux-arm64.tar.gz"
-      sha256 "dd3170ea9c8a1ccdc0fe1971df364321d2f7e8105700f2f6e7566b3dfff163a3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-lokalise/v0.1.2/baton-lokalise-v0.1.2-linux-arm64.tar.gz"
+      sha256 "8141a9b301de337db3dfa971b94e437af8dd30bb46ae73fe6d35d80922876f3d"
     end
   end
 

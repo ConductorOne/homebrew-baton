@@ -2,27 +2,27 @@
 class BatonArcticWolf < Formula
   desc "ConductorOne baton-arctic-wolf connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.4.0/baton-arctic-wolf-v0.4.0-darwin-amd64.zip"
-      sha256 "48598bca1ee6ca67e1a89e554c81a656f6490df88cd5c21e60278e846d01f8e3"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.5.0/baton-arctic-wolf-v0.5.0-darwin-amd64.zip"
+      sha256 "e457b638ebedb27e43e8f932e68e36f2d349cc118aa252292d972b3f50972861"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.4.0/baton-arctic-wolf-v0.4.0-darwin-arm64.zip"
-      sha256 "2c0fa0e0d7d6e274b137e758ba77778877f1abe910fc681bc2a43cc05aa7de27"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.5.0/baton-arctic-wolf-v0.5.0-darwin-arm64.zip"
+      sha256 "b2ee2d0842de10b488db38eab9f434a895f5e7fda9b6adbb5c89d17425621069"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.4.0/baton-arctic-wolf-v0.4.0-linux-amd64.tar.gz"
-      sha256 "559cb0fb6175ead6f33f162457b18db71d8741917f33616851081dd75df09465"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.5.0/baton-arctic-wolf-v0.5.0-linux-amd64.tar.gz"
+      sha256 "b648a648e5fbadb12bb8d918bf112d37416f0edea30de633b7c2f2b3990e58bf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.4.0/baton-arctic-wolf-v0.4.0-linux-arm64.tar.gz"
-      sha256 "720be8859e685b17cc6f78f35b03cf863f62ff03898c674c348a578e64640698"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-arctic-wolf/v0.5.0/baton-arctic-wolf-v0.5.0-linux-arm64.tar.gz"
+      sha256 "9e3f8c4a7374ce8dcd15ec08d4e06d49345eaa560a592d76e4444ccad6a66f16"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonBill < Formula
   desc "ConductorOne baton-bill connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.4.0/baton-bill-v0.4.0-darwin-amd64.zip"
-      sha256 "fd7e1b73f8281c9e07d43c6cec5f8de1f16e49e3d421f0b8821c18c5b845e596"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.5.0/baton-bill-v0.5.0-darwin-amd64.zip"
+      sha256 "eff2df0b1e488d269a8b1c9c7d3063c1fdd78fe6108f4a86a2be5e335d07ec97"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.4.0/baton-bill-v0.4.0-darwin-arm64.zip"
-      sha256 "c8679cdeb39c0de759dfab93d4fbb29242bc307e01e8f308fe8d58224f56d4cc"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.5.0/baton-bill-v0.5.0-darwin-arm64.zip"
+      sha256 "15338041526a6820d15740de86a969da9e6e2da39496c180e9647922aa26fdc3"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.4.0/baton-bill-v0.4.0-linux-amd64.tar.gz"
-      sha256 "68fa910b6f964eee138ad9f2786892a97a8a5f3d09206a2559494b6c7030eb26"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.5.0/baton-bill-v0.5.0-linux-amd64.tar.gz"
+      sha256 "8f43013e0995e5ab8c6ca968e3f1f4bcff0a2c9ba849f99915811cf08206f2f5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.4.0/baton-bill-v0.4.0-linux-arm64.tar.gz"
-      sha256 "a64eac4fab7351e6a7b43ae11bd644a16effb3351e9d36b16a0c4e253491390f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-bill/v0.5.0/baton-bill-v0.5.0-linux-arm64.tar.gz"
+      sha256 "c937624c64b8131dae1be1bbcbd85b676c87a529ae264a889517c6f57d8ca8ec"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonConfigcat < Formula
   desc "ConductorOne baton-configcat connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.1/baton-configcat-v0.1.1-darwin-amd64.zip"
-      sha256 "18b167ae0c0673a75538555d17bb44a3922f4d6ab04bc393d97bd7880bc07aca"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.2/baton-configcat-v0.1.2-darwin-amd64.zip"
+      sha256 "157365962d68464403fb163d0e55a9389e5c7613797b25a94f55497bb3016454"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.1/baton-configcat-v0.1.1-darwin-arm64.zip"
-      sha256 "b865cd98258e519acf266554eca2a2bddebbfe797b6276ba1a298c3f1c20fd9b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.2/baton-configcat-v0.1.2-darwin-arm64.zip"
+      sha256 "70cbce2914659b598f1c62b9271cce26cc5a9fef5e7a72b70fff08f0a41e861f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.1/baton-configcat-v0.1.1-linux-amd64.tar.gz"
-      sha256 "e02ccd64be25c907b4a19e4402c85be0ed689543e2acb510a435933d585feca9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.2/baton-configcat-v0.1.2-linux-amd64.tar.gz"
+      sha256 "98b7c2f62f284c2b92f9e9106c99e94dccf9e9a10dfe21802d45ab6f6858107b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.1/baton-configcat-v0.1.1-linux-arm64.tar.gz"
-      sha256 "f0240e017f9bfbb6b9dec74de641ce627072cdf4857d455b9520dafb9f938797"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-configcat/v0.1.2/baton-configcat-v0.1.2-linux-arm64.tar.gz"
+      sha256 "119d2914e94c9bdae956c613e4a635897ef20c6a96871b580171a7b85ce46076"
     end
   end
 

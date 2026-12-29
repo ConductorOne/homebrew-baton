@@ -2,27 +2,27 @@
 class BatonCouchdb < Formula
   desc "ConductorOne baton-couchdb connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.4.0/baton-couchdb-v0.4.0-darwin-amd64.zip"
-      sha256 "82de6f28bb3d86710b5e2810601b3f5130ff826a186c9c5638b1d86e6f20de50"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.5.0/baton-couchdb-v0.5.0-darwin-amd64.zip"
+      sha256 "cff463c58f413e0d2a3969e1fa48930d3f72e1b7cfc86cd48137c5a51a42da00"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.4.0/baton-couchdb-v0.4.0-darwin-arm64.zip"
-      sha256 "231c01e79b285625799f13e94aad172522e2ee5143df3cdda06b8eae3a976afb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.5.0/baton-couchdb-v0.5.0-darwin-arm64.zip"
+      sha256 "30ea2a8bb99832fc0346b3546eb8db55c1227fb12d7c9db15f60b1ab30208270"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.4.0/baton-couchdb-v0.4.0-linux-amd64.tar.gz"
-      sha256 "49c291efb25d6522e26a36a3b5936d37ff931e71d8ab55ec79cfceb7677f1832"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.5.0/baton-couchdb-v0.5.0-linux-amd64.tar.gz"
+      sha256 "fd21d1a0d42ec5c98db3f8e41f36c192080ccc243f425f5d46cab2cca8ee5b0d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.4.0/baton-couchdb-v0.4.0-linux-arm64.tar.gz"
-      sha256 "d20358aecb3ab2481fc62222cef0acbae0b70f8554efc2584fb594c5737d9413"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-couchdb/v0.5.0/baton-couchdb-v0.5.0-linux-arm64.tar.gz"
+      sha256 "c818ccbab52d429d32976bdf94273968a33c0a8330f983ce97f415623d6ebead"
     end
   end
 

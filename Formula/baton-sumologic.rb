@@ -2,27 +2,27 @@
 class BatonSumologic < Formula
   desc "ConductorOne baton-sumologic connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.1/baton-sumologic-v0.1.1-darwin-amd64.zip"
-      sha256 "234ef82ebc6a5a5b869ce386d4f7884f651a49fdac178e964123fa3c0a07b833"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.2/baton-sumologic-v0.1.2-darwin-amd64.zip"
+      sha256 "9cea869edc5832d45a399326c8c921fbe1861d5643e80fe7ce1574d780dca0f8"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.1/baton-sumologic-v0.1.1-darwin-arm64.zip"
-      sha256 "320da05af3307bebffb0f38df949afd51756ac3aafc4ca36b0199e6f980bff9f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.2/baton-sumologic-v0.1.2-darwin-arm64.zip"
+      sha256 "7914e6cf52e63978de4e66b459773225a0645e254c9d2de80fc43b4b387cf181"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.1/baton-sumologic-v0.1.1-linux-amd64.tar.gz"
-      sha256 "7c9e3562a23f59c1c3ad5f7632b43a776fc329be8144b18d372ed50965d86093"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.2/baton-sumologic-v0.1.2-linux-amd64.tar.gz"
+      sha256 "da46a985cbfe24b25ac32b3d955168a53ed643c918c967005079a577385abe12"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.1/baton-sumologic-v0.1.1-linux-arm64.tar.gz"
-      sha256 "f300087c6599d20966128ddcd36f5a66a5b8124c46ba51c2a579f83510d63174"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-sumologic/v0.1.2/baton-sumologic-v0.1.2-linux-arm64.tar.gz"
+      sha256 "e6b043b9550f92975a2d6ef62e6e675b350f1bc913dc1ecbde35702a12f6b4cc"
     end
   end
 

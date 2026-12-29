@@ -2,27 +2,27 @@
 class BatonPosthog < Formula
   desc "ConductorOne baton-posthog connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.2/baton-posthog-v0.1.2-darwin-amd64.zip"
-      sha256 "ddce3256e55731e0e4d65065e6ec857cd57be0b3fa491ef31fbd2343543ca823"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.3/baton-posthog-v0.1.3-darwin-amd64.zip"
+      sha256 "731a37a14bb99e0e6086e83e933842f77f6b5000ebf41bfc8a9ce138241073e0"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.2/baton-posthog-v0.1.2-darwin-arm64.zip"
-      sha256 "d414bf7551a1c93fd2b7a5a499fe28a9d62432eb9060e384da482c24ccb0ffc1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.3/baton-posthog-v0.1.3-darwin-arm64.zip"
+      sha256 "a1810bf5f0b97a53ed9889095605f8fed56028fe8809382ff4dc241ace468845"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.2/baton-posthog-v0.1.2-linux-amd64.tar.gz"
-      sha256 "8f611eb07b137d6dcd66bc65033f2a461e0313d639f1cc34ab1c59ee8f24d9aa"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.3/baton-posthog-v0.1.3-linux-amd64.tar.gz"
+      sha256 "9302b889061c507ea6a7509aa4ea20cf8095ce8d43383375cef47bb50f5e1ee7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.2/baton-posthog-v0.1.2-linux-arm64.tar.gz"
-      sha256 "bb5a1926aa568bcf2194182a6e596b833b891c26a0cad46bbc7a30295841ca71"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-posthog/v0.1.3/baton-posthog-v0.1.3-linux-arm64.tar.gz"
+      sha256 "38c45819bdff253b58b9666a910f30a73f00d61db2377d20fab4a3ad9dd10b2b"
     end
   end
 

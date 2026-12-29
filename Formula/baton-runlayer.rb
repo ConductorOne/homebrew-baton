@@ -2,27 +2,27 @@
 class BatonRunlayer < Formula
   desc "ConductorOne baton-runlayer connector"
   homepage "https://conductorone.com"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.2/baton-runlayer-v0.1.2-darwin-amd64.zip"
-      sha256 "bb0b5e3ab99e739d236cd8b151baccc46be13400bf22e84049fd96ff86426985"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.3/baton-runlayer-v0.1.3-darwin-amd64.zip"
+      sha256 "ddd528694427115a64b281fb51503042b3e73f9d343fa30a1f3eb0d186a74723"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.2/baton-runlayer-v0.1.2-darwin-arm64.zip"
-      sha256 "a7d61cb77a28536bf73bb49d8ee4af7540996c415dccb2ade55ed282aafec20d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.3/baton-runlayer-v0.1.3-darwin-arm64.zip"
+      sha256 "e9ac788b6b570ef93115003d698a3e8b6065f40633b00d615aefff6aaf15acf6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.2/baton-runlayer-v0.1.2-linux-amd64.tar.gz"
-      sha256 "8a80c817bf3919a7a62f9a6a209d6c48a9dbaf02ace36c5e7f25ebfca1134257"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.3/baton-runlayer-v0.1.3-linux-amd64.tar.gz"
+      sha256 "35c2c01cd3914f95329cbe8554bac24b6752454ca4035046d4ff2e4572af0304"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.2/baton-runlayer-v0.1.2-linux-arm64.tar.gz"
-      sha256 "5c5c64cf6709fe37bb25291fa682be34c682688d973b2abd0366798806a2bcb6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-runlayer/v0.1.3/baton-runlayer-v0.1.3-linux-arm64.tar.gz"
+      sha256 "c430b5d7291f67d440c6e4307d92c164530f651a1a59980af6909cac50e7976b"
     end
   end
 

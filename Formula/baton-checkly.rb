@@ -2,27 +2,27 @@
 class BatonCheckly < Formula
   desc "ConductorOne baton-checkly connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.1/baton-checkly-v0.1.1-darwin-amd64.zip"
-      sha256 "a2b92a4b22007a8d1b9beae493a83e29e342bd296fd1e382cdec868fddba5ff1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.2/baton-checkly-v0.1.2-darwin-amd64.zip"
+      sha256 "f2878a70f6f0170d129aac42e28270a1cd46a82a10282bce2ce0fb03deaf96d1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.1/baton-checkly-v0.1.1-darwin-arm64.zip"
-      sha256 "a99e8eae268a66c9b956de52dbfcbe35d4ace17495195a69592f8da283a8e77c"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.2/baton-checkly-v0.1.2-darwin-arm64.zip"
+      sha256 "5e1ab6be54b3a4f5c0324400b1a7235dec60204166546bd39750800ec59a23a1"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.1/baton-checkly-v0.1.1-linux-amd64.tar.gz"
-      sha256 "8f0436272ef7aff6cc00b5f88323fedabd5cf0ab782d535ba40bc38d328829cc"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.2/baton-checkly-v0.1.2-linux-amd64.tar.gz"
+      sha256 "1ed1289ba392bf3e9bb1fdd323cb1548d45cf06ed556ba486e9c337e916bdd45"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.1/baton-checkly-v0.1.1-linux-arm64.tar.gz"
-      sha256 "99ac732487ccd34dab73ecddb43be8bbe9e3cba41fdf76477be3cca482611d85"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-checkly/v0.1.2/baton-checkly-v0.1.2-linux-arm64.tar.gz"
+      sha256 "dffd2f60f6c2a6dc947c87316cfb349c40f303475fb8b2975be1b35e93b2b64f"
     end
   end
 

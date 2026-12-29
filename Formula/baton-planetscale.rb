@@ -2,27 +2,27 @@
 class BatonPlanetscale < Formula
   desc "ConductorOne baton-planetscale connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.1/baton-planetscale-v0.1.1-darwin-amd64.zip"
-      sha256 "14b5c6e1177b6e3565f94c165c21c20c3bec49e8e6336c71f52337efb43d620b"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.2/baton-planetscale-v0.1.2-darwin-amd64.zip"
+      sha256 "39eed67fe6b42968e5b9c746c438663b1c5f2175eaa0b3a379b5b6ce5d3c6f17"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.1/baton-planetscale-v0.1.1-darwin-arm64.zip"
-      sha256 "5cb87eadff6ae4c541e8b66cae2b9f6e722231c33f8b467a991a01822df22b0f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.2/baton-planetscale-v0.1.2-darwin-arm64.zip"
+      sha256 "ba0d0947b1a7681bb9463483f5b530e3129e4be813494a35603aef83b45a330b"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.1/baton-planetscale-v0.1.1-linux-amd64.tar.gz"
-      sha256 "b62c4ee84bd09f9c8af234a4a9ee6fa57d871632eb5ab305c39694ef92bcc775"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.2/baton-planetscale-v0.1.2-linux-amd64.tar.gz"
+      sha256 "72bc0b65055fd047f5f29a25a2e47251acec0ecae84746d6e42b75b77ed3d80f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.1/baton-planetscale-v0.1.1-linux-arm64.tar.gz"
-      sha256 "3463807eee59526c5ab86fb7e7df467a59cf5f45c88ee37497c8e4234d76a1ab"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-planetscale/v0.1.2/baton-planetscale-v0.1.2-linux-arm64.tar.gz"
+      sha256 "79798a84128c1d57f29b1ec9f8d8971c07df7b7bdaf4dcb256d11a3fbc5e0e2a"
     end
   end
 

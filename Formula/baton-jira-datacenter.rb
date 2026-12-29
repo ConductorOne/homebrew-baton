@@ -2,27 +2,27 @@
 class BatonJiraDatacenter < Formula
   desc "ConductorOne baton-jira-datacenter connector"
   homepage "https://conductorone.com"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.6.0/baton-jira-datacenter-v0.6.0-darwin-amd64.zip"
-      sha256 "ca11624232069a1ad49d9ec41bbcf4bbc967663359c83fe9c8fa0db3abd8e707"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.7.0/baton-jira-datacenter-v0.7.0-darwin-amd64.zip"
+      sha256 "c186bb20e0d3dcf5d7419d9156b7cdb5160b61e637029e687d1d32770373f318"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.6.0/baton-jira-datacenter-v0.6.0-darwin-arm64.zip"
-      sha256 "1880b06ac89eb753fdffef5925de8c521869b10d5076c629af3b0c56a5124c17"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.7.0/baton-jira-datacenter-v0.7.0-darwin-arm64.zip"
+      sha256 "25c144853f900a82f6e1566cf40c13d9d49e2e8dcbdcbcca93a63ec168bb2fef"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.6.0/baton-jira-datacenter-v0.6.0-linux-amd64.tar.gz"
-      sha256 "f4a9d24d3b89c3641210eff1d8892280a6beabb166371d3f5b063a35bcd54d6f"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.7.0/baton-jira-datacenter-v0.7.0-linux-amd64.tar.gz"
+      sha256 "3654a5e02399c7af3a2b8a9e4d67b504930d04d37dc418d3f49426a6244dadfe"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.6.0/baton-jira-datacenter-v0.6.0-linux-arm64.tar.gz"
-      sha256 "104d5a78ee6aa369e97b76d4b57c6ba2301174f11153f75ae9d09ff8fe70e023"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-jira-datacenter/v0.7.0/baton-jira-datacenter-v0.7.0-linux-arm64.tar.gz"
+      sha256 "917e6f4c80e9da6e60ddbf2ba08f8ea7c19ee0c1204ebe5aa1637ced868ef27c"
     end
   end
 

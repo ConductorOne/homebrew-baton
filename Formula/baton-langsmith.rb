@@ -2,27 +2,27 @@
 class BatonLangsmith < Formula
   desc "ConductorOne baton-langsmith connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.1/baton-langsmith-v0.1.1-darwin-amd64.zip"
-      sha256 "619a3d6080b9eb18c8fbe472284b450f2f6ba8b9268d6dbb8d5ccd275ebe8b6d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.2/baton-langsmith-v0.1.2-darwin-amd64.zip"
+      sha256 "fef775613859665aa486a187083e3945be4beebf5df7def62a4519c7556798bf"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.1/baton-langsmith-v0.1.1-darwin-arm64.zip"
-      sha256 "c80fa74b0737d667a49205859caeea81fef08e1494a1643cffa4ec2652d4c0b2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.2/baton-langsmith-v0.1.2-darwin-arm64.zip"
+      sha256 "fc1837275ddf55d6e731ee5f25f76604f7fc2c93ecbfa932fcb3726b430482c6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.1/baton-langsmith-v0.1.1-linux-amd64.tar.gz"
-      sha256 "449ede29a80540b1a7f97becafa877f1b5717679cfbed4514e23b0245d2c293d"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.2/baton-langsmith-v0.1.2-linux-amd64.tar.gz"
+      sha256 "d14a9e43636720b23adfd052c60a3009fcda38b5a7ddab8f29d6e6c9addd7af7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.1/baton-langsmith-v0.1.1-linux-arm64.tar.gz"
-      sha256 "bcf1a177144ce844448f538924a7def8a1ce9a24315ab584108390953fbe11fb"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-langsmith/v0.1.2/baton-langsmith-v0.1.2-linux-arm64.tar.gz"
+      sha256 "e1e735d74a0bb89e0f359d717490e93733783a57cf4e3d8916552d48840bf9e2"
     end
   end
 

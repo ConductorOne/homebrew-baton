@@ -2,27 +2,27 @@
 class BatonBeyondtrustPasswordSafe < Formula
   desc "ConductorOne baton-beyondtrust-password-safe connector"
   homepage "https://conductorone.com"
-  version "0.1.3"
+  version "0.1.4"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.3/baton-beyondtrust-password-safe-v0.1.3-darwin-amd64.zip"
-      sha256 "2242ca98ef02518730c7d2626890b38394e03cdae4bc890483b6c3606dd24b95"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.4/baton-beyondtrust-password-safe-v0.1.4-darwin-amd64.zip"
+      sha256 "552f4ba27d0fd658a76bdb38bb12cac4c5f8eb0f268dcabc5d9bc8822ecc9b55"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.3/baton-beyondtrust-password-safe-v0.1.3-darwin-arm64.zip"
-      sha256 "c70433db2b532a4b975ed839d0a969c0e01f82db741f461a2800cc73cf55016a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.4/baton-beyondtrust-password-safe-v0.1.4-darwin-arm64.zip"
+      sha256 "a71a8c2cb7162f5348e4edf235c1e55f0d09a0abc34aa0a2bf452fca6c21cac7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.3/baton-beyondtrust-password-safe-v0.1.3-linux-amd64.tar.gz"
-      sha256 "f661fdfbac92ddac384dd305d227e40bb21a69bb4914c728343d13ea8755ab66"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.4/baton-beyondtrust-password-safe-v0.1.4-linux-amd64.tar.gz"
+      sha256 "9f92a97aa7a2a056b174504170856cb9f1b0fd589c11fcc0c016a9c3e8c5b528"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.3/baton-beyondtrust-password-safe-v0.1.3-linux-arm64.tar.gz"
-      sha256 "3e97b58d0fd2846832080caf3deb48c1a9b1f35aac5d2f206c275b962a7ae944"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-beyondtrust-password-safe/v0.1.4/baton-beyondtrust-password-safe-v0.1.4-linux-arm64.tar.gz"
+      sha256 "db7ece739191b264c84125d5faf7ddf3cb1c082f09f1dcfaa0dfb743cf29842a"
     end
   end
 

@@ -2,27 +2,27 @@
 class BatonAzure < Formula
   desc "ConductorOne baton-azure connector"
   homepage "https://conductorone.com"
-  version "1.1.20"
+  version "1.1.21"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.20/baton-azure-v1.1.20-darwin-amd64.zip"
-      sha256 "b3bb248f43cd83d156b97d73e3c1779205c46dd0a54836e6dc407f83e67c0136"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.21/baton-azure-v1.1.21-darwin-amd64.zip"
+      sha256 "684d6ebc42165e5574202e42e41f46458868e192ae7012073605b5d531c9b732"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.20/baton-azure-v1.1.20-darwin-arm64.zip"
-      sha256 "43ad634231793fc0b8935aa5ce6a5371e68cbbea979025a636b29c09e503d913"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.21/baton-azure-v1.1.21-darwin-arm64.zip"
+      sha256 "fb3a12fb3d0dbeedb0428032e09b240c48e4c204a6a314fab46881ff7aef45dc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.20/baton-azure-v1.1.20-linux-amd64.tar.gz"
-      sha256 "63f6953d605d316db5d551a7035a74c9aae628c0afd2b79d4e1183d902c736c4"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.21/baton-azure-v1.1.21-linux-amd64.tar.gz"
+      sha256 "bc0e178e051678364367bbd8bd7ebfff245f5e6b6b7d438d88e8d2ca8b3febbb"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.20/baton-azure-v1.1.20-linux-arm64.tar.gz"
-      sha256 "641c6da2ccf04b129c4d53567ef7225edc1bcba5442d1fb8fe88063ff2544d36"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-azure/v1.1.21/baton-azure-v1.1.21-linux-arm64.tar.gz"
+      sha256 "25531ffff4410d559034ae24c62bc63f9846801a7b9f136282ed6b2fc4ea4e01"
     end
   end
 

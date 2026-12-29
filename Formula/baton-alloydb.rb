@@ -2,27 +2,27 @@
 class BatonAlloydb < Formula
   desc "ConductorOne baton-alloydb connector"
   homepage "https://conductorone.com"
-  version "0.5.1"
+  version "0.6.0"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.5.1/baton-alloydb-v0.5.1-darwin-amd64.zip"
-      sha256 "97052ead32ffc65a3687d628a082d35d57fd57b6917c81e11ee1de0cfcbbee12"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.6.0/baton-alloydb-v0.6.0-darwin-amd64.zip"
+      sha256 "09169a87fe96ba1ea2f6ef3e202b55493ff783dc59cf35c468062a4b3103ab0b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.5.1/baton-alloydb-v0.5.1-darwin-arm64.zip"
-      sha256 "2ec6ff006d10a3938308681fc9f138fff58ff260a90fe715a88b5e0dbbdde546"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.6.0/baton-alloydb-v0.6.0-darwin-arm64.zip"
+      sha256 "67958ae390321344afbdf9ce221ce3fb1330342099c6051708e827a90bd83714"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.5.1/baton-alloydb-v0.5.1-linux-amd64.tar.gz"
-      sha256 "b6577b88ac3b024800db83cb74210809f27f984f816103a53e2ab655e0bd10f9"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.6.0/baton-alloydb-v0.6.0-linux-amd64.tar.gz"
+      sha256 "626ef88e47c9fa99530f8186e8ee05e543617593cf01277760e0f8eea4b0cf83"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.5.1/baton-alloydb-v0.5.1-linux-arm64.tar.gz"
-      sha256 "3b7a12746378f14932add28482a2d6eb2e0a2c739a7ed2d0dbb151721f7a664e"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-alloydb/v0.6.0/baton-alloydb-v0.6.0-linux-arm64.tar.gz"
+      sha256 "ab3ee2fb1592ea57d7dd28bf97985b70423cb32216013555165eb8196aeb49e3"
     end
   end
 

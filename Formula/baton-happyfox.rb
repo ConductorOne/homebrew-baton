@@ -2,27 +2,27 @@
 class BatonHappyfox < Formula
   desc "ConductorOne baton-happyfox connector"
   homepage "https://conductorone.com"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.1/baton-happyfox-v0.1.1-darwin-amd64.zip"
-      sha256 "72d251014d0a1b6aa86402243174732b49c4f542669a74545481dd602decd824"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.2/baton-happyfox-v0.1.2-darwin-amd64.zip"
+      sha256 "3951671880544de31f2e56a84b8099bf758bc2113d00cb73c04e6dfef2cf14fa"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.1/baton-happyfox-v0.1.1-darwin-arm64.zip"
-      sha256 "800404916de1776c660c6c17191fb0c6fd974f2970071a42694e783aae1295b1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.2/baton-happyfox-v0.1.2-darwin-arm64.zip"
+      sha256 "7912d97f8154a414c775e17593006d1caaf786e6ec52fe4541a0aed53d85c7e6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.1/baton-happyfox-v0.1.1-linux-amd64.tar.gz"
-      sha256 "ad356f37ebc11e1fa9db5f7693af67316195bf3958dace726c9819a9a7303e76"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.2/baton-happyfox-v0.1.2-linux-amd64.tar.gz"
+      sha256 "6b55c3651463092a0704fb772cb628d43884cbebdee962f206ee126765842cd0"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.1/baton-happyfox-v0.1.1-linux-arm64.tar.gz"
-      sha256 "e9579ceeb640b75fe53ced3e2f0f47f75decad853e90bc7f344d7bf6c545d9e1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-axiomatic-happyfox/v0.1.2/baton-happyfox-v0.1.2-linux-arm64.tar.gz"
+      sha256 "68a4a851561709a095e86bcde90faf310035d1fec8a4919aa3d2ca3e543a8fe2"
     end
   end
 
