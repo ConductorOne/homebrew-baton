@@ -2,27 +2,27 @@
 class BatonCrowdstrike < Formula
   desc "ConductorOne baton-crowdstrike connector"
   homepage "https://conductorone.com"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.0/baton-crowdstrike-v0.4.0-darwin-amd64.zip"
-      sha256 "59e32ff9aa778c723edfdf46257c768e7243d7816c7c7f798626dd7b7c6ac272"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.1/baton-crowdstrike-v0.4.1-darwin-amd64.zip"
+      sha256 "210bef09c65cad6ccd176ccc5a0359d9d4a3c5d1d0b3edc0ef7e54f538c68338"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.0/baton-crowdstrike-v0.4.0-darwin-arm64.zip"
-      sha256 "de43937dd36c4349b99288f36bf96fafc9762636fe72363075fa764b06a54819"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.1/baton-crowdstrike-v0.4.1-darwin-arm64.zip"
+      sha256 "58a6d7174d98f63ae1080cee07b4abd625b0ab4d84f63b54d510de3ca799d383"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.0/baton-crowdstrike-v0.4.0-linux-amd64.tar.gz"
-      sha256 "58069acb125c5379a32af506b5f883e38b57d64bcb8369581e679fac9caa36d1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.1/baton-crowdstrike-v0.4.1-linux-amd64.tar.gz"
+      sha256 "35a79aee4f54a5322f0a2505c988a81c22d283374a0f3677cb9b4c932f55d845"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.0/baton-crowdstrike-v0.4.0-linux-arm64.tar.gz"
-      sha256 "ab8f3aa74c2724db4289f3da6718386b392bb3fa32f8dfb6712e5b19e59b4566"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-crowdstrike/v0.4.1/baton-crowdstrike-v0.4.1-linux-arm64.tar.gz"
+      sha256 "312f6fce152f8b91388c016c135571a6e0a445dce4baac4225a793091760c736"
     end
   end
 
