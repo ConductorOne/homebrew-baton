@@ -2,27 +2,27 @@
 class BatonEpic < Formula
   desc "ConductorOne baton-epic connector"
   homepage "https://conductorone.com"
-  version "0.0.2"
+  version "0.0.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-darwin-amd64.zip"
-      sha256 "08e72c3fb9244c62b5caccd7c75ea39662c1c1a565d7f1d9e90c9d41cce593a0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-darwin-amd64.zip"
+      sha256 "6169a1b4416a8df58c033158d01c676ed3a11d97953048e12399648859083fe7"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-darwin-arm64.zip"
-      sha256 "317ae07b209a9835d8163bf2e5ce128f742603341aa6c11652f0bcf8db39a869"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-darwin-arm64.zip"
+      sha256 "fb9c971b686b97c6278f5117bdc28d25f708368e046c52b850ff36ec6e969369"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-linux-amd64.tar.gz"
-      sha256 "d2a5e669bb0f06aafaee0b4e93d161589cb174627cf8b92804a7cbcf34501690"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-linux-amd64.tar.gz"
+      sha256 "c6ad64f7dbabf5d712e27f13fbbe70d1b46caca8eae59d964da5e8f6daa4da67"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-linux-arm64.tar.gz"
-      sha256 "d7628ee67c7c8e95e819037996269dfd9e00184db701b05834a49a0ecea3b082"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-linux-arm64.tar.gz"
+      sha256 "25a629a6f4a5a290249fd5015d18a8daae318dea7d8dc49742677b42b46a6d8a"
     end
   end
 
