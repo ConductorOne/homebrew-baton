@@ -2,27 +2,27 @@
 class BatonEpic < Formula
   desc "ConductorOne baton-epic connector"
   homepage "https://conductorone.com"
-  version "0.0.1"
+  version "0.0.2"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.1/baton-epic-v0.0.1-darwin-amd64.zip"
-      sha256 "58b63d587b567c711cfba15b013b0e426e273df2ef6f35429e34b2d8e2b878d0"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-darwin-amd64.zip"
+      sha256 "08e72c3fb9244c62b5caccd7c75ea39662c1c1a565d7f1d9e90c9d41cce593a0"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.1/baton-epic-v0.0.1-darwin-arm64.zip"
-      sha256 "0487e96389a5ad236fc1546f5dcf1f24b545289e689556b0fd8bfad73c17497a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-darwin-arm64.zip"
+      sha256 "317ae07b209a9835d8163bf2e5ce128f742603341aa6c11652f0bcf8db39a869"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.1/baton-epic-v0.0.1-linux-amd64.tar.gz"
-      sha256 "a9a56905a24f4fdab56de371c2d7c16d22a58967c79df6daf44e5779f424d268"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-linux-amd64.tar.gz"
+      sha256 "d2a5e669bb0f06aafaee0b4e93d161589cb174627cf8b92804a7cbcf34501690"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.1/baton-epic-v0.0.1-linux-arm64.tar.gz"
-      sha256 "bcc39212112dbea49e803ec609aa28fcd84135a0c02e7c25ff5b520330e25e05"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.2/baton-epic-v0.0.2-linux-arm64.tar.gz"
+      sha256 "d7628ee67c7c8e95e819037996269dfd9e00184db701b05834a49a0ecea3b082"
     end
   end
 
