@@ -2,27 +2,27 @@
 class BatonGithubEnterprise < Formula
   desc "ConductorOne baton-github-enterprise connector"
   homepage "https://conductorone.com"
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.2/baton-github-enterprise-v0.3.2-darwin-amd64.zip"
-      sha256 "2e1036c23d9b9ff8c9349d124135ccca4a4fc3af3c84520883f7b6ee7fcc0db2"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.3/baton-github-enterprise-v0.3.3-darwin-amd64.zip"
+      sha256 "bb9255361d955f87e906f900d783771b25c230e29da1caf05495271f8436e62a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.2/baton-github-enterprise-v0.3.2-darwin-arm64.zip"
-      sha256 "6ee937d1020af64b4f9d37d1f8c1693422983e4f0e43d0c1dbf6c9fca8b0aaf6"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.3/baton-github-enterprise-v0.3.3-darwin-arm64.zip"
+      sha256 "4e7771976ebfe791a7acb1c8adff4c3d466018a8e0df3efb932145d68ab6dcbe"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.2/baton-github-enterprise-v0.3.2-linux-amd64.tar.gz"
-      sha256 "802b6eecb1d788c83724ee94d81795509b78a969b9a9222e4de5c94f60a935b5"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.3/baton-github-enterprise-v0.3.3-linux-amd64.tar.gz"
+      sha256 "4ee42ec95ad04fe494627c70e7a1edeaead710a2497ea950b3bcfb127e44cf0c"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.2/baton-github-enterprise-v0.3.2-linux-arm64.tar.gz"
-      sha256 "cff4bfa70230afd6a47b963f76cf3052963b8dae807662375430449aa83f54e1"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-github-enterprise/v0.3.3/baton-github-enterprise-v0.3.3-linux-arm64.tar.gz"
+      sha256 "5a32a947436269401a54823304eb83ea2445dd8e92ce0e4739bb1465727ea2bb"
     end
   end
 
