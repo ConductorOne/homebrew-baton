@@ -2,27 +2,27 @@
 class BatonGoogleWorkspace < Formula
   desc "ConductorOne baton-google-workspace connector"
   homepage "https://conductorone.com"
-  version "0.5.8"
+  version "0.5.9"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.8/baton-google-workspace-v0.5.8-darwin-amd64.zip"
-      sha256 "404a1ad19f2010a3c5a0d443fdf584524fa3d8aae3dfcbe814c61bfe02b80a35"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.9/baton-google-workspace-v0.5.9-darwin-amd64.zip"
+      sha256 "1ee657dc2a813967f6a06426bb6348227feb1da0557cc9282f27aac7de04d4fe"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.8/baton-google-workspace-v0.5.8-darwin-arm64.zip"
-      sha256 "ec27a26809af25c6ac12b8f1405caff657dd055f3947becbd49587a84c7d1a07"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.9/baton-google-workspace-v0.5.9-darwin-arm64.zip"
+      sha256 "68f46d0f086153e58adacb07858f00815a237e5a3530bc1ce6dd42b5e6d67bd5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.8/baton-google-workspace-v0.5.8-linux-amd64.tar.gz"
-      sha256 "a7ae851d53af790ea0ef50a8d2d7d81e097db712984fe566b7b49cb39c167d19"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.9/baton-google-workspace-v0.5.9-linux-amd64.tar.gz"
+      sha256 "753c5d77dd8e7bd9a107ee66572a7fb482367ddb5905adf4b3509bec380b0996"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.8/baton-google-workspace-v0.5.8-linux-arm64.tar.gz"
-      sha256 "d65ac57115a99868796ca9ba03aacf7365fe5fcd2872a64e9c704d460d482496"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-google-workspace/v0.5.9/baton-google-workspace-v0.5.9-linux-arm64.tar.gz"
+      sha256 "8423860b864a60828f1744e647490f596d983d785e29ee514b89601ded3d49b8"
     end
   end
 
