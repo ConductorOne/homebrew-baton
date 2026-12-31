@@ -2,27 +2,27 @@
 class BatonEpic < Formula
   desc "ConductorOne baton-epic connector"
   homepage "https://conductorone.com"
-  version "0.0.3"
+  version "0.0.4"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-darwin-amd64.zip"
-      sha256 "6169a1b4416a8df58c033158d01c676ed3a11d97953048e12399648859083fe7"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.4/baton-epic-v0.0.4-darwin-amd64.zip"
+      sha256 "15255105335ac303a20ed558b84ce05de8e8e814c8acfe1987b9269ff3b89dfa"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-darwin-arm64.zip"
-      sha256 "fb9c971b686b97c6278f5117bdc28d25f708368e046c52b850ff36ec6e969369"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.4/baton-epic-v0.0.4-darwin-arm64.zip"
+      sha256 "18d08970a00aae9fd74aa8e3a281e4a9e1eb5e03562bbba3c55316ccbceedc37"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-linux-amd64.tar.gz"
-      sha256 "c6ad64f7dbabf5d712e27f13fbbe70d1b46caca8eae59d964da5e8f6daa4da67"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.4/baton-epic-v0.0.4-linux-amd64.tar.gz"
+      sha256 "a409863280cb11c7b85b2f68becefd4be10085489f96bb005c9b59b6f9f6f278"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.3/baton-epic-v0.0.3-linux-arm64.tar.gz"
-      sha256 "25a629a6f4a5a290249fd5015d18a8daae318dea7d8dc49742677b42b46a6d8a"
+      url "https://dist.conductorone.com/releases/ConductorOne/baton-epic/v0.0.4/baton-epic-v0.0.4-linux-arm64.tar.gz"
+      sha256 "22a1086cebfc2430cb76b257a4bc79e4fd035d5cf06ec98ca0ee8779231b1ac1"
     end
   end
 
